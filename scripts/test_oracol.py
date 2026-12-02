@@ -167,9 +167,19 @@ class TestInterpretare(unittest.TestCase):
                 self.assertIsNotNone(cm.exception.detalii["corp_http"])     # L15
 
     def test_toti_parametrii_trimisi(self):
-        p = lmstudio.payload([{"role": "user", "content": "x"}], "m", 7)
-        for camp in ("temperature", "top_p", "top_k", "min_p", "repeat_penalty", "seed", "max_tokens", "model"):
-            self.assertIn(camp, p)
+        for mid in C.MODELE.values():
+            p = lmstudio.payload([{"role": "user", "content": "x"}], mid, 7)
+            for camp in ("temperature", "top_p", "top_k", "min_p", "repeat_penalty", "seed", "max_tokens", "model"):
+                self.assertIn(camp, p)
+            self.assertEqual(p["repeat_penalty"], 1.0)
+
+    def test_esantionarea_recomandata_pe_familie(self):
+        self.assertEqual(lmstudio.esantionare("qwen3.5-9b")["temperature"], 0.7)
+        self.assertEqual(lmstudio.esantionare("qwen3.5-4b")["top_k"], 20)
+        self.assertEqual(lmstudio.esantionare("gemma-4-26b-a4b-it")["top_k"], 64)
+        self.assertEqual(lmstudio.esantionare("ministral-3-8b-instruct-2512")["temperature"], 0.15)
+        with self.assertRaises(ValueError):
+            lmstudio.esantionare("alt-model")
 
     def test_lms_runtime_ls_potrivire_exacta(self):                                   # Codex 13
         nume, ver = C.RUNTIME["name"], C.RUNTIME["version"]

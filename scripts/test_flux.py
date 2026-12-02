@@ -88,6 +88,7 @@ class ModelSimulat:
                    "model_info": {"quant": C.CUANTIZARE}, "runtime": rt}
         r = lmstudio.interpreteaza(raspuns, model_id, 0.01)
         r["memorie_inainte"] = r["memorie_dupa"] = {"incarcare_pct": 70}
+        r["esantionare"] = lmstudio.esantionare(model_id)
         return r
 
 

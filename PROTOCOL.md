@@ -270,10 +270,19 @@ Calculate pe materialul actual (`rezultate/repere_naive.md`), pe A, B și C sepa
 
 ### 4.2 Eșantionarea și limita de tokeni
 
-- **Decodare lacomă, aceeași pentru toate modelele și condițiile:** `temperature` 0, `top_k` 1, `top_p` 1, `min_p` 0, `repeat_penalty` 1,0, `seed` din plan, toți trimiși explicit (L08).
-- **Ce acoperă concluziile (C05):** această configurație, cu raționamentul oprit. Eșantionarea ar putea schimba nu doar acuratețea absolută, ci și diferența A − B. Decodarea lacomă poate produce bucle; ele apar ca răspunsuri oprite la limită și se numără (L22).
+- **Eșantionarea recomandată de producătorul fiecărei familii, pentru modul fără raționament** (decizia autorului, 2 decembrie 2026). Aceleași setări se folosesc în toate condițiile, cu `seed` din plan. Toți parametrii se trimit explicit la fiecare apel și se salvează în jurnal (L08):
+
+  | Familia | `temperature` | `top_p` | `top_k` | `min_p` | `repeat_penalty` | Sursa |
+  |---|---|---|---|---|---|---|
+  | Qwen3.5 | 0,7 | 0,8 | 20 | 0 | 1,0 | cardul Qwen (mod fără raționament; cardul avertizează împotriva decodării lacome) |
+  | Gemma 4 | 1,0 | 0,95 | 64 | 0 | 1,0 | configurația de generare publicată de Google |
+  | Ministral 3 Instruct | 0,15 | 0,95 | 40 | 0,05 | 1,0 | Mistral recomandă 0,1–0,15; restul sunt valorile implicite ale llama.cpp, trimise explicit |
+
+- **De ce nu temperatura 0:** cardul Qwen recomandă explicit să nu se folosească decodarea lacomă, din cauza performanței mai slabe și a repetițiilor. Setările producătorilor sunt și cele cu care oamenii rulează modelele în realitate. Fiecare model e comparat doar cu el însuși (A cu B, A cu C), deci diferențele de setări dintre familii nu intră în comparații.
+- **Costul:** zgomotul de eșantionare mărește numărul de perechi discordante, mai ales la Gemma (temperatura 1,0). Simularea cu σ = 1,5 (~24% discordante) acoperă acest caz, iar pilotul măsoară discordanța reală (secțiunea 5).
+- **Ce acoperă concluziile (C05):** aceste setări, cu raționamentul oprit. Alte setări ar putea schimba nu doar acuratețea absolută, ci și diferența A − B. Buclele, dacă apar, se văd ca răspunsuri oprite la limită și se numără (L22).
 - **Motivele de oprire acceptate:** „stop” și „length”. Altul e eroare de infrastructură, iar pilotul arată dacă LM Studio folosește alte valori.
-- **Câte rulări pe sarcină:** o rulare pe (model, sarcină, condiție), dacă testul de repetabilitate permite (regula din 7.2, care acceptă cel mult 2 cereri cu litere diferite din 84). Altfel, două rulări. Testul de repetabilitate e o verificare empirică limitată, nu o garanție de determinism.
+- **Câte rulări pe sarcină:** o rulare pe (model, sarcină, condiție), dacă testul de repetabilitate permite (regula din 7.2, care acceptă cel mult 2 cereri cu litere diferite din 84). Altfel, două rulări. Cu seed fix, același prompt ar trebui să dea același text; testul verifică asta pe laptop, dar e o verificare empirică limitată, nu o garanție de determinism. O singură rulare înseamnă un singur eșantion pe sarcină și condiție: variația de eșantionare intră în perechile discordante și e acoperită de intervalul bootstrap.
 - **Limita de tokeni:** provizoriu 300 la pilot. Cea finală e cel puțin dublul celui mai lung răspuns din pilot, rotunjit în sus la 50, și nu mai puțin de 300 (L22). Înghețarea refuză o limită sub cea recomandată.
 
 ### 4.3 Ordinea, blocurile, sesiunile
@@ -316,7 +325,7 @@ Pilotul măsoară timpii reali, iar `raport_pilot.py` actualizează estimarea (C
 - 7 modele;
 - acuratețea în A uniformă între 55% și 90%;
 - pe scara logit: efectul șablonului ~ N(0, 1) și efectul sarcinii ~ N(0, 1), trase **independent pentru fiecare model** (ipoteza de independență între modele);
-- ieșire deterministă: același prag aleator pe (model, sarcină) în ambele condiții;
+- același prag aleator pe (model, sarcină) în ambele condiții (ieșirea e fixă pentru un prompt și un seed date);
 - un zgomot propriu fiecărei condiții (σ = 1 sau 1,5), care produce ~17% sau ~24% perechi discordante fără efect real;
 - bootstrap stratificat pe tip, cu aceleași reguli de verdict.
 
@@ -529,14 +538,14 @@ Nu poate atinge condițiile, măsura, regulile de decizie sau volumul (cu excep�
 
 ## 10. Replicarea
 
-Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu material nou, cu volumul fixat din simulare și cu toate verdictele acceptate ca publicabile. Exemple: alte modele, textul cu sedilă, promptul de sistem în engleză, eșantionarea în locul decodării lacome. Nu se face doar pentru că rezultatul a fost neconcludent (L02).
+Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu material nou, cu volumul fixat din simulare și cu toate verdictele acceptate ca publicabile. Exemple: alte modele, textul cu sedilă, promptul de sistem în engleză, alte setări de eșantionare (de exemplu, aceleași pentru toate familiile). Nu se face doar pentru că rezultatul a fost neconcludent (L02).
 
 ## 11. Limite cunoscute dinainte
 
 1. **Sarcini scurte, cu alegere multiplă,** din 36 de șabloane construite intenționat. Rezultatul nu se transferă automat la text lung, conversații sau generare liberă.
 2. **„Fără diacritice” înseamnă eliminarea sistematică a tuturor diacriticelor.** Scrisul real amestecă adesea formele sau folosește sedila.
 3. **A − C compară versiuni complete ale acelorași cereri.** Realizarea traducerii (termeni, ordinea zi–lună, marcajul) poate schimba dificultatea fără a schimba cheia.
-4. **Decodarea lacomă** (temperatura 0) diferă de setările recomandate de unii producători. Eșantionarea ar putea schimba și diferența dintre condiții, nu doar acuratețea absolută.
+4. **Setările de eșantionare diferă între familii** (cele recomandate de producători). Comparațiile sunt în interiorul fiecărui model, dar comparațiile descriptive între modele amestecă și efectul setărilor. Alte setări ar putea schimba și diferența dintre condiții, nu doar acuratețea absolută.
 5. **Explicația cerută înaintea literei** e aceeași cerință în toate condițiile, dar efectul ei asupra performanței poate diferi între condiții (C04).
 6. **Fără prompt de sistem explicit,** dar cu șablonul de chat al fiecărui model, aplicat de LM Studio.
 7. **Măsurile de limbă și de litere sunt aproximative** și nu intră în verdicte.
@@ -589,10 +598,11 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 | ChatGPT C11 | Semnale descriptive de plafon și podea, pe comparație, cu prag ⌈5N/7⌉ (7.3) |
 | ChatGPT C12 | Media comună și efectele pe model; contaminarea redusă, nu exclusă (2, 3.2, 11) |
 
+**Confirmată după audit, înainte de pilot** (2 decembrie 2026): eșantionarea recomandată de producătorul fiecărei familii în locul decodării lacome, propuse inițial de asistent (secțiunea 4.2). Autorul a observat că familia Qwen nu e recomandată la temperatura 0.
+
 **Propuse în acest protocol, de confirmat de autor înainte de înghețare:**
 
 - un singur mesaj de utilizator, fără prompt de sistem explicit; explicația scurtă înaintea literei;
-- decodarea lacomă pentru toate modelele;
 - 36 de șabloane × 6 instanțe;
 - regula de repetabilitate, semnalele de plafon și podea, pragul mini-pilotului de 15 pp;
 - eșantionul de validare umană.

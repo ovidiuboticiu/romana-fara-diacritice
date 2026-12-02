@@ -6,8 +6,8 @@ python scripts/plan.py
   modele, iar planurile lor nu se schimba dupa executie; rularea principala foloseste comun.modele_principal()
   (fara modelele excluse dupa pilot, PROTOCOL 7.4). In bloc, toate perechile (sarcina, conditie) in ordine
   amestecata, ca cele trei conditii sa ruleze in acelasi interval de timp si cu aceeasi stare a memoriei de prompt.
-- Seed-ul depinde doar de (faza, sarcina): acelasi pentru toate conditiile si toate modelele. La temperatura 0
-  seed-ul nu ar trebui sa conteze, dar se trimite si se verifica oricum (L18).
+- Seed-ul depinde doar de (faza, sarcina): acelasi pentru toate conditiile si toate modelele. Cu esantionarea
+  recomandata de producatori, seed-ul face iesirea repetabila (verificat in faza de repetabilitate, L18).
   seed = (SHA-256("rfd|faza|sarcina|k") mod 200000) * 10000 + 7000, cu k = 0, 1, ... pana la primul seed liber
   (fata de celelalte faze si de experimentele anterioare, data/seeduri_anterioare.json).
 - Faza `repetabilitate` (PROTOCOL 7.2): pentru fiecare model, 4 sarcini ale pilotului x 3 conditii, cu ACELASI seed

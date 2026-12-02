@@ -132,7 +132,7 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
     mediu = {"declarat": declarat, "abateri": abateri, "lms_runtime_ls": rt,
              "api": {"v1_models": v1, "v1_eroare": e1, "api_v0_models": v0, "api_v0_eroare": e0},
              "python": platform.python_version(), "sistem": platform.platform(),
-             "esantionare": lmstudio.ESANTIONARE, "max_tokens": lmstudio.MAX_TOKENS}
+             "esantionare": lmstudio.ESANTIONARE_PE_FAMILIE, "max_tokens": lmstudio.MAX_TOKENS}
     versiuni_porniri = verifica.versiuni()
     C.adauga_linie(C.cale_sesiuni(), {"tip": "pornire", "sesiune": sesiune, "faza": faza, "ora_utc": C.acum(),
                                       "sha256_manifest": manifest, "versiuni": versiuni_porniri,

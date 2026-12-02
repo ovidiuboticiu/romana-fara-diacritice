@@ -7,7 +7,7 @@ Model generativ (presupuneri, declarate in protocol):
 - pe scara logit: efectul sablonului ~ N(0, 1), efectul sarcinii ~ N(0, 1), plus un zgomot propriu fiecarei
   conditii ~ N(0, sigma_c) pe (model, sarcina) - el produce perechile discordante (sarcini rezolvate intr-o
   conditie si nu in cealalta), chiar fara efect real;
-- iesirea e determinista (temperatura 0): acelasi prag aleator u ~ U(0, 1) pe (model, sarcina) in ambele
+- iesirea e determinista pentru un prompt si un seed date: acelasi prag aleator u ~ U(0, 1) pe (model, sarcina) in ambele
   conditii; perechile discordante vin doar din zgomotul propriu conditiei;
 - efectul real: o deplasare pe logit in conditia B, aleasa astfel incat diferenta medie A - B sa fie ~delta pp;
 - efectele sablonului si ale sarcinii sunt trase independent pentru fiecare model (ipoteza de independenta intre

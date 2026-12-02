@@ -220,6 +220,8 @@ def integritate(faza: str, octeti: bytes | None = None) -> tuple[bool, list[str]
                     probleme.append(f"linia {k}{eticheta}: raspuns de la alt model decat cel din plan")
                 if ra.get("runtime") != C.RUNTIME:
                     probleme.append(f"linia {k}{eticheta}: runtime {ra.get('runtime')!r}, nu cel din protocol")
+                if ra.get("esantionare") != lmstudio.esantionare(x["model_id"]):
+                    probleme.append(f"linia {k}{eticheta}: esantionarea difera de cea din protocol")
                 if (ra.get("model_info") or {}).get("quant") != C.CUANTIZARE:
                     probleme.append(f"linia {k}{eticheta}: cuantizarea nu este {C.CUANTIZARE}")
                 if (faza == "principal" or cod_oracol) and oracol.evalueaza(s, ra) != ea:

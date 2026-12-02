@@ -8,7 +8,8 @@
   si opreste sesiunea (L32). Cuantizarea din `model_info` se verifica la fel.
 - Modelul incarcat se verifica la inceputul fiecarui bloc prin /api/v0/models (L06).
 - Rationamentul se detecteaza la fiecare apel; oricare semn face rularea INVALIDA (L07).
-- Toti parametrii de esantionare se trimit explicit la fiecare apel (L08).
+- Toti parametrii de esantionare (cei recomandati de producatorul fiecarei familii) se trimit explicit la fiecare
+  apel si se salveaza in rezultat (L08).
 - Orice abatere de forma este o eroare de infrastructura, cu diagnostic complet (L15).
 """
 from __future__ import annotations
@@ -28,8 +29,22 @@ import comun as C
 GAZDA = "http://127.0.0.1:1234"
 RUTA_CHAT = "/api/v0/chat/completions"
 TIMEOUT_APEL_S = 600
-# Decodare lacoma (temperatura 0), aceeasi pentru toate modelele si conditiile; penalizarea repetitiei oprita.
-ESANTIONARE = {"temperature": 0.0, "top_p": 1.0, "top_k": 1, "min_p": 0.0, "repeat_penalty": 1.0}
+# Esantionarea recomandata de fiecare producator pentru modul fara rationament (decizia autorului, 2 dec. 2026),
+# aceeasi in toate conditiile; penalizarea repetitiei oprita (1,0) la toate. Parametrii pe care producatorul nu ii
+# fixeaza primesc valorile implicite ale llama.cpp, trimise explicit (L08).
+ESANTIONARE_PE_FAMILIE = {
+    "qwen3.5": {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "min_p": 0.0, "repeat_penalty": 1.0},
+    "gemma-4": {"temperature": 1.0, "top_p": 0.95, "top_k": 64, "min_p": 0.0, "repeat_penalty": 1.0},
+    "ministral-3": {"temperature": 0.15, "top_p": 0.95, "top_k": 40, "min_p": 0.05, "repeat_penalty": 1.0},
+}
+
+
+def esantionare(model_id: str) -> dict:
+    """Setarile de esantionare ale familiei modelului, dupa prefixul ID-ului LM Studio."""
+    for prefix, setari in ESANTIONARE_PE_FAMILIE.items():
+        if model_id.startswith(prefix):
+            return dict(setari)
+    raise ValueError(f"model fara setari de esantionare declarate: {model_id!r}")
 MAX_TOKENS = 300                    # provizoriu pentru pilot; valoarea finala se fixeaza dupa pilot (L22)
 MOTIVE_OPRIRE = ("stop", "length")
 
@@ -104,7 +119,7 @@ def get_json(cale: str) -> tuple[dict | None, str | None]:
 
 
 def payload(messages: list[dict], model_id: str, seed: int, max_tokens: int | None = None) -> dict:
-    return {"model": model_id, "messages": messages, **ESANTIONARE, "seed": seed,
+    return {"model": model_id, "messages": messages, **esantionare(model_id), "seed": seed,
             "max_tokens": MAX_TOKENS if max_tokens is None else max_tokens, "stream": False}
 
 
@@ -132,6 +147,7 @@ def apel(messages: list[dict], model_id: str, seed: int, max_tokens: int | None 
                                    corp.decode("utf-8", "replace")) from exc
     rez = interpreteaza(raspuns, model_id, durata)
     rez["memorie_inainte"], rez["memorie_dupa"] = mem0, mem1
+    rez["esantionare"] = esantionare(model_id)
     return rez
 
 
