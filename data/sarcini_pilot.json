@@ -1,0 +1,339 @@
+{
+ "set": "pilot",
+ "seed_date": 20261202,
+ "instante_pe_sablon": 2,
+ "sabloane": [
+  "C13",
+  "C14",
+  "E13",
+  "E14",
+  "I13",
+  "I14"
+ ],
+ "sarcini": [
+  {
+   "id": "C13-1",
+   "sablon": "C13",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "La grădina botanică, un bilet de adult costă 30 de lei, iar unul de copil costă 15 lei. Vin în vizită 3 adulți și 3 copii.",
+    "intrebare": "Cât plătesc în total pe bilete?",
+    "optiuni": [
+     "140 de lei",
+     "180 de lei",
+     "135 de lei",
+     "90 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the botanical garden, an adult ticket costs 30 lei and a child ticket costs 15 lei. 3 adults and 3 children visit.",
+    "intrebare": "How much do they pay for tickets in total?",
+    "optiuni": [
+     "140 lei",
+     "180 lei",
+     "135 lei",
+     "90 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C13-2",
+   "sablon": "C13",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "La grădina botanică, un bilet de adult costă 25 de lei, iar unul de copil costă 20 de lei. Vin în vizită 3 adulți și 4 copii.",
+    "intrebare": "Cât plătesc în total pe bilete?",
+    "optiuni": [
+     "175 de lei",
+     "140 de lei",
+     "160 de lei",
+     "155 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the botanical garden, an adult ticket costs 25 lei and a child ticket costs 20 lei. 3 adults and 4 children visit.",
+    "intrebare": "How much do they pay for tickets in total?",
+    "optiuni": [
+     "175 lei",
+     "140 lei",
+     "160 lei",
+     "155 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C14-1",
+   "sablon": "C14",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "Pe balcon sunt 7 ghivece. Fiecare ghiveci primește 4 litri de apă o dată la 2 zile, începând chiar de azi. Socotim pentru următoarele 6 zile, adică 3 udări.",
+    "intrebare": "Câți litri de apă se folosesc în total?",
+    "optiuni": [
+     "28 de litri",
+     "168 de litri",
+     "12 litri",
+     "84 de litri"
+    ]
+   },
+   "en": {
+    "text": "There are 7 flower pots on the balcony. Each pot gets 4 litres of water every 2 days, starting today. We count the next 6 days, that is 3 waterings.",
+    "intrebare": "How many litres of water are used in total?",
+    "optiuni": [
+     "28 litres",
+     "168 litres",
+     "12 litres",
+     "84 litres"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C14-2",
+   "sablon": "C14",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "Pe balcon sunt 6 ghivece. Fiecare ghiveci primește 2 litri de apă o dată la 2 zile, începând chiar de azi. Socotim pentru următoarele 10 zile, adică 5 udări.",
+    "intrebare": "Câți litri de apă se folosesc în total?",
+    "optiuni": [
+     "120 de litri",
+     "10 litri",
+     "12 litri",
+     "60 de litri"
+    ]
+   },
+   "en": {
+    "text": "There are 6 flower pots on the balcony. Each pot gets 2 litres of water every 2 days, starting today. We count the next 10 days, that is 5 waterings.",
+    "intrebare": "How many litres of water are used in total?",
+    "optiuni": [
+     "120 litres",
+     "10 litres",
+     "12 litres",
+     "60 litres"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E13-1",
+   "sablon": "E13",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Farmaciile de gardă din oraș, săptămâna aceasta: luni – farmacia Arnica; miercuri – farmacia Tei; sâmbătă – farmacia Mușețel; duminică – farmacia Salvia. În celelalte nopți, sunați la dispecerat.",
+    "intrebare": "Care farmacie este de gardă sâmbătă?",
+    "optiuni": [
+     "farmacia Arnica",
+     "farmacia Tei",
+     "farmacia Mușețel",
+     "farmacia Salvia"
+    ]
+   },
+   "en": {
+    "text": "The on-duty pharmacies in town this week: Monday – the Arnica pharmacy; Wednesday – the Tei pharmacy; Saturday – the Musetel pharmacy; Sunday – the Salvia pharmacy. On the other nights, call the dispatch centre.",
+    "intrebare": "Which pharmacy is on duty on Saturday?",
+    "optiuni": [
+     "the Arnica pharmacy",
+     "the Tei pharmacy",
+     "the Musetel pharmacy",
+     "the Salvia pharmacy"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E13-2",
+   "sablon": "E13",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Farmaciile de gardă din oraș, săptămâna aceasta: luni – farmacia Mușețel; miercuri – farmacia Tei; joi – farmacia Arnica; vineri – farmacia Salvia. În celelalte nopți, sunați la dispecerat.",
+    "intrebare": "Care farmacie este de gardă luni?",
+    "optiuni": [
+     "farmacia Mușețel",
+     "farmacia Tei",
+     "farmacia Salvia",
+     "farmacia Arnica"
+    ]
+   },
+   "en": {
+    "text": "The on-duty pharmacies in town this week: Monday – the Musetel pharmacy; Wednesday – the Tei pharmacy; Thursday – the Arnica pharmacy; Friday – the Salvia pharmacy. On the other nights, call the dispatch centre.",
+    "intrebare": "Which pharmacy is on duty on Monday?",
+    "optiuni": [
+     "the Musetel pharmacy",
+     "the Tei pharmacy",
+     "the Salvia pharmacy",
+     "the Arnica pharmacy"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E14-1",
+   "sablon": "E14",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Condițiile companiei aeriene: bagajul de cală poate avea cel mult 32 de kilograme. Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult 40 de centimetri lungime și cel mult 10 kilograme. Pentru depășiri se plătește o taxă de 80 de euro.",
+    "intrebare": "Cât poate cântări cel mult bagajul de mână?",
+    "optiuni": [
+     "10 kilograme",
+     "80 de kilograme",
+     "32 de kilograme",
+     "40 de kilograme"
+    ]
+   },
+   "en": {
+    "text": "The airline's conditions: checked luggage may weigh at most 32 kilograms. Hand luggage must fit under the seat, be at most 40 centimetres long and weigh at most 10 kilograms. Excess is charged a fee of 80 euros.",
+    "intrebare": "What is the most the hand luggage may weigh?",
+    "optiuni": [
+     "10 kilograms",
+     "80 kilograms",
+     "32 kilograms",
+     "40 kilograms"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E14-2",
+   "sablon": "E14",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Condițiile companiei aeriene: bagajul de cală poate avea cel mult 20 de kilograme. Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult 55 de centimetri lungime și cel mult 10 kilograme. Pentru depășiri se plătește o taxă de 80 de euro.",
+    "intrebare": "Cât poate cântări cel mult bagajul de mână?",
+    "optiuni": [
+     "55 de kilograme",
+     "10 kilograme",
+     "80 de kilograme",
+     "20 de kilograme"
+    ]
+   },
+   "en": {
+    "text": "The airline's conditions: checked luggage may weigh at most 20 kilograms. Hand luggage must fit under the seat, be at most 55 centimetres long and weigh at most 10 kilograms. Excess is charged a fee of 80 euros.",
+    "intrebare": "What is the most the hand luggage may weigh?",
+    "optiuni": [
+     "55 kilograms",
+     "10 kilograms",
+     "80 kilograms",
+     "20 kilograms"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I13-1",
+   "sablon": "I13",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "La alegerea reprezentantului clasei, voturile numărate de învățătoare au fost: Laura – 13, Sorin – 8, Simona – 4, Daniela – 11. Elevul sau eleva cu cele mai multe voturi s-a retras, așa că funcția îi revine celui de-al doilea clasat.",
+    "intrebare": "Cine devine reprezentantul clasei?",
+    "optiuni": [
+     "Laura",
+     "Daniela",
+     "Simona",
+     "Sorin"
+    ]
+   },
+   "en": {
+    "text": "In the vote for class representative, the votes counted by the teacher were: Laura – 13, Sorin – 8, Simona – 4, Daniela – 11. The pupil with the most votes withdrew, so the role goes to the one in second place.",
+    "intrebare": "Who becomes the class representative?",
+    "optiuni": [
+     "Laura",
+     "Daniela",
+     "Simona",
+     "Sorin"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I13-2",
+   "sablon": "I13",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "La alegerea reprezentantului clasei, voturile numărate de învățătoare au fost: Gabriel – 3, Marius – 6, Corina – 9, Daniela – 4. Elevul sau eleva cu cele mai multe voturi s-a retras, așa că funcția îi revine celui de-al doilea clasat.",
+    "intrebare": "Cine devine reprezentantul clasei?",
+    "optiuni": [
+     "Corina",
+     "Marius",
+     "Gabriel",
+     "Daniela"
+    ]
+   },
+   "en": {
+    "text": "In the vote for class representative, the votes counted by the teacher were: Gabriel – 3, Marius – 6, Corina – 9, Daniela – 4. The pupil with the most votes withdrew, so the role goes to the one in second place.",
+    "intrebare": "Who becomes the class representative?",
+    "optiuni": [
+     "Corina",
+     "Marius",
+     "Gabriel",
+     "Daniela"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I14-1",
+   "sablon": "I14",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Bunica spune: „Când plouă, iau umbrela. Când bate vântul tare, iau geaca groasă și las umbrela acasă, chiar dacă plouă, că se strică. Altfel nu iau nimic în plus.” Astăzi e senin și nu bate vântul.",
+    "intrebare": "Ce ia bunica astăzi în plus?",
+    "optiuni": [
+     "geaca groasă",
+     "și umbrela, și geaca groasă",
+     "nimic în plus",
+     "umbrela"
+    ]
+   },
+   "en": {
+    "text": "Grandma says: “When it rains, I take my umbrella. When there is a strong wind, I take my thick jacket and leave the umbrella at home, even if it rains, because it breaks. Otherwise I take nothing extra.” Today it is clear and there is no wind.",
+    "intrebare": "What extra does Grandma take today?",
+    "optiuni": [
+     "the thick jacket",
+     "both the umbrella and the thick jacket",
+     "nothing extra",
+     "the umbrella"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I14-2",
+   "sablon": "I14",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Bunica spune: „Când plouă, iau umbrela. Când bate vântul tare, iau geaca groasă și las umbrela acasă, chiar dacă plouă, că se strică. Altfel nu iau nimic în plus.” Astăzi bate vântul tare și nimic altceva.",
+    "intrebare": "Ce ia bunica astăzi în plus?",
+    "optiuni": [
+     "geaca groasă",
+     "și umbrela, și geaca groasă",
+     "nimic în plus",
+     "umbrela"
+    ]
+   },
+   "en": {
+    "text": "Grandma says: “When it rains, I take my umbrella. When there is a strong wind, I take my thick jacket and leave the umbrella at home, even if it rains, because it breaks. Otherwise I take nothing extra.” Today there is a strong wind and nothing else.",
+    "intrebare": "What extra does Grandma take today?",
+    "optiuni": [
+     "the thick jacket",
+     "both the umbrella and the thick jacket",
+     "nothing extra",
+     "the umbrella"
+    ]
+   },
+   "corect": "A"
+  }
+ ]
+}

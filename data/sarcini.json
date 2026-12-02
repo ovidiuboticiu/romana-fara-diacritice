@@ -1,0 +1,5877 @@
+{
+ "set": "principal",
+ "seed_date": 20261202,
+ "instante_pe_sablon": 6,
+ "sabloane": [
+  "C01",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C06",
+  "C07",
+  "C08",
+  "C09",
+  "C10",
+  "C11",
+  "C12",
+  "E01",
+  "E02",
+  "E03",
+  "E04",
+  "E05",
+  "E06",
+  "E07",
+  "E08",
+  "E09",
+  "E10",
+  "E11",
+  "E12",
+  "I01",
+  "I02",
+  "I03",
+  "I04",
+  "I05",
+  "I06",
+  "I07",
+  "I08",
+  "I09",
+  "I10",
+  "I11",
+  "I12"
+ ],
+ "sarcini": [
+  {
+   "id": "C01-1",
+   "sablon": "C01",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "La piață, Irina cumpără 3 pâini a câte 9 lei bucata și 3 borcane de miere a câte 11 lei borcanul. Plătește cu o bancnotă de 100 de lei.",
+    "intrebare": "Câți lei primește rest?",
+    "optiuni": [
+     "60 de lei",
+     "51 de lei",
+     "31 de lei",
+     "40 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the market, Irina buys 3 loaves of bread at 9 lei each and 3 jars of honey at 11 lei per jar. They pay with a 100 lei banknote.",
+    "intrebare": "How much change do they get, in lei?",
+    "optiuni": [
+     "60 lei",
+     "51 lei",
+     "31 lei",
+     "40 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C01-2",
+   "sablon": "C01",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "La piață, Ana cumpără 3 pâini a câte 9 lei bucata și 2 borcane de miere a câte 15 lei borcanul. Plătește cu o bancnotă de 100 de lei.",
+    "intrebare": "Câți lei primește rest?",
+    "optiuni": [
+     "34 de lei",
+     "58 de lei",
+     "57 de lei",
+     "43 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the market, Ana buys 3 loaves of bread at 9 lei each and 2 jars of honey at 15 lei per jar. They pay with a 100 lei banknote.",
+    "intrebare": "How much change do they get, in lei?",
+    "optiuni": [
+     "34 lei",
+     "58 lei",
+     "57 lei",
+     "43 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C01-3",
+   "sablon": "C01",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "La piață, Simona cumpără 2 pâini a câte 7 lei bucata și 2 borcane de miere a câte 14 lei borcanul. Plătește cu o bancnotă de 100 de lei.",
+    "intrebare": "Câți lei primește rest?",
+    "optiuni": [
+     "42 de lei",
+     "72 de lei",
+     "58 de lei",
+     "51 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the market, Simona buys 2 loaves of bread at 7 lei each and 2 jars of honey at 14 lei per jar. They pay with a 100 lei banknote.",
+    "intrebare": "How much change do they get, in lei?",
+    "optiuni": [
+     "42 lei",
+     "72 lei",
+     "58 lei",
+     "51 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C01-4",
+   "sablon": "C01",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "La piață, Dan cumpără 4 pâini a câte 4 lei bucata și 3 borcane de miere a câte 16 lei borcanul. Plătește cu o bancnotă de 100 de lei.",
+    "intrebare": "Câți lei primește rest?",
+    "optiuni": [
+     "36 de lei",
+     "64 de lei",
+     "52 de lei",
+     "32 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the market, Dan buys 4 loaves of bread at 4 lei each and 3 jars of honey at 16 lei per jar. They pay with a 100 lei banknote.",
+    "intrebare": "How much change do they get, in lei?",
+    "optiuni": [
+     "36 lei",
+     "64 lei",
+     "52 lei",
+     "32 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C01-5",
+   "sablon": "C01",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "La piață, Andrei cumpără 3 pâini a câte 5 lei bucata și 3 borcane de miere a câte 17 lei borcanul. Plătește cu o bancnotă de 100 de lei.",
+    "intrebare": "Câți lei primește rest?",
+    "optiuni": [
+     "66 de lei",
+     "29 de lei",
+     "51 de lei",
+     "34 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the market, Andrei buys 3 loaves of bread at 5 lei each and 3 jars of honey at 17 lei per jar. They pay with a 100 lei banknote.",
+    "intrebare": "How much change do they get, in lei?",
+    "optiuni": [
+     "66 lei",
+     "29 lei",
+     "51 lei",
+     "34 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C01-6",
+   "sablon": "C01",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "La piață, Vlad cumpără 2 pâini a câte 7 lei bucata și 2 borcane de miere a câte 13 lei borcanul. Plătește cu o bancnotă de 100 de lei.",
+    "intrebare": "Câți lei primește rest?",
+    "optiuni": [
+     "53 de lei",
+     "40 de lei",
+     "60 de lei",
+     "73 de lei"
+    ]
+   },
+   "en": {
+    "text": "At the market, Vlad buys 2 loaves of bread at 7 lei each and 2 jars of honey at 13 lei per jar. They pay with a 100 lei banknote.",
+    "intrebare": "How much change do they get, in lei?",
+    "optiuni": [
+     "53 lei",
+     "40 lei",
+     "60 lei",
+     "73 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C02-1",
+   "sablon": "C02",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "4 colegi de apartament împart în mod egal chiria de 1320 de lei pe lună. Luna aceasta, factura de întreținere a fost de 200 de lei și se împarte tot în mod egal.",
+    "intrebare": "Câți lei plătește fiecare coleg luna aceasta, în total?",
+    "optiuni": [
+     "506 lei",
+     "50 de lei",
+     "330 de lei",
+     "380 de lei"
+    ]
+   },
+   "en": {
+    "text": "4 roommates split the rent of 1320 lei per month equally. This month, the building maintenance bill was 200 lei and is also split equally.",
+    "intrebare": "How many lei does each roommate pay this month, in total?",
+    "optiuni": [
+     "506 lei",
+     "50 lei",
+     "330 lei",
+     "380 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C02-2",
+   "sablon": "C02",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "5 colegi de apartament împart în mod egal chiria de 3000 de lei pe lună. Luna aceasta, factura de întreținere a fost de 250 de lei și se împarte tot în mod egal.",
+    "intrebare": "Câți lei plătește fiecare coleg luna aceasta, în total?",
+    "optiuni": [
+     "650 de lei",
+     "600 de lei",
+     "50 de lei",
+     "812 lei"
+    ]
+   },
+   "en": {
+    "text": "5 roommates split the rent of 3000 lei per month equally. This month, the building maintenance bill was 250 lei and is also split equally.",
+    "intrebare": "How many lei does each roommate pay this month, in total?",
+    "optiuni": [
+     "650 lei",
+     "600 lei",
+     "50 lei",
+     "812 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C02-3",
+   "sablon": "C02",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "4 colegi de apartament împart în mod egal chiria de 2080 de lei pe lună. Luna aceasta, factura de întreținere a fost de 200 de lei și se împarte tot în mod egal.",
+    "intrebare": "Câți lei plătește fiecare coleg luna aceasta, în total?",
+    "optiuni": [
+     "50 de lei",
+     "570 de lei",
+     "760 de lei",
+     "520 de lei"
+    ]
+   },
+   "en": {
+    "text": "4 roommates split the rent of 2080 lei per month equally. This month, the building maintenance bill was 200 lei and is also split equally.",
+    "intrebare": "How many lei does each roommate pay this month, in total?",
+    "optiuni": [
+     "50 lei",
+     "570 lei",
+     "760 lei",
+     "520 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C02-4",
+   "sablon": "C02",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "3 colegi de apartament împart în mod egal chiria de 1920 de lei pe lună. Luna aceasta, factura de întreținere a fost de 120 de lei și se împarte tot în mod egal.",
+    "intrebare": "Câți lei plătește fiecare coleg luna aceasta, în total?",
+    "optiuni": [
+     "680 de lei",
+     "640 de lei",
+     "40 de lei",
+     "1020 de lei"
+    ]
+   },
+   "en": {
+    "text": "3 roommates split the rent of 1920 lei per month equally. This month, the building maintenance bill was 120 lei and is also split equally.",
+    "intrebare": "How many lei does each roommate pay this month, in total?",
+    "optiuni": [
+     "680 lei",
+     "640 lei",
+     "40 lei",
+     "1020 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C02-5",
+   "sablon": "C02",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "5 colegi de apartament împart în mod egal chiria de 2350 de lei pe lună. Luna aceasta, factura de întreținere a fost de 150 de lei și se împarte tot în mod egal.",
+    "intrebare": "Câți lei plătește fiecare coleg luna aceasta, în total?",
+    "optiuni": [
+     "625 de lei",
+     "30 de lei",
+     "500 de lei",
+     "470 de lei"
+    ]
+   },
+   "en": {
+    "text": "5 roommates split the rent of 2350 lei per month equally. This month, the building maintenance bill was 150 lei and is also split equally.",
+    "intrebare": "How many lei does each roommate pay this month, in total?",
+    "optiuni": [
+     "625 lei",
+     "30 lei",
+     "500 lei",
+     "470 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C02-6",
+   "sablon": "C02",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "4 colegi de apartament împart în mod egal chiria de 3360 de lei pe lună. Luna aceasta, factura de întreținere a fost de 200 de lei și se împarte tot în mod egal.",
+    "intrebare": "Câți lei plătește fiecare coleg luna aceasta, în total?",
+    "optiuni": [
+     "50 de lei",
+     "1186 de lei",
+     "840 de lei",
+     "890 de lei"
+    ]
+   },
+   "en": {
+    "text": "4 roommates split the rent of 3360 lei per month equally. This month, the building maintenance bill was 200 lei and is also split equally.",
+    "intrebare": "How many lei does each roommate pay this month, in total?",
+    "optiuni": [
+     "50 lei",
+     "1186 lei",
+     "840 lei",
+     "890 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C03-1",
+   "sablon": "C03",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "Trenul pleacă din gară la ora 06:55. Drumul durează în mod normal 85 de minute, dar astăzi trenul are o întârziere de 25 de minute pe parcurs.",
+    "intrebare": "La ce oră ajunge trenul astăzi?",
+    "optiuni": [
+     "08:20",
+     "08:45",
+     "07:55",
+     "09:45"
+    ]
+   },
+   "en": {
+    "text": "The train leaves the station at 06:55. The journey normally takes 85 minutes, but today the train is delayed by 25 minutes on the way.",
+    "intrebare": "At what time does the train arrive today?",
+    "optiuni": [
+     "08:20",
+     "08:45",
+     "07:55",
+     "09:45"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C03-2",
+   "sablon": "C03",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "Trenul pleacă din gară la ora 11:35. Drumul durează în mod normal 140 de minute, dar astăzi trenul are o întârziere de 15 de minute pe parcurs.",
+    "intrebare": "La ce oră ajunge trenul astăzi?",
+    "optiuni": [
+     "13:55",
+     "15:10",
+     "14:10",
+     "13:40"
+    ]
+   },
+   "en": {
+    "text": "The train leaves the station at 11:35. The journey normally takes 140 minutes, but today the train is delayed by 15 minutes on the way.",
+    "intrebare": "At what time does the train arrive today?",
+    "optiuni": [
+     "13:55",
+     "15:10",
+     "14:10",
+     "13:40"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C03-3",
+   "sablon": "C03",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "Trenul pleacă din gară la ora 12:50. Drumul durează în mod normal 95 de minute, dar astăzi trenul are o întârziere de 25 de minute pe parcurs.",
+    "intrebare": "La ce oră ajunge trenul astăzi?",
+    "optiuni": [
+     "14:25",
+     "14:50",
+     "14:00",
+     "15:50"
+    ]
+   },
+   "en": {
+    "text": "The train leaves the station at 12:50. The journey normally takes 95 minutes, but today the train is delayed by 25 minutes on the way.",
+    "intrebare": "At what time does the train arrive today?",
+    "optiuni": [
+     "14:25",
+     "14:50",
+     "14:00",
+     "15:50"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C03-4",
+   "sablon": "C03",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "Trenul pleacă din gară la ora 08:50. Drumul durează în mod normal 85 de minute, dar astăzi trenul are o întârziere de 45 de minute pe parcurs.",
+    "intrebare": "La ce oră ajunge trenul astăzi?",
+    "optiuni": [
+     "10:15",
+     "11:00",
+     "09:30",
+     "12:00"
+    ]
+   },
+   "en": {
+    "text": "The train leaves the station at 08:50. The journey normally takes 85 minutes, but today the train is delayed by 45 minutes on the way.",
+    "intrebare": "At what time does the train arrive today?",
+    "optiuni": [
+     "10:15",
+     "11:00",
+     "09:30",
+     "12:00"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C03-5",
+   "sablon": "C03",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "Trenul pleacă din gară la ora 12:10. Drumul durează în mod normal 115 de minute, dar astăzi trenul are o întârziere de 40 de minute pe parcurs.",
+    "intrebare": "La ce oră ajunge trenul astăzi?",
+    "optiuni": [
+     "13:25",
+     "14:05",
+     "14:45",
+     "15:45"
+    ]
+   },
+   "en": {
+    "text": "The train leaves the station at 12:10. The journey normally takes 115 minutes, but today the train is delayed by 40 minutes on the way.",
+    "intrebare": "At what time does the train arrive today?",
+    "optiuni": [
+     "13:25",
+     "14:05",
+     "14:45",
+     "15:45"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C03-6",
+   "sablon": "C03",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "Trenul pleacă din gară la ora 10:55. Drumul durează în mod normal 135 de minute, dar astăzi trenul are o întârziere de 10 de minute pe parcurs.",
+    "intrebare": "La ce oră ajunge trenul astăzi?",
+    "optiuni": [
+     "13:10",
+     "13:00",
+     "14:20",
+     "13:20"
+    ]
+   },
+   "en": {
+    "text": "The train leaves the station at 10:55. The journey normally takes 135 minutes, but today the train is delayed by 10 minutes on the way.",
+    "intrebare": "At what time does the train arrive today?",
+    "optiuni": [
+     "13:10",
+     "13:00",
+     "14:20",
+     "13:20"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C04-1",
+   "sablon": "C04",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "O rețetă de clătite pentru 2 persoane cere 150 de grame de făină. Cristian vrea să pregătească aceeași rețetă pentru 3 persoane, păstrând aceleași proporții.",
+    "intrebare": "De câte grame de făină are nevoie?",
+    "optiuni": [
+     "180 de grame",
+     "225 de grame",
+     "450 de grame",
+     "300 de grame"
+    ]
+   },
+   "en": {
+    "text": "A pancake recipe for 2 people requires 150 grams of flour. Cristian wants to make the same recipe for 3 people, keeping the same proportions.",
+    "intrebare": "How many grams of flour are needed?",
+    "optiuni": [
+     "180 grams",
+     "225 grams",
+     "450 grams",
+     "300 grams"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C04-2",
+   "sablon": "C04",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "O rețetă de clătite pentru 4 persoane cere 700 de grame de făină. Ana vrea să pregătească aceeași rețetă pentru 6 persoane, păstrând aceleași proporții.",
+    "intrebare": "De câte grame de făină are nevoie?",
+    "optiuni": [
+     "1225 de grame",
+     "760 de grame",
+     "4200 de grame",
+     "1050 de grame"
+    ]
+   },
+   "en": {
+    "text": "A pancake recipe for 4 people requires 700 grams of flour. Ana wants to make the same recipe for 6 people, keeping the same proportions.",
+    "intrebare": "How many grams of flour are needed?",
+    "optiuni": [
+     "1225 grams",
+     "760 grams",
+     "4200 grams",
+     "1050 grams"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C04-3",
+   "sablon": "C04",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "O rețetă de clătite pentru 2 persoane cere 400 de grame de făină. Mihai vrea să pregătească aceeași rețetă pentru 10 persoane, păstrând aceleași proporții.",
+    "intrebare": "De câte grame de făină are nevoie?",
+    "optiuni": [
+     "2200 de grame",
+     "4000 de grame",
+     "500 de grame",
+     "2000 de grame"
+    ]
+   },
+   "en": {
+    "text": "A pancake recipe for 2 people requires 400 grams of flour. Mihai wants to make the same recipe for 10 people, keeping the same proportions.",
+    "intrebare": "How many grams of flour are needed?",
+    "optiuni": [
+     "2200 grams",
+     "4000 grams",
+     "500 grams",
+     "2000 grams"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C04-4",
+   "sablon": "C04",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "O rețetă de clătite pentru 4 persoane cere 300 de grame de făină. Maria vrea să pregătească aceeași rețetă pentru 8 persoane, păstrând aceleași proporții.",
+    "intrebare": "De câte grame de făină are nevoie?",
+    "optiuni": [
+     "380 de grame",
+     "675 de grame",
+     "2400 de grame",
+     "600 de grame"
+    ]
+   },
+   "en": {
+    "text": "A pancake recipe for 4 people requires 300 grams of flour. Maria wants to make the same recipe for 8 people, keeping the same proportions.",
+    "intrebare": "How many grams of flour are needed?",
+    "optiuni": [
+     "380 grams",
+     "675 grams",
+     "2400 grams",
+     "600 grams"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C04-5",
+   "sablon": "C04",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "O rețetă de clătite pentru 4 persoane cere 600 de grame de făină. Sorin vrea să pregătească aceeași rețetă pentru 8 persoane, păstrând aceleași proporții.",
+    "intrebare": "De câte grame de făină are nevoie?",
+    "optiuni": [
+     "680 de grame",
+     "1200 de grame",
+     "4800 de grame",
+     "1350 de grame"
+    ]
+   },
+   "en": {
+    "text": "A pancake recipe for 4 people requires 600 grams of flour. Sorin wants to make the same recipe for 8 people, keeping the same proportions.",
+    "intrebare": "How many grams of flour are needed?",
+    "optiuni": [
+     "680 grams",
+     "1200 grams",
+     "4800 grams",
+     "1350 grams"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C04-6",
+   "sablon": "C04",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "O rețetă de clătite pentru 4 persoane cere 600 de grame de făină. Adrian vrea să pregătească aceeași rețetă pentru 3 persoane, păstrând aceleași proporții.",
+    "intrebare": "De câte grame de făină are nevoie?",
+    "optiuni": [
+     "1800 de grame",
+     "450 de grame",
+     "600 de grame",
+     "630 de grame"
+    ]
+   },
+   "en": {
+    "text": "A pancake recipe for 4 people requires 600 grams of flour. Adrian wants to make the same recipe for 3 people, keeping the same proportions.",
+    "intrebare": "How many grams of flour are needed?",
+    "optiuni": [
+     "1800 grams",
+     "450 grams",
+     "600 grams",
+     "630 grams"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C05-1",
+   "sablon": "C05",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "O pereche de ghete costă 200 de lei. În această săptămână, magazinul oferă o reducere de 25% la toată încălțămintea.",
+    "intrebare": "Cât costă ghetele după reducere?",
+    "optiuni": [
+     "175 de lei",
+     "50 de lei",
+     "140 de lei",
+     "150 de lei"
+    ]
+   },
+   "en": {
+    "text": "A pair of boots costs 200 lei. This week, the shop offers a 25% discount on all footwear.",
+    "intrebare": "How much do the boots cost after the discount?",
+    "optiuni": [
+     "175 lei",
+     "50 lei",
+     "140 lei",
+     "150 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C05-2",
+   "sablon": "C05",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "O pereche de ghete costă 80 de lei. În această săptămână, magazinul oferă o reducere de 25% la toată încălțămintea.",
+    "intrebare": "Cât costă ghetele după reducere?",
+    "optiuni": [
+     "60 de lei",
+     "55 de lei",
+     "20 de lei",
+     "50 de lei"
+    ]
+   },
+   "en": {
+    "text": "A pair of boots costs 80 lei. This week, the shop offers a 25% discount on all footwear.",
+    "intrebare": "How much do the boots cost after the discount?",
+    "optiuni": [
+     "60 lei",
+     "55 lei",
+     "20 lei",
+     "50 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C05-3",
+   "sablon": "C05",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "O pereche de ghete costă 300 de lei. În această săptămână, magazinul oferă o reducere de 10% la toată încălțămintea.",
+    "intrebare": "Cât costă ghetele după reducere?",
+    "optiuni": [
+     "30 de lei",
+     "260 de lei",
+     "290 de lei",
+     "270 de lei"
+    ]
+   },
+   "en": {
+    "text": "A pair of boots costs 300 lei. This week, the shop offers a 10% discount on all footwear.",
+    "intrebare": "How much do the boots cost after the discount?",
+    "optiuni": [
+     "30 lei",
+     "260 lei",
+     "290 lei",
+     "270 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C05-4",
+   "sablon": "C05",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "O pereche de ghete costă 190 de lei. În această săptămână, magazinul oferă o reducere de 20% la toată încălțămintea.",
+    "intrebare": "Cât costă ghetele după reducere?",
+    "optiuni": [
+     "152 de lei",
+     "38 de lei",
+     "170 de lei",
+     "142 de lei"
+    ]
+   },
+   "en": {
+    "text": "A pair of boots costs 190 lei. This week, the shop offers a 20% discount on all footwear.",
+    "intrebare": "How much do the boots cost after the discount?",
+    "optiuni": [
+     "152 lei",
+     "38 lei",
+     "170 lei",
+     "142 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C05-5",
+   "sablon": "C05",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "O pereche de ghete costă 380 de lei. În această săptămână, magazinul oferă o reducere de 50% la toată încălțămintea.",
+    "intrebare": "Cât costă ghetele după reducere?",
+    "optiuni": [
+     "180 de lei",
+     "200 de lei",
+     "190 de lei",
+     "330 de lei"
+    ]
+   },
+   "en": {
+    "text": "A pair of boots costs 380 lei. This week, the shop offers a 50% discount on all footwear.",
+    "intrebare": "How much do the boots cost after the discount?",
+    "optiuni": [
+     "180 lei",
+     "200 lei",
+     "190 lei",
+     "330 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C05-6",
+   "sablon": "C05",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "O pereche de ghete costă 120 de lei. În această săptămână, magazinul oferă o reducere de 10% la toată încălțămintea.",
+    "intrebare": "Cât costă ghetele după reducere?",
+    "optiuni": [
+     "110 lei",
+     "108 lei",
+     "12 lei",
+     "98 de lei"
+    ]
+   },
+   "en": {
+    "text": "A pair of boots costs 120 lei. This week, the shop offers a 10% discount on all footwear.",
+    "intrebare": "How much do the boots cost after the discount?",
+    "optiuni": [
+     "110 lei",
+     "108 lei",
+     "12 lei",
+     "98 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C06-1",
+   "sablon": "C06",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "O mașină de spălat costă 740 de lei. Cumpărătorul plătește un avans de 300 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.",
+    "intrebare": "Cât este o rată lunară?",
+    "optiuni": [
+     "260 de lei",
+     "110 lei",
+     "120 de lei",
+     "185 de lei"
+    ]
+   },
+   "en": {
+    "text": "A washing machine costs 740 lei. The buyer pays a down payment of 300 lei, and the rest in 4 equal monthly instalments, with no interest.",
+    "intrebare": "How much is one monthly instalment?",
+    "optiuni": [
+     "260 lei",
+     "110 lei",
+     "120 lei",
+     "185 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C06-2",
+   "sablon": "C06",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "O mașină de spălat costă 1900 de lei. Cumpărătorul plătește un avans de 400 de lei, iar restul îl achită în 6 rate lunare egale, fără dobândă.",
+    "intrebare": "Cât este o rată lunară?",
+    "optiuni": [
+     "383 de lei",
+     "260 de lei",
+     "316 lei",
+     "250 de lei"
+    ]
+   },
+   "en": {
+    "text": "A washing machine costs 1900 lei. The buyer pays a down payment of 400 lei, and the rest in 6 equal monthly instalments, with no interest.",
+    "intrebare": "How much is one monthly instalment?",
+    "optiuni": [
+     "383 lei",
+     "260 lei",
+     "316 lei",
+     "250 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C06-3",
+   "sablon": "C06",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "O mașină de spălat costă 2440 de lei. Cumpărătorul plătește un avans de 400 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.",
+    "intrebare": "Cât este o rată lunară?",
+    "optiuni": [
+     "610 lei",
+     "520 de lei",
+     "710 lei",
+     "510 lei"
+    ]
+   },
+   "en": {
+    "text": "A washing machine costs 2440 lei. The buyer pays a down payment of 400 lei, and the rest in 4 equal monthly instalments, with no interest.",
+    "intrebare": "How much is one monthly instalment?",
+    "optiuni": [
+     "610 lei",
+     "520 lei",
+     "710 lei",
+     "510 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C06-4",
+   "sablon": "C06",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "O mașină de spălat costă 1390 de lei. Cumpărătorul plătește un avans de 350 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.",
+    "intrebare": "Cât este o rată lunară?",
+    "optiuni": [
+     "270 de lei",
+     "435 de lei",
+     "260 de lei",
+     "347 de lei"
+    ]
+   },
+   "en": {
+    "text": "A washing machine costs 1390 lei. The buyer pays a down payment of 350 lei, and the rest in 4 equal monthly instalments, with no interest.",
+    "intrebare": "How much is one monthly instalment?",
+    "optiuni": [
+     "270 lei",
+     "435 lei",
+     "260 lei",
+     "347 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C06-5",
+   "sablon": "C06",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "O mașină de spălat costă 1070 de lei. Cumpărătorul plătește un avans de 350 de lei, iar restul îl achită în 6 rate lunare egale, fără dobândă.",
+    "intrebare": "Cât este o rată lunară?",
+    "optiuni": [
+     "120 de lei",
+     "236 de lei",
+     "130 de lei",
+     "178 de lei"
+    ]
+   },
+   "en": {
+    "text": "A washing machine costs 1070 lei. The buyer pays a down payment of 350 lei, and the rest in 6 equal monthly instalments, with no interest.",
+    "intrebare": "How much is one monthly instalment?",
+    "optiuni": [
+     "120 lei",
+     "236 lei",
+     "130 lei",
+     "178 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C06-6",
+   "sablon": "C06",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "O mașină de spălat costă 2320 de lei. Cumpărătorul plătește un avans de 200 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.",
+    "intrebare": "Cât este o rată lunară?",
+    "optiuni": [
+     "630 de lei",
+     "580 de lei",
+     "540 de lei",
+     "530 de lei"
+    ]
+   },
+   "en": {
+    "text": "A washing machine costs 2320 lei. The buyer pays a down payment of 200 lei, and the rest in 4 equal monthly instalments, with no interest.",
+    "intrebare": "How much is one monthly instalment?",
+    "optiuni": [
+     "630 lei",
+     "580 lei",
+     "540 lei",
+     "530 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C07-1",
+   "sablon": "C07",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "O mașină consumă 6 litri de benzină la 100 de kilometri. Familia pleacă într-o călătorie de 300 de kilometri, iar benzina costă 6 lei litrul.",
+    "intrebare": "Cât costă benzina pentru toată călătoria?",
+    "optiuni": [
+     "144 de lei",
+     "108 lei",
+     "18 lei",
+     "36 de lei"
+    ]
+   },
+   "en": {
+    "text": "A car uses 6 litres of petrol per 100 kilometres. The family goes on a 300 kilometre trip, and petrol costs 6 lei per litre.",
+    "intrebare": "How much does the petrol for the whole trip cost?",
+    "optiuni": [
+     "144 lei",
+     "108 lei",
+     "18 lei",
+     "36 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C07-2",
+   "sablon": "C07",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "O mașină consumă 6 litri de benzină la 100 de kilometri. Familia pleacă într-o călătorie de 400 de kilometri, iar benzina costă 8 lei litrul.",
+    "intrebare": "Cât costă benzina pentru toată călătoria?",
+    "optiuni": [
+     "24 de lei",
+     "192 de lei",
+     "240 de lei",
+     "48 de lei"
+    ]
+   },
+   "en": {
+    "text": "A car uses 6 litres of petrol per 100 kilometres. The family goes on a 400 kilometre trip, and petrol costs 8 lei per litre.",
+    "intrebare": "How much does the petrol for the whole trip cost?",
+    "optiuni": [
+     "24 lei",
+     "192 lei",
+     "240 lei",
+     "48 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C07-3",
+   "sablon": "C07",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "O mașină consumă 9 litri de benzină la 100 de kilometri. Familia pleacă într-o călătorie de 500 de kilometri, iar benzina costă 6 lei litrul.",
+    "intrebare": "Cât costă benzina pentru toată călătoria?",
+    "optiuni": [
+     "324 de lei",
+     "54 de lei",
+     "270 de lei",
+     "45 de lei"
+    ]
+   },
+   "en": {
+    "text": "A car uses 9 litres of petrol per 100 kilometres. The family goes on a 500 kilometre trip, and petrol costs 6 lei per litre.",
+    "intrebare": "How much does the petrol for the whole trip cost?",
+    "optiuni": [
+     "324 lei",
+     "54 lei",
+     "270 lei",
+     "45 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C07-4",
+   "sablon": "C07",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "O mașină consumă 5 litri de benzină la 100 de kilometri. Familia pleacă într-o călătorie de 300 de kilometri, iar benzina costă 7 lei litrul.",
+    "intrebare": "Cât costă benzina pentru toată călătoria?",
+    "optiuni": [
+     "15 lei",
+     "140 de lei",
+     "35 de lei",
+     "105 lei"
+    ]
+   },
+   "en": {
+    "text": "A car uses 5 litres of petrol per 100 kilometres. The family goes on a 300 kilometre trip, and petrol costs 7 lei per litre.",
+    "intrebare": "How much does the petrol for the whole trip cost?",
+    "optiuni": [
+     "15 lei",
+     "140 lei",
+     "35 lei",
+     "105 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C07-5",
+   "sablon": "C07",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "O mașină consumă 8 litri de benzină la 100 de kilometri. Familia pleacă într-o călătorie de 400 de kilometri, iar benzina costă 7 lei litrul.",
+    "intrebare": "Cât costă benzina pentru toată călătoria?",
+    "optiuni": [
+     "56 de lei",
+     "32 de lei",
+     "224 de lei",
+     "280 de lei"
+    ]
+   },
+   "en": {
+    "text": "A car uses 8 litres of petrol per 100 kilometres. The family goes on a 400 kilometre trip, and petrol costs 7 lei per litre.",
+    "intrebare": "How much does the petrol for the whole trip cost?",
+    "optiuni": [
+     "56 lei",
+     "32 lei",
+     "224 lei",
+     "280 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C07-6",
+   "sablon": "C07",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "O mașină consumă 6 litri de benzină la 100 de kilometri. Familia pleacă într-o călătorie de 400 de kilometri, iar benzina costă 7 lei litrul.",
+    "intrebare": "Cât costă benzina pentru toată călătoria?",
+    "optiuni": [
+     "24 de lei",
+     "210 lei",
+     "168 de lei",
+     "42 de lei"
+    ]
+   },
+   "en": {
+    "text": "A car uses 6 litres of petrol per 100 kilometres. The family goes on a 400 kilometre trip, and petrol costs 7 lei per litre.",
+    "intrebare": "How much does the petrol for the whole trip cost?",
+    "optiuni": [
+     "24 lei",
+     "210 lei",
+     "168 lei",
+     "42 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C08-1",
+   "sablon": "C08",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "Gabriel pune deoparte câte 80 de lei în fiecare săptămână, timp de 6 săptămâni. La sfârșit, cheltuiește 210 lei pe un cadou.",
+    "intrebare": "Câți lei îi rămân după ce cumpără cadoul?",
+    "optiuni": [
+     "480 de lei",
+     "270 de lei",
+     "190 de lei",
+     "690 de lei"
+    ]
+   },
+   "en": {
+    "text": "Gabriel saves 80 lei every week for 6 weeks. At the end, they spend 210 lei on a present.",
+    "intrebare": "How many lei are left after buying the present?",
+    "optiuni": [
+     "480 lei",
+     "270 lei",
+     "190 lei",
+     "690 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C08-2",
+   "sablon": "C08",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "Elena pune deoparte câte 50 de lei în fiecare săptămână, timp de 11 săptămâni. La sfârșit, cheltuiește 150 de lei pe un cadou.",
+    "intrebare": "Câți lei îi rămân după ce cumpără cadoul?",
+    "optiuni": [
+     "550 de lei",
+     "700 de lei",
+     "350 de lei",
+     "400 de lei"
+    ]
+   },
+   "en": {
+    "text": "Elena saves 50 lei every week for 11 weeks. At the end, they spend 150 lei on a present.",
+    "intrebare": "How many lei are left after buying the present?",
+    "optiuni": [
+     "550 lei",
+     "700 lei",
+     "350 lei",
+     "400 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C08-3",
+   "sablon": "C08",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "Lucian pune deoparte câte 60 de lei în fiecare săptămână, timp de 11 săptămâni. La sfârșit, cheltuiește 130 de lei pe un cadou.",
+    "intrebare": "Câți lei îi rămân după ce cumpără cadoul?",
+    "optiuni": [
+     "660 de lei",
+     "530 de lei",
+     "790 de lei",
+     "470 de lei"
+    ]
+   },
+   "en": {
+    "text": "Lucian saves 60 lei every week for 11 weeks. At the end, they spend 130 lei on a present.",
+    "intrebare": "How many lei are left after buying the present?",
+    "optiuni": [
+     "660 lei",
+     "530 lei",
+     "790 lei",
+     "470 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C08-4",
+   "sablon": "C08",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "Marius pune deoparte câte 90 de lei în fiecare săptămână, timp de 11 săptămâni. La sfârșit, cheltuiește 260 de lei pe un cadou.",
+    "intrebare": "Câți lei îi rămân după ce cumpără cadoul?",
+    "optiuni": [
+     "730 de lei",
+     "1250 de lei",
+     "640 de lei",
+     "990 de lei"
+    ]
+   },
+   "en": {
+    "text": "Marius saves 90 lei every week for 11 weeks. At the end, they spend 260 lei on a present.",
+    "intrebare": "How many lei are left after buying the present?",
+    "optiuni": [
+     "730 lei",
+     "1250 lei",
+     "640 lei",
+     "990 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C08-5",
+   "sablon": "C08",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "Sorina pune deoparte câte 90 de lei în fiecare săptămână, timp de 10 săptămâni. La sfârșit, cheltuiește 400 de lei pe un cadou.",
+    "intrebare": "Câți lei îi rămân după ce cumpără cadoul?",
+    "optiuni": [
+     "500 de lei",
+     "1300 de lei",
+     "900 de lei",
+     "410 lei"
+    ]
+   },
+   "en": {
+    "text": "Sorina saves 90 lei every week for 10 weeks. At the end, they spend 400 lei on a present.",
+    "intrebare": "How many lei are left after buying the present?",
+    "optiuni": [
+     "500 lei",
+     "1300 lei",
+     "900 lei",
+     "410 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C08-6",
+   "sablon": "C08",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "Florin pune deoparte câte 60 de lei în fiecare săptămână, timp de 5 săptămâni. La sfârșit, cheltuiește 130 de lei pe un cadou.",
+    "intrebare": "Câți lei îi rămân după ce cumpără cadoul?",
+    "optiuni": [
+     "300 de lei",
+     "110 lei",
+     "430 de lei",
+     "170 de lei"
+    ]
+   },
+   "en": {
+    "text": "Florin saves 60 lei every week for 5 weeks. At the end, they spend 130 lei on a present.",
+    "intrebare": "How many lei are left after buying the present?",
+    "optiuni": [
+     "300 lei",
+     "110 lei",
+     "430 lei",
+     "170 lei"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C09-1",
+   "sablon": "C09",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "Fiica are acum 14 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
+    "intrebare": "Câți ani va avea mama peste 8 ani?",
+    "optiuni": [
+     "22 de ani",
+     "64 de ani",
+     "48 de ani",
+     "56 de ani"
+    ]
+   },
+   "en": {
+    "text": "The daughter is now 14 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
+    "intrebare": "How old will the mother be in 8 years?",
+    "optiuni": [
+     "22 years",
+     "64 years",
+     "48 years",
+     "56 years"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C09-2",
+   "sablon": "C09",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "Fiica are acum 6 ani, iar mama ei are de 3 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
+    "intrebare": "Câți ani va avea mama peste 6 ani?",
+    "optiuni": [
+     "27 de ani",
+     "18 ani",
+     "12 ani",
+     "24 de ani"
+    ]
+   },
+   "en": {
+    "text": "The daughter is now 6 years old, and her mother is 3 times the daughter's age. Both celebrate their birthdays in the same month.",
+    "intrebare": "How old will the mother be in 6 years?",
+    "optiuni": [
+     "27 years",
+     "18 years",
+     "12 years",
+     "24 years"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C09-3",
+   "sablon": "C09",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "Fiica are acum 13 ani, iar mama ei are de 3 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
+    "intrebare": "Câți ani va avea mama peste 6 ani?",
+    "optiuni": [
+     "39 de ani",
+     "19 ani",
+     "45 de ani",
+     "33 de ani"
+    ]
+   },
+   "en": {
+    "text": "The daughter is now 13 years old, and her mother is 3 times the daughter's age. Both celebrate their birthdays in the same month.",
+    "intrebare": "How old will the mother be in 6 years?",
+    "optiuni": [
+     "39 years",
+     "19 years",
+     "45 years",
+     "33 years"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C09-4",
+   "sablon": "C09",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "Fiica are acum 7 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
+    "intrebare": "Câți ani va avea mama peste 2 ani?",
+    "optiuni": [
+     "9 ani",
+     "28 de ani",
+     "30 de ani",
+     "26 de ani"
+    ]
+   },
+   "en": {
+    "text": "The daughter is now 7 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
+    "intrebare": "How old will the mother be in 2 years?",
+    "optiuni": [
+     "9 years",
+     "28 years",
+     "30 years",
+     "26 years"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C09-5",
+   "sablon": "C09",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "Fiica are acum 13 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
+    "intrebare": "Câți ani va avea mama peste 6 ani?",
+    "optiuni": [
+     "52 de ani",
+     "58 de ani",
+     "19 ani",
+     "46 de ani"
+    ]
+   },
+   "en": {
+    "text": "The daughter is now 13 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
+    "intrebare": "How old will the mother be in 6 years?",
+    "optiuni": [
+     "52 years",
+     "58 years",
+     "19 years",
+     "46 years"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C09-6",
+   "sablon": "C09",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "Fiica are acum 6 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
+    "intrebare": "Câți ani va avea mama peste 3 ani?",
+    "optiuni": [
+     "21 de ani",
+     "24 de ani",
+     "27 de ani",
+     "9 ani"
+    ]
+   },
+   "en": {
+    "text": "The daughter is now 6 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
+    "intrebare": "How old will the mother be in 3 years?",
+    "optiuni": [
+     "21 years",
+     "24 years",
+     "27 years",
+     "9 years"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C10-1",
+   "sablon": "C10",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "Irina lucrează 4 zile pe săptămână, de la ora 08:00 până la ora 17:30. În fiecare zi are o pauză de masă de 30 de minute, care nu se plătește.",
+    "intrebare": "Câte ore plătite lucrează pe săptămână?",
+    "optiuni": [
+     "40 de ore",
+     "36 de ore",
+     "45 de ore",
+     "38 de ore"
+    ]
+   },
+   "en": {
+    "text": "Irina works 4 days a week, from 08:00 to 17:30. Every day there is an unpaid lunch break of 30 minutes.",
+    "intrebare": "How many paid hours does this person work per week?",
+    "optiuni": [
+     "40 hours",
+     "36 hours",
+     "45 hours",
+     "38 hours"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C10-2",
+   "sablon": "C10",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "Lucian lucrează 4 zile pe săptămână, de la ora 09:00 până la ora 18:00. În fiecare zi are o pauză de masă de 60 de minute, care nu se plătește.",
+    "intrebare": "Câte ore plătite lucrează pe săptămână?",
+    "optiuni": [
+     "32 de ore",
+     "40 de ore",
+     "36 de ore",
+     "33 de ore"
+    ]
+   },
+   "en": {
+    "text": "Lucian works 4 days a week, from 09:00 to 18:00. Every day there is an unpaid lunch break of 60 minutes.",
+    "intrebare": "How many paid hours does this person work per week?",
+    "optiuni": [
+     "32 hours",
+     "40 hours",
+     "36 hours",
+     "33 hours"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C10-3",
+   "sablon": "C10",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "Ana lucrează 4 zile pe săptămână, de la ora 09:30 până la ora 19:00. În fiecare zi are o pauză de masă de 30 de minute, care nu se plătește.",
+    "intrebare": "Câte ore plătite lucrează pe săptămână?",
+    "optiuni": [
+     "38 de ore",
+     "40 de ore",
+     "45 de ore",
+     "36 de ore"
+    ]
+   },
+   "en": {
+    "text": "Ana works 4 days a week, from 09:30 to 19:00. Every day there is an unpaid lunch break of 30 minutes.",
+    "intrebare": "How many paid hours does this person work per week?",
+    "optiuni": [
+     "38 hours",
+     "40 hours",
+     "45 hours",
+     "36 hours"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C10-4",
+   "sablon": "C10",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "Simona lucrează 4 zile pe săptămână, de la ora 07:30 până la ora 16:00. În fiecare zi are o pauză de masă de 30 de minute, care nu se plătește.",
+    "intrebare": "Câte ore plătite lucrează pe săptămână?",
+    "optiuni": [
+     "40 de ore",
+     "34 de ore",
+     "36 de ore",
+     "32 de ore"
+    ]
+   },
+   "en": {
+    "text": "Simona works 4 days a week, from 07:30 to 16:00. Every day there is an unpaid lunch break of 30 minutes.",
+    "intrebare": "How many paid hours does this person work per week?",
+    "optiuni": [
+     "40 hours",
+     "34 hours",
+     "36 hours",
+     "32 hours"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "C10-5",
+   "sablon": "C10",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "Ioana lucrează 5 zile pe săptămână, de la ora 08:30 până la ora 18:30. În fiecare zi are o pauză de masă de 60 de minute, care nu se plătește.",
+    "intrebare": "Câte ore plătite lucrează pe săptămână?",
+    "optiuni": [
+     "45 de ore",
+     "50 de ore",
+     "36 de ore",
+     "46 de ore"
+    ]
+   },
+   "en": {
+    "text": "Ioana works 5 days a week, from 08:30 to 18:30. Every day there is an unpaid lunch break of 60 minutes.",
+    "intrebare": "How many paid hours does this person work per week?",
+    "optiuni": [
+     "45 hours",
+     "50 hours",
+     "36 hours",
+     "46 hours"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C10-6",
+   "sablon": "C10",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "Elena lucrează 4 zile pe săptămână, de la ora 08:00 până la ora 18:00. În fiecare zi are o pauză de masă de 60 de minute, care nu se plătește.",
+    "intrebare": "Câte ore plătite lucrează pe săptămână?",
+    "optiuni": [
+     "37 de ore",
+     "36 de ore",
+     "45 de ore",
+     "40 de ore"
+    ]
+   },
+   "en": {
+    "text": "Elena works 4 days a week, from 08:00 to 18:00. Every day there is an unpaid lunch break of 60 minutes.",
+    "intrebare": "How many paid hours does this person work per week?",
+    "optiuni": [
+     "37 hours",
+     "36 hours",
+     "45 hours",
+     "40 hours"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C11-1",
+   "sablon": "C11",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "La o parcare, prima oră costă 6 lei, iar fiecare oră următoare costă 2 lei. O mașină stă în parcare exact 7 ore.",
+    "intrebare": "Cât plătește șoferul?",
+    "optiuni": [
+     "14 lei",
+     "42 de lei",
+     "18 lei",
+     "20 de lei"
+    ]
+   },
+   "en": {
+    "text": "In a car park, the first hour costs 6 lei and each following hour costs 2 lei. A car is parked for exactly 7 hours.",
+    "intrebare": "How much does the driver pay?",
+    "optiuni": [
+     "14 lei",
+     "42 lei",
+     "18 lei",
+     "20 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C11-2",
+   "sablon": "C11",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "La o parcare, prima oră costă 7 lei, iar fiecare oră următoare costă 4 lei. O mașină stă în parcare exact 5 ore.",
+    "intrebare": "Cât plătește șoferul?",
+    "optiuni": [
+     "35 de lei",
+     "27 de lei",
+     "23 de lei",
+     "20 de lei"
+    ]
+   },
+   "en": {
+    "text": "In a car park, the first hour costs 7 lei and each following hour costs 4 lei. A car is parked for exactly 5 hours.",
+    "intrebare": "How much does the driver pay?",
+    "optiuni": [
+     "35 lei",
+     "27 lei",
+     "23 lei",
+     "20 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C11-3",
+   "sablon": "C11",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "La o parcare, prima oră costă 6 lei, iar fiecare oră următoare costă 4 lei. O mașină stă în parcare exact 7 ore.",
+    "intrebare": "Cât plătește șoferul?",
+    "optiuni": [
+     "34 de lei",
+     "42 de lei",
+     "30 de lei",
+     "28 de lei"
+    ]
+   },
+   "en": {
+    "text": "In a car park, the first hour costs 6 lei and each following hour costs 4 lei. A car is parked for exactly 7 hours.",
+    "intrebare": "How much does the driver pay?",
+    "optiuni": [
+     "34 lei",
+     "42 lei",
+     "30 lei",
+     "28 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C11-4",
+   "sablon": "C11",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "La o parcare, prima oră costă 8 lei, iar fiecare oră următoare costă 4 lei. O mașină stă în parcare exact 4 ore.",
+    "intrebare": "Cât plătește șoferul?",
+    "optiuni": [
+     "16 lei",
+     "32 de lei",
+     "20 de lei",
+     "24 de lei"
+    ]
+   },
+   "en": {
+    "text": "In a car park, the first hour costs 8 lei and each following hour costs 4 lei. A car is parked for exactly 4 hours.",
+    "intrebare": "How much does the driver pay?",
+    "optiuni": [
+     "16 lei",
+     "32 lei",
+     "20 lei",
+     "24 lei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C11-5",
+   "sablon": "C11",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "La o parcare, prima oră costă 5 lei, iar fiecare oră următoare costă 4 lei. O mașină stă în parcare exact 4 ore.",
+    "intrebare": "Cât plătește șoferul?",
+    "optiuni": [
+     "20 de lei",
+     "17 lei",
+     "16 lei",
+     "21 de lei"
+    ]
+   },
+   "en": {
+    "text": "In a car park, the first hour costs 5 lei and each following hour costs 4 lei. A car is parked for exactly 4 hours.",
+    "intrebare": "How much does the driver pay?",
+    "optiuni": [
+     "20 lei",
+     "17 lei",
+     "16 lei",
+     "21 lei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "C11-6",
+   "sablon": "C11",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "La o parcare, prima oră costă 8 lei, iar fiecare oră următoare costă 2 lei. O mașină stă în parcare exact 4 ore.",
+    "intrebare": "Cât plătește șoferul?",
+    "optiuni": [
+     "14 lei",
+     "8 lei",
+     "32 de lei",
+     "16 lei"
+    ]
+   },
+   "en": {
+    "text": "In a car park, the first hour costs 8 lei and each following hour costs 2 lei. A car is parked for exactly 4 hours.",
+    "intrebare": "How much does the driver pay?",
+    "optiuni": [
+     "14 lei",
+     "8 lei",
+     "32 lei",
+     "16 lei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C12-1",
+   "sablon": "C12",
+   "tip": "calcul",
+   "instanta": 1,
+   "ro": {
+    "text": "Pentru o petrecere, organizatorii au nevoie de 28 de pahare. Paharele se vând doar în cutii întregi, a câte 8 bucăți într-o cutie.",
+    "intrebare": "Câte cutii trebuie cumpărate, cel puțin?",
+    "optiuni": [
+     "14 cutii",
+     "5 cutii",
+     "4 cutii",
+     "3 cutii"
+    ]
+   },
+   "en": {
+    "text": "For a party, the organisers need 28 glasses. Glasses are sold only in whole boxes of 8.",
+    "intrebare": "What is the smallest number of boxes they must buy?",
+    "optiuni": [
+     "14 boxes",
+     "5 boxes",
+     "4 boxes",
+     "3 boxes"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C12-2",
+   "sablon": "C12",
+   "tip": "calcul",
+   "instanta": 2,
+   "ro": {
+    "text": "Pentru o petrecere, organizatorii au nevoie de 63 de pahare. Paharele se vând doar în cutii întregi, a câte 8 bucăți într-o cutie.",
+    "intrebare": "Câte cutii trebuie cumpărate, cel puțin?",
+    "optiuni": [
+     "31 de cutii",
+     "7 cutii",
+     "8 cutii",
+     "9 cutii"
+    ]
+   },
+   "en": {
+    "text": "For a party, the organisers need 63 glasses. Glasses are sold only in whole boxes of 8.",
+    "intrebare": "What is the smallest number of boxes they must buy?",
+    "optiuni": [
+     "31 boxes",
+     "7 boxes",
+     "8 boxes",
+     "9 boxes"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "C12-3",
+   "sablon": "C12",
+   "tip": "calcul",
+   "instanta": 3,
+   "ro": {
+    "text": "Pentru o petrecere, organizatorii au nevoie de 47 de pahare. Paharele se vând doar în cutii întregi, a câte 12 bucăți într-o cutie.",
+    "intrebare": "Câte cutii trebuie cumpărate, cel puțin?",
+    "optiuni": [
+     "4 cutii",
+     "5 cutii",
+     "3 cutii",
+     "23 de cutii"
+    ]
+   },
+   "en": {
+    "text": "For a party, the organisers need 47 glasses. Glasses are sold only in whole boxes of 12.",
+    "intrebare": "What is the smallest number of boxes they must buy?",
+    "optiuni": [
+     "4 boxes",
+     "5 boxes",
+     "3 boxes",
+     "23 boxes"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C12-4",
+   "sablon": "C12",
+   "tip": "calcul",
+   "instanta": 4,
+   "ro": {
+    "text": "Pentru o petrecere, organizatorii au nevoie de 71 de pahare. Paharele se vând doar în cutii întregi, a câte 10 bucăți într-o cutie.",
+    "intrebare": "Câte cutii trebuie cumpărate, cel puțin?",
+    "optiuni": [
+     "8 cutii",
+     "9 cutii",
+     "7 cutii",
+     "35 de cutii"
+    ]
+   },
+   "en": {
+    "text": "For a party, the organisers need 71 glasses. Glasses are sold only in whole boxes of 10.",
+    "intrebare": "What is the smallest number of boxes they must buy?",
+    "optiuni": [
+     "8 boxes",
+     "9 boxes",
+     "7 boxes",
+     "35 boxes"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C12-5",
+   "sablon": "C12",
+   "tip": "calcul",
+   "instanta": 5,
+   "ro": {
+    "text": "Pentru o petrecere, organizatorii au nevoie de 54 de pahare. Paharele se vând doar în cutii întregi, a câte 10 bucăți într-o cutie.",
+    "intrebare": "Câte cutii trebuie cumpărate, cel puțin?",
+    "optiuni": [
+     "6 cutii",
+     "27 de cutii",
+     "7 cutii",
+     "5 cutii"
+    ]
+   },
+   "en": {
+    "text": "For a party, the organisers need 54 glasses. Glasses are sold only in whole boxes of 10.",
+    "intrebare": "What is the smallest number of boxes they must buy?",
+    "optiuni": [
+     "6 boxes",
+     "27 boxes",
+     "7 boxes",
+     "5 boxes"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "C12-6",
+   "sablon": "C12",
+   "tip": "calcul",
+   "instanta": 6,
+   "ro": {
+    "text": "Pentru o petrecere, organizatorii au nevoie de 39 de pahare. Paharele se vând doar în cutii întregi, a câte 8 bucăți într-o cutie.",
+    "intrebare": "Câte cutii trebuie cumpărate, cel puțin?",
+    "optiuni": [
+     "6 cutii",
+     "19 cutii",
+     "5 cutii",
+     "4 cutii"
+    ]
+   },
+   "en": {
+    "text": "For a party, the organisers need 39 glasses. Glasses are sold only in whole boxes of 8.",
+    "intrebare": "What is the smallest number of boxes they must buy?",
+    "optiuni": [
+     "6 boxes",
+     "19 boxes",
+     "5 boxes",
+     "4 boxes"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E01-1",
+   "sablon": "E01",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Biblioteca județeană și-a schimbat programul de iarnă. Sala de lectură este deschisă de la ora 9:00, după cum urmează: marți până la ora 17:00; joi până la ora 19:00; vineri până la ora 20:00; sâmbătă până la ora 16:00. În celelalte zile, sala este închisă.",
+    "intrebare": "Până la ce oră este deschisă sala de lectură joi?",
+    "optiuni": [
+     "17:00",
+     "19:00",
+     "20:00",
+     "16:00"
+    ]
+   },
+   "en": {
+    "text": "The county library has changed its winter schedule. The reading room opens at 9:00, as follows: Tuesday until 17:00; Thursday until 19:00; Friday until 20:00; Saturday until 16:00. On the other days, the room is closed.",
+    "intrebare": "Until what time is the reading room open on Thursday?",
+    "optiuni": [
+     "17:00",
+     "19:00",
+     "20:00",
+     "16:00"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E01-2",
+   "sablon": "E01",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Biblioteca județeană și-a schimbat programul de iarnă. Sala de lectură este deschisă de la ora 9:00, după cum urmează: luni până la ora 18:00; marți până la ora 19:00; joi până la ora 16:00; sâmbătă până la ora 20:00. În celelalte zile, sala este închisă.",
+    "intrebare": "Până la ce oră este deschisă sala de lectură luni?",
+    "optiuni": [
+     "20:00",
+     "19:00",
+     "18:00",
+     "16:00"
+    ]
+   },
+   "en": {
+    "text": "The county library has changed its winter schedule. The reading room opens at 9:00, as follows: Monday until 18:00; Tuesday until 19:00; Thursday until 16:00; Saturday until 20:00. On the other days, the room is closed.",
+    "intrebare": "Until what time is the reading room open on Monday?",
+    "optiuni": [
+     "20:00",
+     "19:00",
+     "18:00",
+     "16:00"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E01-3",
+   "sablon": "E01",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Biblioteca județeană și-a schimbat programul de iarnă. Sala de lectură este deschisă de la ora 9:00, după cum urmează: luni până la ora 16:00; marți până la ora 17:00; miercuri până la ora 19:00; sâmbătă până la ora 18:00. În celelalte zile, sala este închisă.",
+    "intrebare": "Până la ce oră este deschisă sala de lectură luni?",
+    "optiuni": [
+     "18:00",
+     "19:00",
+     "16:00",
+     "17:00"
+    ]
+   },
+   "en": {
+    "text": "The county library has changed its winter schedule. The reading room opens at 9:00, as follows: Monday until 16:00; Tuesday until 17:00; Wednesday until 19:00; Saturday until 18:00. On the other days, the room is closed.",
+    "intrebare": "Until what time is the reading room open on Monday?",
+    "optiuni": [
+     "18:00",
+     "19:00",
+     "16:00",
+     "17:00"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E01-4",
+   "sablon": "E01",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Biblioteca județeană și-a schimbat programul de iarnă. Sala de lectură este deschisă de la ora 9:00, după cum urmează: marți până la ora 16:00; miercuri până la ora 18:00; vineri până la ora 20:00; sâmbătă până la ora 19:00. În celelalte zile, sala este închisă.",
+    "intrebare": "Până la ce oră este deschisă sala de lectură sâmbătă?",
+    "optiuni": [
+     "20:00",
+     "16:00",
+     "18:00",
+     "19:00"
+    ]
+   },
+   "en": {
+    "text": "The county library has changed its winter schedule. The reading room opens at 9:00, as follows: Tuesday until 16:00; Wednesday until 18:00; Friday until 20:00; Saturday until 19:00. On the other days, the room is closed.",
+    "intrebare": "Until what time is the reading room open on Saturday?",
+    "optiuni": [
+     "20:00",
+     "16:00",
+     "18:00",
+     "19:00"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E01-5",
+   "sablon": "E01",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Biblioteca județeană și-a schimbat programul de iarnă. Sala de lectură este deschisă de la ora 9:00, după cum urmează: luni până la ora 20:00; marți până la ora 19:00; vineri până la ora 18:00; sâmbătă până la ora 16:00. În celelalte zile, sala este închisă.",
+    "intrebare": "Până la ce oră este deschisă sala de lectură vineri?",
+    "optiuni": [
+     "18:00",
+     "20:00",
+     "19:00",
+     "16:00"
+    ]
+   },
+   "en": {
+    "text": "The county library has changed its winter schedule. The reading room opens at 9:00, as follows: Monday until 20:00; Tuesday until 19:00; Friday until 18:00; Saturday until 16:00. On the other days, the room is closed.",
+    "intrebare": "Until what time is the reading room open on Friday?",
+    "optiuni": [
+     "18:00",
+     "20:00",
+     "19:00",
+     "16:00"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E01-6",
+   "sablon": "E01",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Biblioteca județeană și-a schimbat programul de iarnă. Sala de lectură este deschisă de la ora 9:00, după cum urmează: marți până la ora 20:00; joi până la ora 16:00; vineri până la ora 18:00; sâmbătă până la ora 19:00. În celelalte zile, sala este închisă.",
+    "intrebare": "Până la ce oră este deschisă sala de lectură joi?",
+    "optiuni": [
+     "16:00",
+     "19:00",
+     "18:00",
+     "20:00"
+    ]
+   },
+   "en": {
+    "text": "The county library has changed its winter schedule. The reading room opens at 9:00, as follows: Tuesday until 20:00; Thursday until 16:00; Friday until 18:00; Saturday until 19:00. On the other days, the room is closed.",
+    "intrebare": "Until what time is the reading room open on Thursday?",
+    "optiuni": [
+     "16:00",
+     "19:00",
+     "18:00",
+     "20:00"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E02-1",
+   "sablon": "E02",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Vând apartament cu 3 camere, 92 de metri pătrați, la etajul 4 dintr-un bloc construit în 2005. Bucătăria și baia au fost renovate în 2019. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "intrebare": "La ce etaj se află apartamentul?",
+    "optiuni": [
+     "4",
+     "5",
+     "9",
+     "3"
+    ]
+   },
+   "en": {
+    "text": "Flat for sale: 3 rooms, 92 square metres, on floor 4 of a block built in 2005. The kitchen and the bathroom were renovated in 2019. The price is negotiable, and viewings are in the afternoon.",
+    "intrebare": "On which floor is the flat?",
+    "optiuni": [
+     "4",
+     "5",
+     "9",
+     "3"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E02-2",
+   "sablon": "E02",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Vând apartament cu 4 camere, 50 de metri pătrați, la etajul 8 dintr-un bloc construit în 1975. Bucătăria și baia au fost renovate în 2020. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "intrebare": "La ce etaj se află apartamentul?",
+    "optiuni": [
+     "8",
+     "4",
+     "9",
+     "5"
+    ]
+   },
+   "en": {
+    "text": "Flat for sale: 4 rooms, 50 square metres, on floor 8 of a block built in 1975. The kitchen and the bathroom were renovated in 2020. The price is negotiable, and viewings are in the afternoon.",
+    "intrebare": "On which floor is the flat?",
+    "optiuni": [
+     "8",
+     "4",
+     "9",
+     "5"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E02-3",
+   "sablon": "E02",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Vând apartament cu 4 camere, 75 de metri pătrați, la etajul 1 dintr-un bloc construit în 1976. Bucătăria și baia au fost renovate în 2018. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "intrebare": "La ce etaj se află apartamentul?",
+    "optiuni": [
+     "7",
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "en": {
+    "text": "Flat for sale: 4 rooms, 75 square metres, on floor 1 of a block built in 1976. The kitchen and the bathroom were renovated in 2018. The price is negotiable, and viewings are in the afternoon.",
+    "intrebare": "On which floor is the flat?",
+    "optiuni": [
+     "7",
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E02-4",
+   "sablon": "E02",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Vând apartament cu 2 camere, 55 de metri pătrați, la etajul 6 dintr-un bloc construit în 1995. Bucătăria și baia au fost renovate în 2022. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "intrebare": "La ce etaj se află apartamentul?",
+    "optiuni": [
+     "2",
+     "6",
+     "7",
+     "5"
+    ]
+   },
+   "en": {
+    "text": "Flat for sale: 2 rooms, 55 square metres, on floor 6 of a block built in 1995. The kitchen and the bathroom were renovated in 2022. The price is negotiable, and viewings are in the afternoon.",
+    "intrebare": "On which floor is the flat?",
+    "optiuni": [
+     "2",
+     "6",
+     "7",
+     "5"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E02-5",
+   "sablon": "E02",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Vând apartament cu 4 camere, 84 de metri pătrați, la etajul 1 dintr-un bloc construit în 1982. Bucătăria și baia au fost renovate în 2021. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "intrebare": "La ce etaj se află apartamentul?",
+    "optiuni": [
+     "1",
+     "8",
+     "2",
+     "4"
+    ]
+   },
+   "en": {
+    "text": "Flat for sale: 4 rooms, 84 square metres, on floor 1 of a block built in 1982. The kitchen and the bathroom were renovated in 2021. The price is negotiable, and viewings are in the afternoon.",
+    "intrebare": "On which floor is the flat?",
+    "optiuni": [
+     "1",
+     "8",
+     "2",
+     "4"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E02-6",
+   "sablon": "E02",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Vând apartament cu 2 camere, 59 de metri pătrați, la etajul 4 dintr-un bloc construit în 2009. Bucătăria și baia au fost renovate în 2020. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "intrebare": "La ce etaj se află apartamentul?",
+    "optiuni": [
+     "11",
+     "2",
+     "4",
+     "10"
+    ]
+   },
+   "en": {
+    "text": "Flat for sale: 2 rooms, 59 square metres, on floor 4 of a block built in 2009. The kitchen and the bathroom were renovated in 2020. The price is negotiable, and viewings are in the afternoon.",
+    "intrebare": "On which floor is the flat?",
+    "optiuni": [
+     "11",
+     "2",
+     "4",
+     "10"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E03-1",
+   "sablon": "E03",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Bună ziua, ședința de echipă programată marți în sala 6 se mută joi, la aceeași oră, 10:00, dar în sala 7, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "intrebare": "În ce zi are loc ședința?",
+    "optiuni": [
+     "joi",
+     "marți",
+     "luni",
+     "vineri"
+    ]
+   },
+   "en": {
+    "text": "Hello, the team meeting scheduled for Tuesday in room 6 is moving to Thursday, at the same time, 10:00, but in room 7, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "intrebare": "On which day does the meeting take place?",
+    "optiuni": [
+     "Thursday",
+     "Tuesday",
+     "Monday",
+     "Friday"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E03-2",
+   "sablon": "E03",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Bună ziua, ședința de echipă programată marți în sala 4 se mută miercuri, la aceeași oră, 12:00, dar în sala 3, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "intrebare": "În ce zi are loc ședința?",
+    "optiuni": [
+     "marți",
+     "miercuri",
+     "luni",
+     "vineri"
+    ]
+   },
+   "en": {
+    "text": "Hello, the team meeting scheduled for Tuesday in room 4 is moving to Wednesday, at the same time, 12:00, but in room 3, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "intrebare": "On which day does the meeting take place?",
+    "optiuni": [
+     "Tuesday",
+     "Wednesday",
+     "Monday",
+     "Friday"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E03-3",
+   "sablon": "E03",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Bună ziua, ședința de echipă programată vineri în sala 4 se mută joi, la aceeași oră, 12:00, dar în sala 6, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "intrebare": "În ce zi are loc ședința?",
+    "optiuni": [
+     "vineri",
+     "marți",
+     "miercuri",
+     "joi"
+    ]
+   },
+   "en": {
+    "text": "Hello, the team meeting scheduled for Friday in room 4 is moving to Thursday, at the same time, 12:00, but in room 6, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "intrebare": "On which day does the meeting take place?",
+    "optiuni": [
+     "Friday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E03-4",
+   "sablon": "E03",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Bună ziua, ședința de echipă programată vineri în sala 5 se mută joi, la aceeași oră, 14:00, dar în sala 4, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "intrebare": "În ce zi are loc ședința?",
+    "optiuni": [
+     "luni",
+     "vineri",
+     "miercuri",
+     "joi"
+    ]
+   },
+   "en": {
+    "text": "Hello, the team meeting scheduled for Friday in room 5 is moving to Thursday, at the same time, 14:00, but in room 4, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "intrebare": "On which day does the meeting take place?",
+    "optiuni": [
+     "Monday",
+     "Friday",
+     "Wednesday",
+     "Thursday"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E03-5",
+   "sablon": "E03",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Bună ziua, ședința de echipă programată vineri în sala 4 se mută joi, la aceeași oră, 11:00, dar în sala 2, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "intrebare": "În ce zi are loc ședința?",
+    "optiuni": [
+     "marți",
+     "joi",
+     "luni",
+     "vineri"
+    ]
+   },
+   "en": {
+    "text": "Hello, the team meeting scheduled for Friday in room 4 is moving to Thursday, at the same time, 11:00, but in room 2, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "intrebare": "On which day does the meeting take place?",
+    "optiuni": [
+     "Tuesday",
+     "Thursday",
+     "Monday",
+     "Friday"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E03-6",
+   "sablon": "E03",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Bună ziua, ședința de echipă programată joi în sala 4 se mută luni, la aceeași oră, 10:00, dar în sala 3, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "intrebare": "În ce zi are loc ședința?",
+    "optiuni": [
+     "joi",
+     "vineri",
+     "luni",
+     "marți"
+    ]
+   },
+   "en": {
+    "text": "Hello, the team meeting scheduled for Thursday in room 4 is moving to Monday, at the same time, 10:00, but in room 3, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "intrebare": "On which day does the meeting take place?",
+    "optiuni": [
+     "Thursday",
+     "Friday",
+     "Monday",
+     "Tuesday"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E04-1",
+   "sablon": "E04",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Autobuzul 14 pleacă dimineața din stația „Piața Mare” la orele: 06:00, 06:25, 07:35, 08:05, 08:15. Sâmbăta și duminica programul este redus.",
+    "intrebare": "Un călător ajunge în stație într-o zi lucrătoare la ora 06:12. La ce oră pleacă primul autobuz pe care îl poate prinde?",
+    "optiuni": [
+     "06:00",
+     "08:05",
+     "08:15",
+     "06:25"
+    ]
+   },
+   "en": {
+    "text": "Bus 14 leaves the “Piata Mare” stop in the morning at: 06:00, 06:25, 07:35, 08:05, 08:15. On Saturdays and Sundays the schedule is reduced.",
+    "intrebare": "A passenger arrives at the stop on a weekday at 06:12. At what time does the first bus they can catch leave?",
+    "optiuni": [
+     "06:00",
+     "08:05",
+     "08:15",
+     "06:25"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E04-2",
+   "sablon": "E04",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Autobuzul 14 pleacă dimineața din stația „Piața Mare” la orele: 06:00, 06:15, 08:05, 08:15, 08:45. Sâmbăta și duminica programul este redus.",
+    "intrebare": "Un călător ajunge în stație într-o zi lucrătoare la ora 08:07. La ce oră pleacă primul autobuz pe care îl poate prinde?",
+    "optiuni": [
+     "08:15",
+     "06:15",
+     "08:05",
+     "06:00"
+    ]
+   },
+   "en": {
+    "text": "Bus 14 leaves the “Piata Mare” stop in the morning at: 06:00, 06:15, 08:05, 08:15, 08:45. On Saturdays and Sundays the schedule is reduced.",
+    "intrebare": "A passenger arrives at the stop on a weekday at 08:07. At what time does the first bus they can catch leave?",
+    "optiuni": [
+     "08:15",
+     "06:15",
+     "08:05",
+     "06:00"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E04-3",
+   "sablon": "E04",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Autobuzul 14 pleacă dimineața din stația „Piața Mare” la orele: 06:00, 06:15, 06:45, 07:20, 08:00. Sâmbăta și duminica programul este redus.",
+    "intrebare": "Un călător ajunge în stație într-o zi lucrătoare la ora 06:12. La ce oră pleacă primul autobuz pe care îl poate prinde?",
+    "optiuni": [
+     "06:15",
+     "06:45",
+     "07:20",
+     "06:00"
+    ]
+   },
+   "en": {
+    "text": "Bus 14 leaves the “Piata Mare” stop in the morning at: 06:00, 06:15, 06:45, 07:20, 08:00. On Saturdays and Sundays the schedule is reduced.",
+    "intrebare": "A passenger arrives at the stop on a weekday at 06:12. At what time does the first bus they can catch leave?",
+    "optiuni": [
+     "06:15",
+     "06:45",
+     "07:20",
+     "06:00"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E04-4",
+   "sablon": "E04",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Autobuzul 14 pleacă dimineața din stația „Piața Mare” la orele: 07:25, 07:40, 07:55, 08:10, 08:50. Sâmbăta și duminica programul este redus.",
+    "intrebare": "Un călător ajunge în stație într-o zi lucrătoare la ora 07:54. La ce oră pleacă primul autobuz pe care îl poate prinde?",
+    "optiuni": [
+     "08:10",
+     "07:40",
+     "08:50",
+     "07:55"
+    ]
+   },
+   "en": {
+    "text": "Bus 14 leaves the “Piata Mare” stop in the morning at: 07:25, 07:40, 07:55, 08:10, 08:50. On Saturdays and Sundays the schedule is reduced.",
+    "intrebare": "A passenger arrives at the stop on a weekday at 07:54. At what time does the first bus they can catch leave?",
+    "optiuni": [
+     "08:10",
+     "07:40",
+     "08:50",
+     "07:55"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E04-5",
+   "sablon": "E04",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Autobuzul 14 pleacă dimineața din stația „Piața Mare” la orele: 06:30, 07:45, 08:05, 08:20, 08:55. Sâmbăta și duminica programul este redus.",
+    "intrebare": "Un călător ajunge în stație într-o zi lucrătoare la ora 07:39. La ce oră pleacă primul autobuz pe care îl poate prinde?",
+    "optiuni": [
+     "08:20",
+     "08:55",
+     "07:45",
+     "08:05"
+    ]
+   },
+   "en": {
+    "text": "Bus 14 leaves the “Piata Mare” stop in the morning at: 06:30, 07:45, 08:05, 08:20, 08:55. On Saturdays and Sundays the schedule is reduced.",
+    "intrebare": "A passenger arrives at the stop on a weekday at 07:39. At what time does the first bus they can catch leave?",
+    "optiuni": [
+     "08:20",
+     "08:55",
+     "07:45",
+     "08:05"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E04-6",
+   "sablon": "E04",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Autobuzul 14 pleacă dimineața din stația „Piața Mare” la orele: 06:20, 06:55, 08:10, 08:20, 08:25. Sâmbăta și duminica programul este redus.",
+    "intrebare": "Un călător ajunge în stație într-o zi lucrătoare la ora 06:54. La ce oră pleacă primul autobuz pe care îl poate prinde?",
+    "optiuni": [
+     "06:55",
+     "08:25",
+     "06:20",
+     "08:20"
+    ]
+   },
+   "en": {
+    "text": "Bus 14 leaves the “Piata Mare” stop in the morning at: 06:20, 06:55, 08:10, 08:20, 08:25. On Saturdays and Sundays the schedule is reduced.",
+    "intrebare": "A passenger arrives at the stop on a weekday at 06:54. At what time does the first bus they can catch leave?",
+    "optiuni": [
+     "06:55",
+     "08:25",
+     "06:20",
+     "08:20"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E05-1",
+   "sablon": "E05",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Meniul cantinei pentru săptămâna aceasta: luni – sarmale cu mămăligă; marți – friptură de porc; miercuri – pilaf cu ciuperci; joi – ciorbă de perișoare; vineri – pește la cuptor. Desertul este inclus în preț.",
+    "intrebare": "Ce se servește vineri?",
+    "optiuni": [
+     "pilaf cu ciuperci",
+     "ciorbă de perișoare",
+     "pește la cuptor",
+     "friptură de porc"
+    ]
+   },
+   "en": {
+    "text": "The canteen menu for this week: Monday – cabbage rolls with polenta; Tuesday – roast pork; Wednesday – mushroom pilaf; Thursday – meatball sour soup; Friday – baked fish. Dessert is included in the price.",
+    "intrebare": "What is served on Friday?",
+    "optiuni": [
+     "mushroom pilaf",
+     "meatball sour soup",
+     "baked fish",
+     "roast pork"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E05-2",
+   "sablon": "E05",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Meniul cantinei pentru săptămâna aceasta: luni – sarmale cu mămăligă; marți – pilaf cu ciuperci; miercuri – paste cu brânză; joi – supă cremă de dovleac; vineri – friptură de porc. Desertul este inclus în preț.",
+    "intrebare": "Ce se servește luni?",
+    "optiuni": [
+     "sarmale cu mămăligă",
+     "supă cremă de dovleac",
+     "pilaf cu ciuperci",
+     "friptură de porc"
+    ]
+   },
+   "en": {
+    "text": "The canteen menu for this week: Monday – cabbage rolls with polenta; Tuesday – mushroom pilaf; Wednesday – pasta with cheese; Thursday – cream of pumpkin soup; Friday – roast pork. Dessert is included in the price.",
+    "intrebare": "What is served on Monday?",
+    "optiuni": [
+     "cabbage rolls with polenta",
+     "cream of pumpkin soup",
+     "mushroom pilaf",
+     "roast pork"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E05-3",
+   "sablon": "E05",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Meniul cantinei pentru săptămâna aceasta: luni – supă cremă de dovleac; marți – pește la cuptor; miercuri – tocăniță de legume; joi – paste cu brânză; vineri – pilaf cu ciuperci. Desertul este inclus în preț.",
+    "intrebare": "Ce se servește vineri?",
+    "optiuni": [
+     "paste cu brânză",
+     "tocăniță de legume",
+     "supă cremă de dovleac",
+     "pilaf cu ciuperci"
+    ]
+   },
+   "en": {
+    "text": "The canteen menu for this week: Monday – cream of pumpkin soup; Tuesday – baked fish; Wednesday – vegetable stew; Thursday – pasta with cheese; Friday – mushroom pilaf. Dessert is included in the price.",
+    "intrebare": "What is served on Friday?",
+    "optiuni": [
+     "pasta with cheese",
+     "vegetable stew",
+     "cream of pumpkin soup",
+     "mushroom pilaf"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E05-4",
+   "sablon": "E05",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Meniul cantinei pentru săptămâna aceasta: luni – tocăniță de legume; marți – pește la cuptor; miercuri – friptură de porc; joi – sarmale cu mămăligă; vineri – supă cremă de dovleac. Desertul este inclus în preț.",
+    "intrebare": "Ce se servește miercuri?",
+    "optiuni": [
+     "sarmale cu mămăligă",
+     "supă cremă de dovleac",
+     "tocăniță de legume",
+     "friptură de porc"
+    ]
+   },
+   "en": {
+    "text": "The canteen menu for this week: Monday – vegetable stew; Tuesday – baked fish; Wednesday – roast pork; Thursday – cabbage rolls with polenta; Friday – cream of pumpkin soup. Dessert is included in the price.",
+    "intrebare": "What is served on Wednesday?",
+    "optiuni": [
+     "cabbage rolls with polenta",
+     "cream of pumpkin soup",
+     "vegetable stew",
+     "roast pork"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E05-5",
+   "sablon": "E05",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Meniul cantinei pentru săptămâna aceasta: luni – friptură de porc; marți – paste cu brânză; miercuri – sarmale cu mămăligă; joi – supă cremă de dovleac; vineri – pește la cuptor. Desertul este inclus în preț.",
+    "intrebare": "Ce se servește luni?",
+    "optiuni": [
+     "friptură de porc",
+     "supă cremă de dovleac",
+     "paste cu brânză",
+     "pește la cuptor"
+    ]
+   },
+   "en": {
+    "text": "The canteen menu for this week: Monday – roast pork; Tuesday – pasta with cheese; Wednesday – cabbage rolls with polenta; Thursday – cream of pumpkin soup; Friday – baked fish. Dessert is included in the price.",
+    "intrebare": "What is served on Monday?",
+    "optiuni": [
+     "roast pork",
+     "cream of pumpkin soup",
+     "pasta with cheese",
+     "baked fish"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E05-6",
+   "sablon": "E05",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Meniul cantinei pentru săptămâna aceasta: luni – ciorbă de perișoare; marți – friptură de porc; miercuri – pește la cuptor; joi – paste cu brânză; vineri – sarmale cu mămăligă. Desertul este inclus în preț.",
+    "intrebare": "Ce se servește vineri?",
+    "optiuni": [
+     "ciorbă de perișoare",
+     "pește la cuptor",
+     "sarmale cu mămăligă",
+     "friptură de porc"
+    ]
+   },
+   "en": {
+    "text": "The canteen menu for this week: Monday – meatball sour soup; Tuesday – roast pork; Wednesday – baked fish; Thursday – pasta with cheese; Friday – cabbage rolls with polenta. Dessert is included in the price.",
+    "intrebare": "What is served on Friday?",
+    "optiuni": [
+     "meatball sour soup",
+     "baked fish",
+     "cabbage rolls with polenta",
+     "roast pork"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E06-1",
+   "sablon": "E06",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "În familia noastră, treburile casei sunt împărțite așa: Ana face cumpărăturile, Maria udă florile, Simona spală vasele, iar Carmen dă cu aspiratorul. Dacă cineva lipsește, își găsește singur un înlocuitor.",
+    "intrebare": "Cine spală vasele?",
+    "optiuni": [
+     "Carmen",
+     "Ana",
+     "Maria",
+     "Simona"
+    ]
+   },
+   "en": {
+    "text": "In our family, the housework is shared like this: Ana does the shopping, Maria waters the plants, Simona washes the dishes, and Carmen vacuums the floors. If someone is away, they find a replacement themselves.",
+    "intrebare": "Who washes the dishes?",
+    "optiuni": [
+     "Carmen",
+     "Ana",
+     "Maria",
+     "Simona"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E06-2",
+   "sablon": "E06",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "În familia noastră, treburile casei sunt împărțite așa: Mihai scoate gunoiul, Florin face cumpărăturile, Lucian dă cu aspiratorul, iar Andrei udă florile. Dacă cineva lipsește, își găsește singur un înlocuitor.",
+    "intrebare": "Cine scoate gunoiul?",
+    "optiuni": [
+     "Andrei",
+     "Florin",
+     "Lucian",
+     "Mihai"
+    ]
+   },
+   "en": {
+    "text": "In our family, the housework is shared like this: Mihai takes out the rubbish, Florin does the shopping, Lucian vacuums the floors, and Andrei waters the plants. If someone is away, they find a replacement themselves.",
+    "intrebare": "Who takes out the rubbish?",
+    "optiuni": [
+     "Andrei",
+     "Florin",
+     "Lucian",
+     "Mihai"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E06-3",
+   "sablon": "E06",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "În familia noastră, treburile casei sunt împărțite așa: Corina plimbă câinele, Daniela dă cu aspiratorul, Raluca udă florile, iar Ana spală vasele. Dacă cineva lipsește, își găsește singur un înlocuitor.",
+    "intrebare": "Cine dă cu aspiratorul?",
+    "optiuni": [
+     "Daniela",
+     "Raluca",
+     "Ana",
+     "Corina"
+    ]
+   },
+   "en": {
+    "text": "In our family, the housework is shared like this: Corina walks the dog, Daniela vacuums the floors, Raluca waters the plants, and Ana washes the dishes. If someone is away, they find a replacement themselves.",
+    "intrebare": "Who vacuums the floors?",
+    "optiuni": [
+     "Daniela",
+     "Raluca",
+     "Ana",
+     "Corina"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E06-4",
+   "sablon": "E06",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "În familia noastră, treburile casei sunt împărțite așa: Bogdan udă florile, Cristian dă cu aspiratorul, Mihai spală vasele, iar Sorina scoate gunoiul. Dacă cineva lipsește, își găsește singur un înlocuitor.",
+    "intrebare": "Cine scoate gunoiul?",
+    "optiuni": [
+     "Bogdan",
+     "Sorina",
+     "Mihai",
+     "Cristian"
+    ]
+   },
+   "en": {
+    "text": "In our family, the housework is shared like this: Bogdan waters the plants, Cristian vacuums the floors, Mihai washes the dishes, and Sorina takes out the rubbish. If someone is away, they find a replacement themselves.",
+    "intrebare": "Who takes out the rubbish?",
+    "optiuni": [
+     "Bogdan",
+     "Sorina",
+     "Mihai",
+     "Cristian"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E06-5",
+   "sablon": "E06",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "În familia noastră, treburile casei sunt împărțite așa: Emil scoate gunoiul, Daniela udă florile, Ioana plimbă câinele, iar Diana face cumpărăturile. Dacă cineva lipsește, își găsește singur un înlocuitor.",
+    "intrebare": "Cine plimbă câinele?",
+    "optiuni": [
+     "Diana",
+     "Daniela",
+     "Emil",
+     "Ioana"
+    ]
+   },
+   "en": {
+    "text": "In our family, the housework is shared like this: Emil takes out the rubbish, Daniela waters the plants, Ioana walks the dog, and Diana does the shopping. If someone is away, they find a replacement themselves.",
+    "intrebare": "Who walks the dog?",
+    "optiuni": [
+     "Diana",
+     "Daniela",
+     "Emil",
+     "Ioana"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E06-6",
+   "sablon": "E06",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "În familia noastră, treburile casei sunt împărțite așa: Mihai udă florile, Lucian scoate gunoiul, Corina plimbă câinele, iar Cristian spală vasele. Dacă cineva lipsește, își găsește singur un înlocuitor.",
+    "intrebare": "Cine udă florile?",
+    "optiuni": [
+     "Cristian",
+     "Lucian",
+     "Mihai",
+     "Corina"
+    ]
+   },
+   "en": {
+    "text": "In our family, the housework is shared like this: Mihai waters the plants, Lucian takes out the rubbish, Corina walks the dog, and Cristian washes the dishes. If someone is away, they find a replacement themselves.",
+    "intrebare": "Who waters the plants?",
+    "optiuni": [
+     "Cristian",
+     "Lucian",
+     "Mihai",
+     "Corina"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E07-1",
+   "sablon": "E07",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Lista de cumpărături pentru weekend: 3 cepe, 5 cutii de lapte, 12 mere, 7 ouă. Nu uita sacoșa de pânză și verifică dacă mai avem făină în cămară!",
+    "intrebare": "Câte mere sunt pe listă?",
+    "optiuni": [
+     "7",
+     "12",
+     "3",
+     "5"
+    ]
+   },
+   "en": {
+    "text": "Shopping list for the weekend: 3 onions, 5 cartons of milk, 12 apples, 7 eggs. Don't forget the cloth bag, and check whether there is still flour in the pantry!",
+    "intrebare": "How many apples are on the list?",
+    "optiuni": [
+     "7",
+     "12",
+     "3",
+     "5"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E07-2",
+   "sablon": "E07",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Lista de cumpărături pentru weekend: 3 cutii de lapte, 10 cepe, 11 ouă, 2 roșii. Nu uita sacoșa de pânză și verifică dacă mai avem făină în cămară!",
+    "intrebare": "Câte ouă sunt pe listă?",
+    "optiuni": [
+     "3",
+     "10",
+     "2",
+     "11"
+    ]
+   },
+   "en": {
+    "text": "Shopping list for the weekend: 3 cartons of milk, 10 onions, 11 eggs, 2 tomatoes. Don't forget the cloth bag, and check whether there is still flour in the pantry!",
+    "intrebare": "How many eggs are on the list?",
+    "optiuni": [
+     "3",
+     "10",
+     "2",
+     "11"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E07-3",
+   "sablon": "E07",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Lista de cumpărături pentru weekend: 7 pachete de unt, 12 lămâi, 3 cutii de lapte, 10 cepe. Nu uita sacoșa de pânză și verifică dacă mai avem făină în cămară!",
+    "intrebare": "Câte lămâi sunt pe listă?",
+    "optiuni": [
+     "12",
+     "3",
+     "7",
+     "10"
+    ]
+   },
+   "en": {
+    "text": "Shopping list for the weekend: 7 packs of butter, 12 lemons, 3 cartons of milk, 10 onions. Don't forget the cloth bag, and check whether there is still flour in the pantry!",
+    "intrebare": "How many lemons are on the list?",
+    "optiuni": [
+     "12",
+     "3",
+     "7",
+     "10"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E07-4",
+   "sablon": "E07",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Lista de cumpărături pentru weekend: 6 castraveți, 8 roșii, 10 cepe, 4 cutii de lapte. Nu uita sacoșa de pânză și verifică dacă mai avem făină în cămară!",
+    "intrebare": "Câte roșii sunt pe listă?",
+    "optiuni": [
+     "8",
+     "6",
+     "4",
+     "10"
+    ]
+   },
+   "en": {
+    "text": "Shopping list for the weekend: 6 cucumbers, 8 tomatoes, 10 onions, 4 cartons of milk. Don't forget the cloth bag, and check whether there is still flour in the pantry!",
+    "intrebare": "How many tomatoes are on the list?",
+    "optiuni": [
+     "8",
+     "6",
+     "4",
+     "10"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E07-5",
+   "sablon": "E07",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Lista de cumpărături pentru weekend: 2 ouă, 5 pachete de unt, 11 roșii, 7 cepe. Nu uita sacoșa de pânză și verifică dacă mai avem făină în cămară!",
+    "intrebare": "Câte roșii sunt pe listă?",
+    "optiuni": [
+     "11",
+     "5",
+     "7",
+     "2"
+    ]
+   },
+   "en": {
+    "text": "Shopping list for the weekend: 2 eggs, 5 packs of butter, 11 tomatoes, 7 onions. Don't forget the cloth bag, and check whether there is still flour in the pantry!",
+    "intrebare": "How many tomatoes are on the list?",
+    "optiuni": [
+     "11",
+     "5",
+     "7",
+     "2"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E07-6",
+   "sablon": "E07",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Lista de cumpărături pentru weekend: 9 mere, 11 ouă, 7 cutii de lapte, 12 castraveți. Nu uita sacoșa de pânză și verifică dacă mai avem făină în cămară!",
+    "intrebare": "Câte cutii de lapte sunt pe listă?",
+    "optiuni": [
+     "7",
+     "11",
+     "9",
+     "12"
+    ]
+   },
+   "en": {
+    "text": "Shopping list for the weekend: 9 apples, 11 eggs, 7 cartons of milk, 12 cucumbers. Don't forget the cloth bag, and check whether there is still flour in the pantry!",
+    "intrebare": "How many cartons of milk are on the list?",
+    "optiuni": [
+     "7",
+     "11",
+     "9",
+     "12"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E08-1",
+   "sablon": "E08",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 45 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
+    "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
+    "optiuni": [
+     "45 de minute",
+     "30 de minute",
+     "75 de minute",
+     "140 de minute"
+    ]
+   },
+   "en": {
+    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 45 minutes in the water, and every hour there is a 30-minute cleaning break. Swimming without a cap is forbidden.",
+    "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
+    "optiuni": [
+     "45 minutes",
+     "30 minutes",
+     "75 minutes",
+     "140 minutes"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E08-2",
+   "sablon": "E08",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Regulamentul piscinei: copiii sub 10 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 20 de minute. Înotul fără cască este interzis.",
+    "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
+    "optiuni": [
+     "150 de minute",
+     "20 de minute",
+     "120 de minute",
+     "100 de minute"
+    ]
+   },
+   "en": {
+    "text": "Pool rules: children under 10 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 120 minutes in the water, and every hour there is a 20-minute cleaning break. Swimming without a cap is forbidden.",
+    "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
+    "optiuni": [
+     "150 minutes",
+     "20 minutes",
+     "120 minutes",
+     "100 minutes"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E08-3",
+   "sablon": "E08",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 90 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
+    "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
+    "optiuni": [
+     "140 de minute",
+     "90 de minute",
+     "120 de minute",
+     "30 de minute"
+    ]
+   },
+   "en": {
+    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 90 minutes in the water, and every hour there is a 30-minute cleaning break. Swimming without a cap is forbidden.",
+    "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
+    "optiuni": [
+     "140 minutes",
+     "90 minutes",
+     "120 minutes",
+     "30 minutes"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E08-4",
+   "sablon": "E08",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Regulamentul piscinei: copiii sub 12 ani intră doar însoțiți de un adult. Bazinul mare are 3 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
+    "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
+    "optiuni": [
+     "30 de minute",
+     "150 de minute",
+     "120 de minute",
+     "180 de minute"
+    ]
+   },
+   "en": {
+    "text": "Pool rules: children under 12 may enter only with an adult. The big pool is 3 metres deep. A one-day pass allows at most 120 minutes in the water, and every hour there is a 30-minute cleaning break. Swimming without a cap is forbidden.",
+    "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
+    "optiuni": [
+     "30 minutes",
+     "150 minutes",
+     "120 minutes",
+     "180 minutes"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E08-5",
+   "sablon": "E08",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Regulamentul piscinei: copiii sub 12 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 90 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 20 de minute. Înotul fără cască este interzis.",
+    "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
+    "optiuni": [
+     "20 de minute",
+     "180 de minute",
+     "120 de minute",
+     "90 de minute"
+    ]
+   },
+   "en": {
+    "text": "Pool rules: children under 12 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 90 minutes in the water, and every hour there is a 20-minute cleaning break. Swimming without a cap is forbidden.",
+    "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
+    "optiuni": [
+     "20 minutes",
+     "180 minutes",
+     "120 minutes",
+     "90 minutes"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E08-6",
+   "sablon": "E08",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 3 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 15 de minute. Înotul fără cască este interzis.",
+    "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
+    "optiuni": [
+     "150 de minute",
+     "140 de minute",
+     "120 de minute",
+     "15 minute"
+    ]
+   },
+   "en": {
+    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 3 metres deep. A one-day pass allows at most 120 minutes in the water, and every hour there is a 15-minute cleaning break. Swimming without a cap is forbidden.",
+    "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
+    "optiuni": [
+     "150 minutes",
+     "140 minutes",
+     "120 minutes",
+     "15 minutes"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E09-1",
+   "sablon": "E09",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Mesaj de la curier: coletul dumneavoastră va fi livrat mâine între orele 10:00 și 14:00. Ați cerut schimbarea intervalului, așa că livrarea se mută între orele 14:00 și 17:00, la aceeași adresă. Plata se face cu cardul, la ușă.",
+    "intrebare": "În ce interval va fi livrat coletul?",
+    "optiuni": [
+     "15:00–18:00",
+     "14:00–17:00",
+     "10:00–17:00",
+     "10:00–14:00"
+    ]
+   },
+   "en": {
+    "text": "Message from the courier: your parcel will be delivered tomorrow between 10:00 and 14:00. You asked to change the time slot, so the delivery moves to between 14:00 and 17:00, at the same address. Payment is by card, at the door.",
+    "intrebare": "In what time slot will the parcel be delivered?",
+    "optiuni": [
+     "15:00–18:00",
+     "14:00–17:00",
+     "10:00–17:00",
+     "10:00–14:00"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E09-2",
+   "sablon": "E09",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Mesaj de la curier: coletul dumneavoastră va fi livrat mâine între orele 11:00 și 14:00. Ați cerut schimbarea intervalului, așa că livrarea se mută între orele 14:00 și 17:00, la aceeași adresă. Plata se face cu cardul, la ușă.",
+    "intrebare": "În ce interval va fi livrat coletul?",
+    "optiuni": [
+     "14:00–17:00",
+     "11:00–17:00",
+     "11:00–14:00",
+     "15:00–18:00"
+    ]
+   },
+   "en": {
+    "text": "Message from the courier: your parcel will be delivered tomorrow between 11:00 and 14:00. You asked to change the time slot, so the delivery moves to between 14:00 and 17:00, at the same address. Payment is by card, at the door.",
+    "intrebare": "In what time slot will the parcel be delivered?",
+    "optiuni": [
+     "14:00–17:00",
+     "11:00–17:00",
+     "11:00–14:00",
+     "15:00–18:00"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E09-3",
+   "sablon": "E09",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Mesaj de la curier: coletul dumneavoastră va fi livrat mâine între orele 11:00 și 15:00. Ați cerut schimbarea intervalului, așa că livrarea se mută între orele 15:00 și 18:00, la aceeași adresă. Plata se face cu cardul, la ușă.",
+    "intrebare": "În ce interval va fi livrat coletul?",
+    "optiuni": [
+     "16:00–19:00",
+     "11:00–18:00",
+     "15:00–18:00",
+     "11:00–15:00"
+    ]
+   },
+   "en": {
+    "text": "Message from the courier: your parcel will be delivered tomorrow between 11:00 and 15:00. You asked to change the time slot, so the delivery moves to between 15:00 and 18:00, at the same address. Payment is by card, at the door.",
+    "intrebare": "In what time slot will the parcel be delivered?",
+    "optiuni": [
+     "16:00–19:00",
+     "11:00–18:00",
+     "15:00–18:00",
+     "11:00–15:00"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E09-4",
+   "sablon": "E09",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Mesaj de la curier: coletul dumneavoastră va fi livrat mâine între orele 9:00 și 16:00. Ați cerut schimbarea intervalului, așa că livrarea se mută între orele 16:00 și 19:00, la aceeași adresă. Plata se face cu cardul, la ușă.",
+    "intrebare": "În ce interval va fi livrat coletul?",
+    "optiuni": [
+     "9:00–16:00",
+     "9:00–19:00",
+     "17:00–20:00",
+     "16:00–19:00"
+    ]
+   },
+   "en": {
+    "text": "Message from the courier: your parcel will be delivered tomorrow between 9:00 and 16:00. You asked to change the time slot, so the delivery moves to between 16:00 and 19:00, at the same address. Payment is by card, at the door.",
+    "intrebare": "In what time slot will the parcel be delivered?",
+    "optiuni": [
+     "9:00–16:00",
+     "9:00–19:00",
+     "17:00–20:00",
+     "16:00–19:00"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E09-5",
+   "sablon": "E09",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Mesaj de la curier: coletul dumneavoastră va fi livrat mâine între orele 12:00 și 15:00. Ați cerut schimbarea intervalului, așa că livrarea se mută între orele 15:00 și 18:00, la aceeași adresă. Plata se face cu cardul, la ușă.",
+    "intrebare": "În ce interval va fi livrat coletul?",
+    "optiuni": [
+     "12:00–15:00",
+     "15:00–18:00",
+     "12:00–18:00",
+     "16:00–19:00"
+    ]
+   },
+   "en": {
+    "text": "Message from the courier: your parcel will be delivered tomorrow between 12:00 and 15:00. You asked to change the time slot, so the delivery moves to between 15:00 and 18:00, at the same address. Payment is by card, at the door.",
+    "intrebare": "In what time slot will the parcel be delivered?",
+    "optiuni": [
+     "12:00–15:00",
+     "15:00–18:00",
+     "12:00–18:00",
+     "16:00–19:00"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E09-6",
+   "sablon": "E09",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Mesaj de la curier: coletul dumneavoastră va fi livrat mâine între orele 11:00 și 16:00. Ați cerut schimbarea intervalului, așa că livrarea se mută între orele 16:00 și 19:00, la aceeași adresă. Plata se face cu cardul, la ușă.",
+    "intrebare": "În ce interval va fi livrat coletul?",
+    "optiuni": [
+     "11:00–16:00",
+     "16:00–19:00",
+     "17:00–20:00",
+     "11:00–19:00"
+    ]
+   },
+   "en": {
+    "text": "Message from the courier: your parcel will be delivered tomorrow between 11:00 and 16:00. You asked to change the time slot, so the delivery moves to between 16:00 and 19:00, at the same address. Payment is by card, at the door.",
+    "intrebare": "In what time slot will the parcel be delivered?",
+    "optiuni": [
+     "11:00–16:00",
+     "16:00–19:00",
+     "17:00–20:00",
+     "11:00–19:00"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E10-1",
+   "sablon": "E10",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Prognoza meteo pentru zilele următoare: luni 14 grade, marți 21 de grade, miercuri 17 grade, duminică 6 grade. Vântul va sufla slab, iar ploile vor fi izolate, mai ales în zonele de munte și în cele de deal.",
+    "intrebare": "În care dintre aceste zile va fi cel mai cald?",
+    "optiuni": [
+     "duminică",
+     "miercuri",
+     "marți",
+     "luni"
+    ]
+   },
+   "en": {
+    "text": "Weather forecast for the coming days: Monday 14 degrees, Tuesday 21 degrees, Wednesday 17 degrees, Sunday 6 degrees. The wind will be light, and showers will be isolated, mostly in mountain and hill areas.",
+    "intrebare": "On which of these days will it be warmest?",
+    "optiuni": [
+     "Sunday",
+     "Wednesday",
+     "Tuesday",
+     "Monday"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E10-2",
+   "sablon": "E10",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Prognoza meteo pentru zilele următoare: luni 23 de grade, joi 14 grade, sâmbătă 8 grade, duminică 13 grade. Vântul va sufla slab, iar ploile vor fi izolate, mai ales în zonele de munte și în cele de deal.",
+    "intrebare": "În care dintre aceste zile va fi cel mai cald?",
+    "optiuni": [
+     "joi",
+     "luni",
+     "sâmbătă",
+     "duminică"
+    ]
+   },
+   "en": {
+    "text": "Weather forecast for the coming days: Monday 23 degrees, Thursday 14 degrees, Saturday 8 degrees, Sunday 13 degrees. The wind will be light, and showers will be isolated, mostly in mountain and hill areas.",
+    "intrebare": "On which of these days will it be warmest?",
+    "optiuni": [
+     "Thursday",
+     "Monday",
+     "Saturday",
+     "Sunday"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E10-3",
+   "sablon": "E10",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Prognoza meteo pentru zilele următoare: luni 17 grade, joi 14 grade, vineri 21 de grade, sâmbătă 20 de grade. Vântul va sufla slab, iar ploile vor fi izolate, mai ales în zonele de munte și în cele de deal.",
+    "intrebare": "În care dintre aceste zile va fi cel mai cald?",
+    "optiuni": [
+     "luni",
+     "sâmbătă",
+     "vineri",
+     "joi"
+    ]
+   },
+   "en": {
+    "text": "Weather forecast for the coming days: Monday 17 degrees, Thursday 14 degrees, Friday 21 degrees, Saturday 20 degrees. The wind will be light, and showers will be isolated, mostly in mountain and hill areas.",
+    "intrebare": "On which of these days will it be warmest?",
+    "optiuni": [
+     "Monday",
+     "Saturday",
+     "Friday",
+     "Thursday"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E10-4",
+   "sablon": "E10",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Prognoza meteo pentru zilele următoare: luni 19 grade, miercuri 20 de grade, vineri 12 grade, sâmbătă 9 grade. Vântul va sufla slab, iar ploile vor fi izolate, mai ales în zonele de munte și în cele de deal.",
+    "intrebare": "În care dintre aceste zile va fi cel mai cald?",
+    "optiuni": [
+     "miercuri",
+     "luni",
+     "vineri",
+     "sâmbătă"
+    ]
+   },
+   "en": {
+    "text": "Weather forecast for the coming days: Monday 19 degrees, Wednesday 20 degrees, Friday 12 degrees, Saturday 9 degrees. The wind will be light, and showers will be isolated, mostly in mountain and hill areas.",
+    "intrebare": "On which of these days will it be warmest?",
+    "optiuni": [
+     "Wednesday",
+     "Monday",
+     "Friday",
+     "Saturday"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E10-5",
+   "sablon": "E10",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Prognoza meteo pentru zilele următoare: marți 15 grade, joi 19 grade, vineri 8 grade, duminică 21 de grade. Vântul va sufla slab, iar ploile vor fi izolate, mai ales în zonele de munte și în cele de deal.",
+    "intrebare": "În care dintre aceste zile va fi cel mai cald?",
+    "optiuni": [
+     "duminică",
+     "vineri",
+     "marți",
+     "joi"
+    ]
+   },
+   "en": {
+    "text": "Weather forecast for the coming days: Tuesday 15 degrees, Thursday 19 degrees, Friday 8 degrees, Sunday 21 degrees. The wind will be light, and showers will be isolated, mostly in mountain and hill areas.",
+    "intrebare": "On which of these days will it be warmest?",
+    "optiuni": [
+     "Sunday",
+     "Friday",
+     "Tuesday",
+     "Thursday"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E10-6",
+   "sablon": "E10",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Prognoza meteo pentru zilele următoare: marți 16 grade, joi 12 grade, vineri 23 de grade, sâmbătă 6 grade. Vântul va sufla slab, iar ploile vor fi izolate, mai ales în zonele de munte și în cele de deal.",
+    "intrebare": "În care dintre aceste zile va fi cel mai cald?",
+    "optiuni": [
+     "vineri",
+     "sâmbătă",
+     "joi",
+     "marți"
+    ]
+   },
+   "en": {
+    "text": "Weather forecast for the coming days: Tuesday 16 degrees, Thursday 12 degrees, Friday 23 degrees, Saturday 6 degrees. The wind will be light, and showers will be isolated, mostly in mountain and hill areas.",
+    "intrebare": "On which of these days will it be warmest?",
+    "optiuni": [
+     "Friday",
+     "Saturday",
+     "Thursday",
+     "Tuesday"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E11-1",
+   "sablon": "E11",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "În frigider: brânza expiră pe 24 iunie; laptele bătut expiră pe 5 iunie; șunca expiră pe 18 iunie; iaurtul expiră pe 21 iunie. Restul alimentelor sunt proaspete.",
+    "intrebare": "Care produs trebuie consumat primul, ca să nu expire?",
+    "optiuni": [
+     "laptele bătut",
+     "șunca",
+     "iaurtul",
+     "brânza"
+    ]
+   },
+   "en": {
+    "text": "In the fridge: the cheese expires on June 24; the buttermilk expires on June 5; the ham expires on June 18; the yogurt expires on June 21. The rest of the food is fresh.",
+    "intrebare": "Which product must be eaten first, before it expires?",
+    "optiuni": [
+     "the buttermilk",
+     "the ham",
+     "the yogurt",
+     "the cheese"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E11-2",
+   "sablon": "E11",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "În frigider: brânza expiră pe 11 noiembrie; pâinea feliată expiră pe 13 noiembrie; laptele bătut expiră pe 14 noiembrie; iaurtul expiră pe 3 noiembrie. Restul alimentelor sunt proaspete.",
+    "intrebare": "Care produs trebuie consumat primul, ca să nu expire?",
+    "optiuni": [
+     "pâinea feliată",
+     "laptele bătut",
+     "brânza",
+     "iaurtul"
+    ]
+   },
+   "en": {
+    "text": "In the fridge: the cheese expires on November 11; the sliced bread expires on November 13; the buttermilk expires on November 14; the yogurt expires on November 3. The rest of the food is fresh.",
+    "intrebare": "Which product must be eaten first, before it expires?",
+    "optiuni": [
+     "the sliced bread",
+     "the buttermilk",
+     "the cheese",
+     "the yogurt"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E11-3",
+   "sablon": "E11",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "În frigider: iaurtul expiră pe 3 noiembrie; smântâna expiră pe 14 noiembrie; șunca expiră pe 9 noiembrie; pâinea feliată expiră pe 19 noiembrie. Restul alimentelor sunt proaspete.",
+    "intrebare": "Care produs trebuie consumat primul, ca să nu expire?",
+    "optiuni": [
+     "șunca",
+     "pâinea feliată",
+     "iaurtul",
+     "smântâna"
+    ]
+   },
+   "en": {
+    "text": "In the fridge: the yogurt expires on November 3; the sour cream expires on November 14; the ham expires on November 9; the sliced bread expires on November 19. The rest of the food is fresh.",
+    "intrebare": "Which product must be eaten first, before it expires?",
+    "optiuni": [
+     "the ham",
+     "the sliced bread",
+     "the yogurt",
+     "the sour cream"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E11-4",
+   "sablon": "E11",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "În frigider: iaurtul expiră pe 5 octombrie; brânza expiră pe 17 octombrie; laptele bătut expiră pe 10 octombrie; smântâna expiră pe 24 octombrie. Restul alimentelor sunt proaspete.",
+    "intrebare": "Care produs trebuie consumat primul, ca să nu expire?",
+    "optiuni": [
+     "iaurtul",
+     "brânza",
+     "laptele bătut",
+     "smântâna"
+    ]
+   },
+   "en": {
+    "text": "In the fridge: the yogurt expires on October 5; the cheese expires on October 17; the buttermilk expires on October 10; the sour cream expires on October 24. The rest of the food is fresh.",
+    "intrebare": "Which product must be eaten first, before it expires?",
+    "optiuni": [
+     "the yogurt",
+     "the cheese",
+     "the buttermilk",
+     "the sour cream"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E11-5",
+   "sablon": "E11",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "În frigider: brânza expiră pe 3 martie; șunca expiră pe 7 martie; laptele bătut expiră pe 9 martie; pâinea feliată expiră pe 5 martie. Restul alimentelor sunt proaspete.",
+    "intrebare": "Care produs trebuie consumat primul, ca să nu expire?",
+    "optiuni": [
+     "pâinea feliată",
+     "laptele bătut",
+     "brânza",
+     "șunca"
+    ]
+   },
+   "en": {
+    "text": "In the fridge: the cheese expires on March 3; the ham expires on March 7; the buttermilk expires on March 9; the sliced bread expires on March 5. The rest of the food is fresh.",
+    "intrebare": "Which product must be eaten first, before it expires?",
+    "optiuni": [
+     "the sliced bread",
+     "the buttermilk",
+     "the cheese",
+     "the ham"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E11-6",
+   "sablon": "E11",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "În frigider: pâinea feliată expiră pe 24 mai; brânza expiră pe 10 mai; laptele bătut expiră pe 13 mai; iaurtul expiră pe 6 mai. Restul alimentelor sunt proaspete.",
+    "intrebare": "Care produs trebuie consumat primul, ca să nu expire?",
+    "optiuni": [
+     "iaurtul",
+     "pâinea feliată",
+     "laptele bătut",
+     "brânza"
+    ]
+   },
+   "en": {
+    "text": "In the fridge: the sliced bread expires on May 24; the cheese expires on May 10; the buttermilk expires on May 13; the yogurt expires on May 6. The rest of the food is fresh.",
+    "intrebare": "Which product must be eaten first, before it expires?",
+    "optiuni": [
+     "the yogurt",
+     "the sliced bread",
+     "the buttermilk",
+     "the cheese"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "E12-1",
+   "sablon": "E12",
+   "tip": "extragere",
+   "instanta": 1,
+   "ro": {
+    "text": "Programările de mâine la service: Gabriel la 12:00, Radu la 09:30, Andrei la 15:30, Sorin la 14:00. Fiecare mașină rămâne în atelier cel puțin două ore.",
+    "intrebare": "La ce oră este programat Gabriel?",
+    "optiuni": [
+     "09:30",
+     "12:00",
+     "14:00",
+     "15:30"
+    ]
+   },
+   "en": {
+    "text": "Tomorrow's appointments at the garage: Gabriel at 12:00, Radu at 09:30, Andrei at 15:30, Sorin at 14:00. Each car stays in the workshop for at least two hours.",
+    "intrebare": "At what time is Gabriel booked?",
+    "optiuni": [
+     "09:30",
+     "12:00",
+     "14:00",
+     "15:30"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E12-2",
+   "sablon": "E12",
+   "tip": "extragere",
+   "instanta": 2,
+   "ro": {
+    "text": "Programările de mâine la service: Radu la 13:30, Emil la 09:30, Mihai la 15:00, Adrian la 08:30. Fiecare mașină rămâne în atelier cel puțin două ore.",
+    "intrebare": "La ce oră este programat Emil?",
+    "optiuni": [
+     "08:30",
+     "13:30",
+     "15:00",
+     "09:30"
+    ]
+   },
+   "en": {
+    "text": "Tomorrow's appointments at the garage: Radu at 13:30, Emil at 09:30, Mihai at 15:00, Adrian at 08:30. Each car stays in the workshop for at least two hours.",
+    "intrebare": "At what time is Emil booked?",
+    "optiuni": [
+     "08:30",
+     "13:30",
+     "15:00",
+     "09:30"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E12-3",
+   "sablon": "E12",
+   "tip": "extragere",
+   "instanta": 3,
+   "ro": {
+    "text": "Programările de mâine la service: Cristian la 11:30, Victor la 10:30, Mihai la 08:00, Emil la 13:00. Fiecare mașină rămâne în atelier cel puțin două ore.",
+    "intrebare": "La ce oră este programat Victor?",
+    "optiuni": [
+     "11:30",
+     "13:00",
+     "10:30",
+     "08:00"
+    ]
+   },
+   "en": {
+    "text": "Tomorrow's appointments at the garage: Cristian at 11:30, Victor at 10:30, Mihai at 08:00, Emil at 13:00. Each car stays in the workshop for at least two hours.",
+    "intrebare": "At what time is Victor booked?",
+    "optiuni": [
+     "11:30",
+     "13:00",
+     "10:30",
+     "08:00"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "E12-4",
+   "sablon": "E12",
+   "tip": "extragere",
+   "instanta": 4,
+   "ro": {
+    "text": "Programările de mâine la service: Cristian la 08:30, Marius la 13:00, Bogdan la 15:30, Dan la 15:00. Fiecare mașină rămâne în atelier cel puțin două ore.",
+    "intrebare": "La ce oră este programat Dan?",
+    "optiuni": [
+     "15:30",
+     "15:00",
+     "13:00",
+     "08:30"
+    ]
+   },
+   "en": {
+    "text": "Tomorrow's appointments at the garage: Cristian at 08:30, Marius at 13:00, Bogdan at 15:30, Dan at 15:00. Each car stays in the workshop for at least two hours.",
+    "intrebare": "At what time is Dan booked?",
+    "optiuni": [
+     "15:30",
+     "15:00",
+     "13:00",
+     "08:30"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "E12-5",
+   "sablon": "E12",
+   "tip": "extragere",
+   "instanta": 5,
+   "ro": {
+    "text": "Programările de mâine la service: Florin la 11:00, Gabriel la 12:00, Bogdan la 09:00, Radu la 09:30. Fiecare mașină rămâne în atelier cel puțin două ore.",
+    "intrebare": "La ce oră este programat Radu?",
+    "optiuni": [
+     "11:00",
+     "12:00",
+     "09:00",
+     "09:30"
+    ]
+   },
+   "en": {
+    "text": "Tomorrow's appointments at the garage: Florin at 11:00, Gabriel at 12:00, Bogdan at 09:00, Radu at 09:30. Each car stays in the workshop for at least two hours.",
+    "intrebare": "At what time is Radu booked?",
+    "optiuni": [
+     "11:00",
+     "12:00",
+     "09:00",
+     "09:30"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "E12-6",
+   "sablon": "E12",
+   "tip": "extragere",
+   "instanta": 6,
+   "ro": {
+    "text": "Programările de mâine la service: Victor la 12:00, Vlad la 10:30, Gabriel la 14:30, Adrian la 11:30. Fiecare mașină rămâne în atelier cel puțin două ore.",
+    "intrebare": "La ce oră este programat Adrian?",
+    "optiuni": [
+     "11:30",
+     "12:00",
+     "10:30",
+     "14:30"
+    ]
+   },
+   "en": {
+    "text": "Tomorrow's appointments at the garage: Victor at 12:00, Vlad at 10:30, Gabriel at 14:30, Adrian at 11:30. Each car stays in the workshop for at least two hours.",
+    "intrebare": "At what time is Adrian booked?",
+    "optiuni": [
+     "11:30",
+     "12:00",
+     "10:30",
+     "14:30"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I01-1",
+   "sablon": "I01",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 170 de lei. Alina nu are card de fidelitate și cumpără produse de 220 de lei; Dan are card de fidelitate și cumpără produse de 200 de lei; Victor nu are card de fidelitate și cumpără produse de 130 de lei; Sorina are card de fidelitate și cumpără produse de 150 de lei.",
+    "intrebare": "Cine primește reducerea?",
+    "optiuni": [
+     "Alina",
+     "Victor",
+     "Dan",
+     "Sorina"
+    ]
+   },
+   "en": {
+    "text": "The shop offers a 15% discount only to customers who have a loyalty card and spend more than 170 lei. Alina does not have a loyalty card and buys goods worth 220 lei; Dan has a loyalty card and buys goods worth 200 lei; Victor does not have a loyalty card and buys goods worth 130 lei; Sorina has a loyalty card and buys goods worth 150 lei.",
+    "intrebare": "Who gets the discount?",
+    "optiuni": [
+     "Alina",
+     "Victor",
+     "Dan",
+     "Sorina"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I01-2",
+   "sablon": "I01",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 170 de lei. Sorina are card de fidelitate și cumpără produse de 200 de lei; Irina nu are card de fidelitate și cumpără produse de 220 de lei; Elena are card de fidelitate și cumpără produse de 150 de lei; Ioana nu are card de fidelitate și cumpără produse de 130 de lei.",
+    "intrebare": "Cine primește reducerea?",
+    "optiuni": [
+     "Elena",
+     "Irina",
+     "Sorina",
+     "Ioana"
+    ]
+   },
+   "en": {
+    "text": "The shop offers a 15% discount only to customers who have a loyalty card and spend more than 170 lei. Sorina has a loyalty card and buys goods worth 200 lei; Irina does not have a loyalty card and buys goods worth 220 lei; Elena has a loyalty card and buys goods worth 150 lei; Ioana does not have a loyalty card and buys goods worth 130 lei.",
+    "intrebare": "Who gets the discount?",
+    "optiuni": [
+     "Elena",
+     "Irina",
+     "Sorina",
+     "Ioana"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I01-3",
+   "sablon": "I01",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 140 de lei. Mihai nu are card de fidelitate și cumpără produse de 100 de lei; Raluca are card de fidelitate și cumpără produse de 120 de lei; Victor nu are card de fidelitate și cumpără produse de 190 de lei; Roxana are card de fidelitate și cumpără produse de 170 de lei.",
+    "intrebare": "Cine primește reducerea?",
+    "optiuni": [
+     "Raluca",
+     "Victor",
+     "Mihai",
+     "Roxana"
+    ]
+   },
+   "en": {
+    "text": "The shop offers a 15% discount only to customers who have a loyalty card and spend more than 140 lei. Mihai does not have a loyalty card and buys goods worth 100 lei; Raluca has a loyalty card and buys goods worth 120 lei; Victor does not have a loyalty card and buys goods worth 190 lei; Roxana has a loyalty card and buys goods worth 170 lei.",
+    "intrebare": "Who gets the discount?",
+    "optiuni": [
+     "Raluca",
+     "Victor",
+     "Mihai",
+     "Roxana"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I01-4",
+   "sablon": "I01",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 170 de lei. Laura nu are card de fidelitate și cumpără produse de 130 de lei; Marius are card de fidelitate și cumpără produse de 150 de lei; Sorin nu are card de fidelitate și cumpără produse de 220 de lei; Simona are card de fidelitate și cumpără produse de 200 de lei.",
+    "intrebare": "Cine primește reducerea?",
+    "optiuni": [
+     "Marius",
+     "Sorin",
+     "Laura",
+     "Simona"
+    ]
+   },
+   "en": {
+    "text": "The shop offers a 15% discount only to customers who have a loyalty card and spend more than 170 lei. Laura does not have a loyalty card and buys goods worth 130 lei; Marius has a loyalty card and buys goods worth 150 lei; Sorin does not have a loyalty card and buys goods worth 220 lei; Simona has a loyalty card and buys goods worth 200 lei.",
+    "intrebare": "Who gets the discount?",
+    "optiuni": [
+     "Marius",
+     "Sorin",
+     "Laura",
+     "Simona"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I01-5",
+   "sablon": "I01",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 120 de lei. Adrian are card de fidelitate și cumpără produse de 150 de lei; Cristian are card de fidelitate și cumpără produse de 100 de lei; Lucian nu are card de fidelitate și cumpără produse de 80 de lei; Florin nu are card de fidelitate și cumpără produse de 170 de lei.",
+    "intrebare": "Cine primește reducerea?",
+    "optiuni": [
+     "Adrian",
+     "Cristian",
+     "Lucian",
+     "Florin"
+    ]
+   },
+   "en": {
+    "text": "The shop offers a 15% discount only to customers who have a loyalty card and spend more than 120 lei. Adrian has a loyalty card and buys goods worth 150 lei; Cristian has a loyalty card and buys goods worth 100 lei; Lucian does not have a loyalty card and buys goods worth 80 lei; Florin does not have a loyalty card and buys goods worth 170 lei.",
+    "intrebare": "Who gets the discount?",
+    "optiuni": [
+     "Adrian",
+     "Cristian",
+     "Lucian",
+     "Florin"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I01-6",
+   "sablon": "I01",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 120 de lei. Florin are card de fidelitate și cumpără produse de 100 de lei; Diana are card de fidelitate și cumpără produse de 150 de lei; Adrian nu are card de fidelitate și cumpără produse de 170 de lei; Laura nu are card de fidelitate și cumpără produse de 80 de lei.",
+    "intrebare": "Cine primește reducerea?",
+    "optiuni": [
+     "Florin",
+     "Diana",
+     "Adrian",
+     "Laura"
+    ]
+   },
+   "en": {
+    "text": "The shop offers a 15% discount only to customers who have a loyalty card and spend more than 120 lei. Florin has a loyalty card and buys goods worth 100 lei; Diana has a loyalty card and buys goods worth 150 lei; Adrian does not have a loyalty card and buys goods worth 170 lei; Laura does not have a loyalty card and buys goods worth 80 lei.",
+    "intrebare": "Who gets the discount?",
+    "optiuni": [
+     "Florin",
+     "Diana",
+     "Adrian",
+     "Laura"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I02-1",
+   "sablon": "I02",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Un produs poate fi returnat în cel mult 30 de zile de la cumpărare, numai pe baza bonului fiscal. Patru clienți vor să returneze câte un aparat: Gabriel vine după 27 de zile, cu bon fiscal; Carmen vine după 36 de zile, cu bon fiscal; Elena vine după 25 de zile, fără bon fiscal; Simona vine după 40 de zile, fără bon fiscal.",
+    "intrebare": "Care client își poate returna aparatul?",
+    "optiuni": [
+     "Gabriel",
+     "Simona",
+     "Carmen",
+     "Elena"
+    ]
+   },
+   "en": {
+    "text": "A product can be returned within at most 30 days of purchase, only with the receipt. Four customers want to return an appliance: Gabriel comes back after 27 days, with the receipt; Carmen comes back after 36 days, with the receipt; Elena comes back after 25 days, without the receipt; Simona comes back after 40 days, without the receipt.",
+    "intrebare": "Which customer can return the appliance?",
+    "optiuni": [
+     "Gabriel",
+     "Simona",
+     "Carmen",
+     "Elena"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I02-2",
+   "sablon": "I02",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Un produs poate fi returnat în cel mult 30 de zile de la cumpărare, numai pe baza bonului fiscal. Patru clienți vor să returneze câte un aparat: Radu vine după 27 de zile, cu bon fiscal; Mihai vine după 40 de zile, fără bon fiscal; Corina vine după 25 de zile, fără bon fiscal; Andrei vine după 36 de zile, cu bon fiscal.",
+    "intrebare": "Care client își poate returna aparatul?",
+    "optiuni": [
+     "Radu",
+     "Mihai",
+     "Corina",
+     "Andrei"
+    ]
+   },
+   "en": {
+    "text": "A product can be returned within at most 30 days of purchase, only with the receipt. Four customers want to return an appliance: Radu comes back after 27 days, with the receipt; Mihai comes back after 40 days, without the receipt; Corina comes back after 25 days, without the receipt; Andrei comes back after 36 days, with the receipt.",
+    "intrebare": "Which customer can return the appliance?",
+    "optiuni": [
+     "Radu",
+     "Mihai",
+     "Corina",
+     "Andrei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I02-3",
+   "sablon": "I02",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Un produs poate fi returnat în cel mult 14 zile de la cumpărare, numai pe baza bonului fiscal. Patru clienți vor să returneze câte un aparat: Daniela vine după 11 zile, cu bon fiscal; Gabriel vine după 20 de zile, cu bon fiscal; Dan vine după 24 de zile, fără bon fiscal; Marius vine după 9 zile, fără bon fiscal.",
+    "intrebare": "Care client își poate returna aparatul?",
+    "optiuni": [
+     "Gabriel",
+     "Daniela",
+     "Dan",
+     "Marius"
+    ]
+   },
+   "en": {
+    "text": "A product can be returned within at most 14 days of purchase, only with the receipt. Four customers want to return an appliance: Daniela comes back after 11 days, with the receipt; Gabriel comes back after 20 days, with the receipt; Dan comes back after 24 days, without the receipt; Marius comes back after 9 days, without the receipt.",
+    "intrebare": "Which customer can return the appliance?",
+    "optiuni": [
+     "Gabriel",
+     "Daniela",
+     "Dan",
+     "Marius"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I02-4",
+   "sablon": "I02",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Un produs poate fi returnat în cel mult 30 de zile de la cumpărare, numai pe baza bonului fiscal. Patru clienți vor să returneze câte un aparat: Ioana vine după 27 de zile, cu bon fiscal; Maria vine după 40 de zile, fără bon fiscal; Corina vine după 25 de zile, fără bon fiscal; Diana vine după 36 de zile, cu bon fiscal.",
+    "intrebare": "Care client își poate returna aparatul?",
+    "optiuni": [
+     "Ioana",
+     "Diana",
+     "Corina",
+     "Maria"
+    ]
+   },
+   "en": {
+    "text": "A product can be returned within at most 30 days of purchase, only with the receipt. Four customers want to return an appliance: Ioana comes back after 27 days, with the receipt; Maria comes back after 40 days, without the receipt; Corina comes back after 25 days, without the receipt; Diana comes back after 36 days, with the receipt.",
+    "intrebare": "Which customer can return the appliance?",
+    "optiuni": [
+     "Ioana",
+     "Diana",
+     "Corina",
+     "Maria"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I02-5",
+   "sablon": "I02",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Un produs poate fi returnat în cel mult 30 de zile de la cumpărare, numai pe baza bonului fiscal. Patru clienți vor să returneze câte un aparat: Corina vine după 27 de zile, cu bon fiscal; Sorina vine după 36 de zile, cu bon fiscal; Maria vine după 40 de zile, fără bon fiscal; Simona vine după 25 de zile, fără bon fiscal.",
+    "intrebare": "Care client își poate returna aparatul?",
+    "optiuni": [
+     "Maria",
+     "Simona",
+     "Sorina",
+     "Corina"
+    ]
+   },
+   "en": {
+    "text": "A product can be returned within at most 30 days of purchase, only with the receipt. Four customers want to return an appliance: Corina comes back after 27 days, with the receipt; Sorina comes back after 36 days, with the receipt; Maria comes back after 40 days, without the receipt; Simona comes back after 25 days, without the receipt.",
+    "intrebare": "Which customer can return the appliance?",
+    "optiuni": [
+     "Maria",
+     "Simona",
+     "Sorina",
+     "Corina"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I02-6",
+   "sablon": "I02",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Un produs poate fi returnat în cel mult 14 zile de la cumpărare, numai pe baza bonului fiscal. Patru clienți vor să returneze câte un aparat: Elena vine după 9 zile, fără bon fiscal; Cristian vine după 11 zile, cu bon fiscal; Maria vine după 20 de zile, cu bon fiscal; Andrei vine după 24 de zile, fără bon fiscal.",
+    "intrebare": "Care client își poate returna aparatul?",
+    "optiuni": [
+     "Elena",
+     "Cristian",
+     "Maria",
+     "Andrei"
+    ]
+   },
+   "en": {
+    "text": "A product can be returned within at most 14 days of purchase, only with the receipt. Four customers want to return an appliance: Elena comes back after 9 days, without the receipt; Cristian comes back after 11 days, with the receipt; Maria comes back after 20 days, with the receipt; Andrei comes back after 24 days, without the receipt.",
+    "intrebare": "Which customer can return the appliance?",
+    "optiuni": [
+     "Elena",
+     "Cristian",
+     "Maria",
+     "Andrei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I03-1",
+   "sablon": "I03",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Înainte de vacanță, Simona a închiriat o mașină abia după ce a schimbat bani. Pasul acesta a venit imediat după ce a rezervat hotelul. Totul începuse atunci când și-a făcut bagajele.",
+    "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
+    "optiuni": [
+     "a închiriat o mașină",
+     "a schimbat bani",
+     "și-a făcut bagajele",
+     "a rezervat hotelul"
+    ]
+   },
+   "en": {
+    "text": "Before the holiday, Simona rented a car only after they exchanged money. That step came right after they booked the hotel. It had all started when they packed the bags.",
+    "intrebare": "What did they do first, before everything else?",
+    "optiuni": [
+     "rented a car",
+     "exchanged money",
+     "packed the bags",
+     "booked the hotel"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I03-2",
+   "sablon": "I03",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Înainte de vacanță, Victor a închiriat o mașină abia după ce a schimbat bani. Pasul acesta a venit imediat după ce și-a făcut bagajele. Totul începuse atunci când a cumpărat biletele.",
+    "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
+    "optiuni": [
+     "și-a făcut bagajele",
+     "a cumpărat biletele",
+     "a schimbat bani",
+     "a închiriat o mașină"
+    ]
+   },
+   "en": {
+    "text": "Before the holiday, Victor rented a car only after they exchanged money. That step came right after they packed the bags. It had all started when they bought the tickets.",
+    "intrebare": "What did they do first, before everything else?",
+    "optiuni": [
+     "packed the bags",
+     "bought the tickets",
+     "exchanged money",
+     "rented a car"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I03-3",
+   "sablon": "I03",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Înainte de vacanță, Sorina a schimbat bani abia după ce a cumpărat biletele. Pasul acesta a venit imediat după ce a închiriat o mașină. Totul începuse atunci când și-a făcut bagajele.",
+    "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
+    "optiuni": [
+     "a schimbat bani",
+     "și-a făcut bagajele",
+     "a cumpărat biletele",
+     "a închiriat o mașină"
+    ]
+   },
+   "en": {
+    "text": "Before the holiday, Sorina exchanged money only after they bought the tickets. That step came right after they rented a car. It had all started when they packed the bags.",
+    "intrebare": "What did they do first, before everything else?",
+    "optiuni": [
+     "exchanged money",
+     "packed the bags",
+     "bought the tickets",
+     "rented a car"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I03-4",
+   "sablon": "I03",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Înainte de vacanță, Gabriel a închiriat o mașină abia după ce a rezervat hotelul. Pasul acesta a venit imediat după ce a schimbat bani. Totul începuse atunci când și-a făcut bagajele.",
+    "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
+    "optiuni": [
+     "a închiriat o mașină",
+     "și-a făcut bagajele",
+     "a rezervat hotelul",
+     "a schimbat bani"
+    ]
+   },
+   "en": {
+    "text": "Before the holiday, Gabriel rented a car only after they booked the hotel. That step came right after they exchanged money. It had all started when they packed the bags.",
+    "intrebare": "What did they do first, before everything else?",
+    "optiuni": [
+     "rented a car",
+     "packed the bags",
+     "booked the hotel",
+     "exchanged money"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I03-5",
+   "sablon": "I03",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Înainte de vacanță, Elena a cumpărat biletele abia după ce a rezervat hotelul. Pasul acesta a venit imediat după ce a schimbat bani. Totul începuse atunci când a închiriat o mașină.",
+    "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
+    "optiuni": [
+     "a cumpărat biletele",
+     "a închiriat o mașină",
+     "a schimbat bani",
+     "a rezervat hotelul"
+    ]
+   },
+   "en": {
+    "text": "Before the holiday, Elena bought the tickets only after they booked the hotel. That step came right after they exchanged money. It had all started when they rented a car.",
+    "intrebare": "What did they do first, before everything else?",
+    "optiuni": [
+     "bought the tickets",
+     "rented a car",
+     "exchanged money",
+     "booked the hotel"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I03-6",
+   "sablon": "I03",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Înainte de vacanță, Diana a schimbat bani abia după ce a cumpărat biletele. Pasul acesta a venit imediat după ce a închiriat o mașină. Totul începuse atunci când a rezervat hotelul.",
+    "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
+    "optiuni": [
+     "a închiriat o mașină",
+     "a cumpărat biletele",
+     "a rezervat hotelul",
+     "a schimbat bani"
+    ]
+   },
+   "en": {
+    "text": "Before the holiday, Diana exchanged money only after they bought the tickets. That step came right after they rented a car. It had all started when they booked the hotel.",
+    "intrebare": "What did they do first, before everything else?",
+    "optiuni": [
+     "rented a car",
+     "bought the tickets",
+     "booked the hotel",
+     "exchanged money"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I04-1",
+   "sablon": "I04",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Ioana este sora lui Radu. Radu este căsătorit cu Sorina, iar împreună au un fiu, pe Vlad. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "intrebare": "Cine este mătușa lui Vlad?",
+    "optiuni": [
+     "Ioana",
+     "nimeni dintre ei",
+     "Radu",
+     "Sorina"
+    ]
+   },
+   "en": {
+    "text": "Ioana is Radu's sister. Radu is married to Sorina, and together they have a son, Vlad. They all live in the same town and often meet for Sunday lunch.",
+    "intrebare": "Who is Vlad's aunt?",
+    "optiuni": [
+     "Ioana",
+     "none of them",
+     "Radu",
+     "Sorina"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I04-2",
+   "sablon": "I04",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Ana este sora lui Sorin. Sorin este căsătorit cu Diana, iar împreună au un fiu, pe Marius. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "intrebare": "Cine este mătușa lui Marius?",
+    "optiuni": [
+     "nimeni dintre ei",
+     "Ana",
+     "Diana",
+     "Sorin"
+    ]
+   },
+   "en": {
+    "text": "Ana is Sorin's sister. Sorin is married to Diana, and together they have a son, Marius. They all live in the same town and often meet for Sunday lunch.",
+    "intrebare": "Who is Marius's aunt?",
+    "optiuni": [
+     "none of them",
+     "Ana",
+     "Diana",
+     "Sorin"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I04-3",
+   "sablon": "I04",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Monica este sora lui Mihai. Mihai este căsătorit cu Simona, iar împreună au un fiu, pe Andrei. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "intrebare": "Cine este mătușa lui Andrei?",
+    "optiuni": [
+     "Simona",
+     "nimeni dintre ei",
+     "Monica",
+     "Mihai"
+    ]
+   },
+   "en": {
+    "text": "Monica is Mihai's sister. Mihai is married to Simona, and together they have a son, Andrei. They all live in the same town and often meet for Sunday lunch.",
+    "intrebare": "Who is Andrei's aunt?",
+    "optiuni": [
+     "Simona",
+     "none of them",
+     "Monica",
+     "Mihai"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I04-4",
+   "sablon": "I04",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Ana este sora lui Mihai. Mihai este căsătorit cu Corina, iar împreună au un fiu, pe Andrei. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "intrebare": "Cine este mătușa lui Andrei?",
+    "optiuni": [
+     "Ana",
+     "Corina",
+     "nimeni dintre ei",
+     "Mihai"
+    ]
+   },
+   "en": {
+    "text": "Ana is Mihai's sister. Mihai is married to Corina, and together they have a son, Andrei. They all live in the same town and often meet for Sunday lunch.",
+    "intrebare": "Who is Andrei's aunt?",
+    "optiuni": [
+     "Ana",
+     "Corina",
+     "none of them",
+     "Mihai"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I04-5",
+   "sablon": "I04",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Roxana este sora lui Marius. Marius este căsătorit cu Carmen, iar împreună au un fiu, pe Victor. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "intrebare": "Cine este mătușa lui Victor?",
+    "optiuni": [
+     "nimeni dintre ei",
+     "Roxana",
+     "Carmen",
+     "Marius"
+    ]
+   },
+   "en": {
+    "text": "Roxana is Marius's sister. Marius is married to Carmen, and together they have a son, Victor. They all live in the same town and often meet for Sunday lunch.",
+    "intrebare": "Who is Victor's aunt?",
+    "optiuni": [
+     "none of them",
+     "Roxana",
+     "Carmen",
+     "Marius"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I04-6",
+   "sablon": "I04",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Simona este sora lui Emil. Emil este căsătorit cu Carmen, iar împreună au un fiu, pe Paul. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "intrebare": "Cine este mătușa lui Paul?",
+    "optiuni": [
+     "Carmen",
+     "Simona",
+     "Emil",
+     "nimeni dintre ei"
+    ]
+   },
+   "en": {
+    "text": "Simona is Emil's sister. Emil is married to Carmen, and together they have a son, Paul. They all live in the same town and often meet for Sunday lunch.",
+    "intrebare": "Who is Paul's aunt?",
+    "optiuni": [
+     "Carmen",
+     "Simona",
+     "Emil",
+     "none of them"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I05-1",
+   "sablon": "I05",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Patru prietene s-au măsurat. Corina este mai înaltă decât Simona. Simona este mai înaltă decât Ioana. Ioana este mai înaltă decât Monica.",
+    "intrebare": "Care dintre ele este cea mai scundă?",
+    "optiuni": [
+     "Simona",
+     "Ioana",
+     "Corina",
+     "Monica"
+    ]
+   },
+   "en": {
+    "text": "Four friends measured their heights. Corina is taller than Simona. Simona is taller than Ioana. Ioana is taller than Monica.",
+    "intrebare": "Which of them is the shortest?",
+    "optiuni": [
+     "Simona",
+     "Ioana",
+     "Corina",
+     "Monica"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I05-2",
+   "sablon": "I05",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Patru prietene s-au măsurat. Ioana este mai înaltă decât Elena. Elena este mai înaltă decât Irina. Maria este mai înaltă decât Ioana.",
+    "intrebare": "Care dintre ele este cea mai scundă?",
+    "optiuni": [
+     "Elena",
+     "Ioana",
+     "Maria",
+     "Irina"
+    ]
+   },
+   "en": {
+    "text": "Four friends measured their heights. Ioana is taller than Elena. Elena is taller than Irina. Maria is taller than Ioana.",
+    "intrebare": "Which of them is the shortest?",
+    "optiuni": [
+     "Elena",
+     "Ioana",
+     "Maria",
+     "Irina"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I05-3",
+   "sablon": "I05",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Patru prietene s-au măsurat. Elena este mai înaltă decât Corina. Irina este mai înaltă decât Ana. Ana este mai înaltă decât Elena.",
+    "intrebare": "Care dintre ele este cea mai scundă?",
+    "optiuni": [
+     "Irina",
+     "Elena",
+     "Ana",
+     "Corina"
+    ]
+   },
+   "en": {
+    "text": "Four friends measured their heights. Elena is taller than Corina. Irina is taller than Ana. Ana is taller than Elena.",
+    "intrebare": "Which of them is the shortest?",
+    "optiuni": [
+     "Irina",
+     "Elena",
+     "Ana",
+     "Corina"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I05-4",
+   "sablon": "I05",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Patru prietene s-au măsurat. Carmen este mai înaltă decât Simona. Ioana este mai înaltă decât Corina. Simona este mai înaltă decât Ioana.",
+    "intrebare": "Care dintre ele este cea mai scundă?",
+    "optiuni": [
+     "Corina",
+     "Simona",
+     "Carmen",
+     "Ioana"
+    ]
+   },
+   "en": {
+    "text": "Four friends measured their heights. Carmen is taller than Simona. Ioana is taller than Corina. Simona is taller than Ioana.",
+    "intrebare": "Which of them is the shortest?",
+    "optiuni": [
+     "Corina",
+     "Simona",
+     "Carmen",
+     "Ioana"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I05-5",
+   "sablon": "I05",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Patru prietene s-au măsurat. Irina este mai înaltă decât Ana. Ana este mai înaltă decât Elena. Diana este mai înaltă decât Irina.",
+    "intrebare": "Care dintre ele este cea mai scundă?",
+    "optiuni": [
+     "Ana",
+     "Irina",
+     "Diana",
+     "Elena"
+    ]
+   },
+   "en": {
+    "text": "Four friends measured their heights. Irina is taller than Ana. Ana is taller than Elena. Diana is taller than Irina.",
+    "intrebare": "Which of them is the shortest?",
+    "optiuni": [
+     "Ana",
+     "Irina",
+     "Diana",
+     "Elena"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I05-6",
+   "sablon": "I05",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Patru prietene s-au măsurat. Diana este mai înaltă decât Elena. Elena este mai înaltă decât Ana. Ana este mai înaltă decât Carmen.",
+    "intrebare": "Care dintre ele este cea mai scundă?",
+    "optiuni": [
+     "Ana",
+     "Elena",
+     "Diana",
+     "Carmen"
+    ]
+   },
+   "en": {
+    "text": "Four friends measured their heights. Diana is taller than Elena. Elena is taller than Ana. Ana is taller than Carmen.",
+    "intrebare": "Which of them is the shortest?",
+    "optiuni": [
+     "Ana",
+     "Elena",
+     "Diana",
+     "Carmen"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I06-1",
+   "sablon": "I06",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Instrucțiuni pentru espressor: mai întâi umpleți rezervorul cu 1000 ml de apă, apoi porniți aparatul de la butonul din lateral, apoi așteptați să se aprindă lumina verde, apoi puneți cana sub duză, apoi apăsați butonul pentru cafea. Nu porniți aparatul fără apă în rezervor.",
+    "intrebare": "Ce trebuie făcut imediat după ce ați pus cana sub duză?",
+    "optiuni": [
+     "porniți aparatul de la butonul din lateral",
+     "apăsați butonul pentru cafea",
+     "puneți cana sub duză",
+     "așteptați să se aprindă lumina verde"
+    ]
+   },
+   "en": {
+    "text": "Instructions for the espresso machine: first fill the tank with 1000 ml of water, then switch the machine on with the button on the side, then wait for the green light to come on, then put the cup under the spout, then press the coffee button. Do not switch the machine on without water in the tank.",
+    "intrebare": "What must be done right after you have put the cup under the spout?",
+    "optiuni": [
+     "switch the machine on with the button on the side",
+     "press the coffee button",
+     "put the cup under the spout",
+     "wait for the green light to come on"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I06-2",
+   "sablon": "I06",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Instrucțiuni pentru espressor: mai întâi umpleți rezervorul cu 1200 ml de apă, apoi porniți aparatul de la butonul din spate, apoi așteptați să se aprindă lumina albă, apoi puneți cana sub duză, apoi apăsați butonul pentru cafea. Nu porniți aparatul fără apă în rezervor.",
+    "intrebare": "Ce trebuie făcut imediat după ce ați umplut rezervorul cu apă?",
+    "optiuni": [
+     "apăsați butonul pentru cafea",
+     "porniți aparatul de la butonul din spate",
+     "umpleți rezervorul cu 1200 ml de apă",
+     "așteptați să se aprindă lumina albă"
+    ]
+   },
+   "en": {
+    "text": "Instructions for the espresso machine: first fill the tank with 1200 ml of water, then switch the machine on with the button at the back, then wait for the white light to come on, then put the cup under the spout, then press the coffee button. Do not switch the machine on without water in the tank.",
+    "intrebare": "What must be done right after you have filled the tank with water?",
+    "optiuni": [
+     "press the coffee button",
+     "switch the machine on with the button at the back",
+     "fill the tank with 1200 ml of water",
+     "wait for the white light to come on"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I06-3",
+   "sablon": "I06",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Instrucțiuni pentru espressor: mai întâi umpleți rezervorul cu 1000 ml de apă, apoi porniți aparatul de la butonul din spate, apoi așteptați să se aprindă lumina albastră, apoi puneți cana sub duză, apoi apăsați butonul pentru cafea. Nu porniți aparatul fără apă în rezervor.",
+    "intrebare": "Ce trebuie făcut imediat după ce ați pus cana sub duză?",
+    "optiuni": [
+     "umpleți rezervorul cu 1000 ml de apă",
+     "apăsați butonul pentru cafea",
+     "puneți cana sub duză",
+     "așteptați să se aprindă lumina albastră"
+    ]
+   },
+   "en": {
+    "text": "Instructions for the espresso machine: first fill the tank with 1000 ml of water, then switch the machine on with the button at the back, then wait for the blue light to come on, then put the cup under the spout, then press the coffee button. Do not switch the machine on without water in the tank.",
+    "intrebare": "What must be done right after you have put the cup under the spout?",
+    "optiuni": [
+     "fill the tank with 1000 ml of water",
+     "press the coffee button",
+     "put the cup under the spout",
+     "wait for the blue light to come on"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I06-4",
+   "sablon": "I06",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Instrucțiuni pentru espressor: mai întâi umpleți rezervorul cu 1200 ml de apă, apoi porniți aparatul de la butonul din lateral, apoi așteptați să se aprindă lumina verde, apoi puneți cana sub duză, apoi apăsați butonul pentru cafea. Nu porniți aparatul fără apă în rezervor.",
+    "intrebare": "Ce trebuie făcut imediat după ce ați pornit aparatul?",
+    "optiuni": [
+     "puneți cana sub duză",
+     "umpleți rezervorul cu 1200 ml de apă",
+     "porniți aparatul de la butonul din lateral",
+     "așteptați să se aprindă lumina verde"
+    ]
+   },
+   "en": {
+    "text": "Instructions for the espresso machine: first fill the tank with 1200 ml of water, then switch the machine on with the button on the side, then wait for the green light to come on, then put the cup under the spout, then press the coffee button. Do not switch the machine on without water in the tank.",
+    "intrebare": "What must be done right after you have switched the machine on?",
+    "optiuni": [
+     "put the cup under the spout",
+     "fill the tank with 1200 ml of water",
+     "switch the machine on with the button on the side",
+     "wait for the green light to come on"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I06-5",
+   "sablon": "I06",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Instrucțiuni pentru espressor: mai întâi umpleți rezervorul cu 500 ml de apă, apoi porniți aparatul de la butonul din spate, apoi așteptați să se aprindă lumina verde, apoi puneți cana sub duză, apoi apăsați butonul pentru cafea. Nu porniți aparatul fără apă în rezervor.",
+    "intrebare": "Ce trebuie făcut imediat după ce ați pus cana sub duză?",
+    "optiuni": [
+     "apăsați butonul pentru cafea",
+     "așteptați să se aprindă lumina verde",
+     "umpleți rezervorul cu 500 ml de apă",
+     "puneți cana sub duză"
+    ]
+   },
+   "en": {
+    "text": "Instructions for the espresso machine: first fill the tank with 500 ml of water, then switch the machine on with the button at the back, then wait for the green light to come on, then put the cup under the spout, then press the coffee button. Do not switch the machine on without water in the tank.",
+    "intrebare": "What must be done right after you have put the cup under the spout?",
+    "optiuni": [
+     "press the coffee button",
+     "wait for the green light to come on",
+     "fill the tank with 500 ml of water",
+     "put the cup under the spout"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I06-6",
+   "sablon": "I06",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Instrucțiuni pentru espressor: mai întâi umpleți rezervorul cu 750 ml de apă, apoi porniți aparatul de la butonul din spate, apoi așteptați să se aprindă lumina verde, apoi puneți cana sub duză, apoi apăsați butonul pentru cafea. Nu porniți aparatul fără apă în rezervor.",
+    "intrebare": "Ce trebuie făcut imediat după ce ați pus cana sub duză?",
+    "optiuni": [
+     "puneți cana sub duză",
+     "apăsați butonul pentru cafea",
+     "așteptați să se aprindă lumina verde",
+     "umpleți rezervorul cu 750 ml de apă"
+    ]
+   },
+   "en": {
+    "text": "Instructions for the espresso machine: first fill the tank with 750 ml of water, then switch the machine on with the button at the back, then wait for the green light to come on, then put the cup under the spout, then press the coffee button. Do not switch the machine on without water in the tank.",
+    "intrebare": "What must be done right after you have put the cup under the spout?",
+    "optiuni": [
+     "put the cup under the spout",
+     "press the coffee button",
+     "wait for the green light to come on",
+     "fill the tank with 750 ml of water"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I07-1",
+   "sablon": "I07",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 21:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
+    "intrebare": "Ce îi trebuie unui angajat care vrea să intre sâmbătă la ora 10:00 în clădire?",
+    "optiuni": [
+     "o adeverință de la șeful de departament",
+     "nu are nevoie de nimic, ușa e deschisă",
+     "cheia de la paznic și semnătura în registru",
+     "doar cardul de acces, între orele 8:00 și 21:00"
+    ]
+   },
+   "en": {
+    "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 21:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
+    "intrebare": "What does an employee need to enter the building on Saturday at 10:00?",
+    "optiuni": [
+     "a certificate from the head of department",
+     "nothing, the door is open",
+     "the key from the guard and a signature in the register",
+     "only the access card, between 8:00 and 21:00"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I07-2",
+   "sablon": "I07",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 21:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
+    "intrebare": "Ce îi trebuie unui angajat care vrea să intre vineri la ora 10:00 în clădire?",
+    "optiuni": [
+     "o adeverință de la șeful de departament",
+     "cheia de la paznic și semnătura în registru",
+     "nu are nevoie de nimic, ușa e deschisă",
+     "doar cardul de acces, între orele 8:00 și 21:00"
+    ]
+   },
+   "en": {
+    "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 21:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
+    "intrebare": "What does an employee need to enter the building on Friday at 10:00?",
+    "optiuni": [
+     "a certificate from the head of department",
+     "the key from the guard and a signature in the register",
+     "nothing, the door is open",
+     "only the access card, between 8:00 and 21:00"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I07-3",
+   "sablon": "I07",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 19:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
+    "intrebare": "Ce îi trebuie unui angajat care vrea să intre luni la ora 10:00 în clădire?",
+    "optiuni": [
+     "o adeverință de la șeful de departament",
+     "cheia de la paznic și semnătura în registru",
+     "doar cardul de acces, între orele 8:00 și 19:00",
+     "nu are nevoie de nimic, ușa e deschisă"
+    ]
+   },
+   "en": {
+    "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 19:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
+    "intrebare": "What does an employee need to enter the building on Monday at 10:00?",
+    "optiuni": [
+     "a certificate from the head of department",
+     "the key from the guard and a signature in the register",
+     "only the access card, between 8:00 and 19:00",
+     "nothing, the door is open"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I07-4",
+   "sablon": "I07",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 20:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
+    "intrebare": "Ce îi trebuie unui angajat care vrea să intre sâmbătă la ora 10:00 în clădire?",
+    "optiuni": [
+     "o adeverință de la șeful de departament",
+     "nu are nevoie de nimic, ușa e deschisă",
+     "doar cardul de acces, între orele 8:00 și 20:00",
+     "cheia de la paznic și semnătura în registru"
+    ]
+   },
+   "en": {
+    "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 20:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
+    "intrebare": "What does an employee need to enter the building on Saturday at 10:00?",
+    "optiuni": [
+     "a certificate from the head of department",
+     "nothing, the door is open",
+     "only the access card, between 8:00 and 20:00",
+     "the key from the guard and a signature in the register"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I07-5",
+   "sablon": "I07",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 7:00 și 20:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
+    "intrebare": "Ce îi trebuie unui angajat care vrea să intre luni la ora 10:00 în clădire?",
+    "optiuni": [
+     "nu are nevoie de nimic, ușa e deschisă",
+     "doar cardul de acces, între orele 7:00 și 20:00",
+     "o adeverință de la șeful de departament",
+     "cheia de la paznic și semnătura în registru"
+    ]
+   },
+   "en": {
+    "text": "In the office building, from Monday to Friday you enter with your access card, between 7:00 and 20:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
+    "intrebare": "What does an employee need to enter the building on Monday at 10:00?",
+    "optiuni": [
+     "nothing, the door is open",
+     "only the access card, between 7:00 and 20:00",
+     "a certificate from the head of department",
+     "the key from the guard and a signature in the register"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I07-6",
+   "sablon": "I07",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 6:00 și 20:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
+    "intrebare": "Ce îi trebuie unui angajat care vrea să intre sâmbătă la ora 10:00 în clădire?",
+    "optiuni": [
+     "o adeverință de la șeful de departament",
+     "nu are nevoie de nimic, ușa e deschisă",
+     "cheia de la paznic și semnătura în registru",
+     "doar cardul de acces, între orele 6:00 și 20:00"
+    ]
+   },
+   "en": {
+    "text": "In the office building, from Monday to Friday you enter with your access card, between 6:00 and 20:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
+    "intrebare": "What does an employee need to enter the building on Saturday at 10:00?",
+    "optiuni": [
+     "a certificate from the head of department",
+     "nothing, the door is open",
+     "the key from the guard and a signature in the register",
+     "only the access card, between 6:00 and 20:00"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I08-1",
+   "sablon": "I08",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Anunț: trenul de 8:15 are o întârziere de 30 de minute. Inițial s-a crezut că de vină este o defecțiune la locomotivă, dar verificările au arătat că motivul real este un copac căzut pe șine. Ne cerem scuze pentru neplăcere.",
+    "intrebare": "Care este motivul real al întârzierii?",
+    "optiuni": [
+     "o defecțiune la locomotivă",
+     "o pană de curent în stație",
+     "lucrări la linie",
+     "un copac căzut pe șine"
+    ]
+   },
+   "en": {
+    "text": "Announcement: the 8:15 train is delayed by 30 minutes. At first, it was thought that the cause was a fault in the locomotive, but checks have shown that the real reason is a tree fallen on the tracks. We apologise for the inconvenience.",
+    "intrebare": "What is the real reason for the delay?",
+    "optiuni": [
+     "a fault in the locomotive",
+     "a power cut at the station",
+     "engineering works on the line",
+     "a tree fallen on the tracks"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I08-2",
+   "sablon": "I08",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Anunț: trenul de 8:15 are o întârziere de 40 de minute. Inițial s-a crezut că de vină este o pană de curent în stație, dar verificările au arătat că motivul real este lucrări la linie. Ne cerem scuze pentru neplăcere.",
+    "intrebare": "Care este motivul real al întârzierii?",
+    "optiuni": [
+     "lucrări la linie",
+     "o defecțiune la locomotivă",
+     "un copac căzut pe șine",
+     "o pană de curent în stație"
+    ]
+   },
+   "en": {
+    "text": "Announcement: the 8:15 train is delayed by 40 minutes. At first, it was thought that the cause was a power cut at the station, but checks have shown that the real reason is engineering works on the line. We apologise for the inconvenience.",
+    "intrebare": "What is the real reason for the delay?",
+    "optiuni": [
+     "engineering works on the line",
+     "a fault in the locomotive",
+     "a tree fallen on the tracks",
+     "a power cut at the station"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I08-3",
+   "sablon": "I08",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Anunț: trenul de 8:15 are o întârziere de 10 de minute. Inițial s-a crezut că de vină este un copac căzut pe șine, dar verificările au arătat că motivul real este o defecțiune la locomotivă. Ne cerem scuze pentru neplăcere.",
+    "intrebare": "Care este motivul real al întârzierii?",
+    "optiuni": [
+     "o pană de curent în stație",
+     "un copac căzut pe șine",
+     "lucrări la linie",
+     "o defecțiune la locomotivă"
+    ]
+   },
+   "en": {
+    "text": "Announcement: the 8:15 train is delayed by 10 minutes. At first, it was thought that the cause was a tree fallen on the tracks, but checks have shown that the real reason is a fault in the locomotive. We apologise for the inconvenience.",
+    "intrebare": "What is the real reason for the delay?",
+    "optiuni": [
+     "a power cut at the station",
+     "a tree fallen on the tracks",
+     "engineering works on the line",
+     "a fault in the locomotive"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I08-4",
+   "sablon": "I08",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Anunț: trenul de 8:15 are o întârziere de 45 de minute. Inițial s-a crezut că de vină este o defecțiune la locomotivă, dar verificările au arătat că motivul real este un copac căzut pe șine. Ne cerem scuze pentru neplăcere.",
+    "intrebare": "Care este motivul real al întârzierii?",
+    "optiuni": [
+     "un copac căzut pe șine",
+     "lucrări la linie",
+     "o pană de curent în stație",
+     "o defecțiune la locomotivă"
+    ]
+   },
+   "en": {
+    "text": "Announcement: the 8:15 train is delayed by 45 minutes. At first, it was thought that the cause was a fault in the locomotive, but checks have shown that the real reason is a tree fallen on the tracks. We apologise for the inconvenience.",
+    "intrebare": "What is the real reason for the delay?",
+    "optiuni": [
+     "a tree fallen on the tracks",
+     "engineering works on the line",
+     "a power cut at the station",
+     "a fault in the locomotive"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I08-5",
+   "sablon": "I08",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Anunț: trenul de 8:15 are o întârziere de 35 de minute. Inițial s-a crezut că de vină este o pană de curent în stație, dar verificările au arătat că motivul real este lucrări la linie. Ne cerem scuze pentru neplăcere.",
+    "intrebare": "Care este motivul real al întârzierii?",
+    "optiuni": [
+     "lucrări la linie",
+     "o pană de curent în stație",
+     "un copac căzut pe șine",
+     "o defecțiune la locomotivă"
+    ]
+   },
+   "en": {
+    "text": "Announcement: the 8:15 train is delayed by 35 minutes. At first, it was thought that the cause was a power cut at the station, but checks have shown that the real reason is engineering works on the line. We apologise for the inconvenience.",
+    "intrebare": "What is the real reason for the delay?",
+    "optiuni": [
+     "engineering works on the line",
+     "a power cut at the station",
+     "a tree fallen on the tracks",
+     "a fault in the locomotive"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I08-6",
+   "sablon": "I08",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Anunț: trenul de 8:15 are o întârziere de 35 de minute. Inițial s-a crezut că de vină este un copac căzut pe șine, dar verificările au arătat că motivul real este lucrări la linie. Ne cerem scuze pentru neplăcere.",
+    "intrebare": "Care este motivul real al întârzierii?",
+    "optiuni": [
+     "un copac căzut pe șine",
+     "o pană de curent în stație",
+     "lucrări la linie",
+     "o defecțiune la locomotivă"
+    ]
+   },
+   "en": {
+    "text": "Announcement: the 8:15 train is delayed by 35 minutes. At first, it was thought that the cause was a tree fallen on the tracks, but checks have shown that the real reason is engineering works on the line. We apologise for the inconvenience.",
+    "intrebare": "What is the real reason for the delay?",
+    "optiuni": [
+     "a tree fallen on the tracks",
+     "a power cut at the station",
+     "engineering works on the line",
+     "a fault in the locomotive"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I09-1",
+   "sablon": "I09",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 19 mai, din cauza stocului limitat. Înscrierile făcute până acum: Alina pe 18 mai, Carmen pe 21 mai, Raluca pe 14 mai, Diana pe 11 mai.",
+    "intrebare": "Cine nu primește tricou?",
+    "optiuni": [
+     "Carmen",
+     "Alina",
+     "Diana",
+     "Raluca"
+    ]
+   },
+   "en": {
+    "text": "All participants in the town cross-country race get a T-shirt, except those who registered after May 19, because of limited stock. Registrations so far: Alina on May 18, Carmen on May 21, Raluca on May 14, Diana on May 11.",
+    "intrebare": "Who does not get a T-shirt?",
+    "optiuni": [
+     "Carmen",
+     "Alina",
+     "Diana",
+     "Raluca"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I09-2",
+   "sablon": "I09",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 11 septembrie, din cauza stocului limitat. Înscrierile făcute până acum: Sorina pe 3 septembrie, Raluca pe 13 septembrie, Mihai pe 6 septembrie, Emil pe 10 septembrie.",
+    "intrebare": "Cine nu primește tricou?",
+    "optiuni": [
+     "Sorina",
+     "Mihai",
+     "Emil",
+     "Raluca"
+    ]
+   },
+   "en": {
+    "text": "All participants in the town cross-country race get a T-shirt, except those who registered after September 11, because of limited stock. Registrations so far: Sorina on September 3, Raluca on September 13, Mihai on September 6, Emil on September 10.",
+    "intrebare": "Who does not get a T-shirt?",
+    "optiuni": [
+     "Sorina",
+     "Mihai",
+     "Emil",
+     "Raluca"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I09-3",
+   "sablon": "I09",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 20 mai, din cauza stocului limitat. Înscrierile făcute până acum: Bogdan pe 19 mai, Roxana pe 15 mai, Diana pe 22 mai, Sorin pe 12 mai.",
+    "intrebare": "Cine nu primește tricou?",
+    "optiuni": [
+     "Roxana",
+     "Bogdan",
+     "Diana",
+     "Sorin"
+    ]
+   },
+   "en": {
+    "text": "All participants in the town cross-country race get a T-shirt, except those who registered after May 20, because of limited stock. Registrations so far: Bogdan on May 19, Roxana on May 15, Diana on May 22, Sorin on May 12.",
+    "intrebare": "Who does not get a T-shirt?",
+    "optiuni": [
+     "Roxana",
+     "Bogdan",
+     "Diana",
+     "Sorin"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I09-4",
+   "sablon": "I09",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 16 mai, din cauza stocului limitat. Înscrierile făcute până acum: Victor pe 8 mai, Vlad pe 11 mai, Radu pe 18 mai, Corina pe 15 mai.",
+    "intrebare": "Cine nu primește tricou?",
+    "optiuni": [
+     "Corina",
+     "Victor",
+     "Vlad",
+     "Radu"
+    ]
+   },
+   "en": {
+    "text": "All participants in the town cross-country race get a T-shirt, except those who registered after May 16, because of limited stock. Registrations so far: Victor on May 8, Vlad on May 11, Radu on May 18, Corina on May 15.",
+    "intrebare": "Who does not get a T-shirt?",
+    "optiuni": [
+     "Corina",
+     "Victor",
+     "Vlad",
+     "Radu"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I09-5",
+   "sablon": "I09",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 14 iulie, din cauza stocului limitat. Înscrierile făcute până acum: Sorina pe 9 iulie, Ioana pe 13 iulie, Paul pe 6 iulie, Simona pe 16 iulie.",
+    "intrebare": "Cine nu primește tricou?",
+    "optiuni": [
+     "Sorina",
+     "Simona",
+     "Paul",
+     "Ioana"
+    ]
+   },
+   "en": {
+    "text": "All participants in the town cross-country race get a T-shirt, except those who registered after July 14, because of limited stock. Registrations so far: Sorina on July 9, Ioana on July 13, Paul on July 6, Simona on July 16.",
+    "intrebare": "Who does not get a T-shirt?",
+    "optiuni": [
+     "Sorina",
+     "Simona",
+     "Paul",
+     "Ioana"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I09-6",
+   "sablon": "I09",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 11 mai, din cauza stocului limitat. Înscrierile făcute până acum: Paul pe 3 mai, Dan pe 10 mai, Bogdan pe 13 mai, Lucian pe 6 mai.",
+    "intrebare": "Cine nu primește tricou?",
+    "optiuni": [
+     "Paul",
+     "Lucian",
+     "Bogdan",
+     "Dan"
+    ]
+   },
+   "en": {
+    "text": "All participants in the town cross-country race get a T-shirt, except those who registered after May 11, because of limited stock. Registrations so far: Paul on May 3, Dan on May 10, Bogdan on May 13, Lucian on May 6.",
+    "intrebare": "Who does not get a T-shirt?",
+    "optiuni": [
+     "Paul",
+     "Lucian",
+     "Bogdan",
+     "Dan"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I10-1",
+   "sablon": "I10",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Trei colegi stau pe o bancă. Sorin stă în stânga lui Vlad, iar Florin stă în dreapta lui Vlad. Lângă bancă, în picioare, așteaptă Marius.",
+    "intrebare": "Cine stă la mijlocul băncii?",
+    "optiuni": [
+     "Florin",
+     "Vlad",
+     "Sorin",
+     "Marius"
+    ]
+   },
+   "en": {
+    "text": "Three colleagues are sitting on a bench. Sorin sits to the left of Vlad, and Florin sits to the right of Vlad. Next to the bench, Marius is standing and waiting.",
+    "intrebare": "Who is sitting in the middle of the bench?",
+    "optiuni": [
+     "Florin",
+     "Vlad",
+     "Sorin",
+     "Marius"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I10-2",
+   "sablon": "I10",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Trei colegi stau pe o bancă. Mihai stă în stânga lui Sorin, iar Bogdan stă în dreapta lui Sorin. Lângă bancă, în picioare, așteaptă Vlad.",
+    "intrebare": "Cine stă la mijlocul băncii?",
+    "optiuni": [
+     "Vlad",
+     "Mihai",
+     "Sorin",
+     "Bogdan"
+    ]
+   },
+   "en": {
+    "text": "Three colleagues are sitting on a bench. Mihai sits to the left of Sorin, and Bogdan sits to the right of Sorin. Next to the bench, Vlad is standing and waiting.",
+    "intrebare": "Who is sitting in the middle of the bench?",
+    "optiuni": [
+     "Vlad",
+     "Mihai",
+     "Sorin",
+     "Bogdan"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I10-3",
+   "sablon": "I10",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Trei colegi stau pe o bancă. Emil stă în stânga lui Bogdan, iar Paul stă în dreapta lui Bogdan. Lângă bancă, în picioare, așteaptă Mihai.",
+    "intrebare": "Cine stă la mijlocul băncii?",
+    "optiuni": [
+     "Emil",
+     "Mihai",
+     "Bogdan",
+     "Paul"
+    ]
+   },
+   "en": {
+    "text": "Three colleagues are sitting on a bench. Emil sits to the left of Bogdan, and Paul sits to the right of Bogdan. Next to the bench, Mihai is standing and waiting.",
+    "intrebare": "Who is sitting in the middle of the bench?",
+    "optiuni": [
+     "Emil",
+     "Mihai",
+     "Bogdan",
+     "Paul"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I10-4",
+   "sablon": "I10",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Trei colegi stau pe o bancă. Sorin stă în stânga lui Marius, iar Mihai stă în dreapta lui Marius. Lângă bancă, în picioare, așteaptă Andrei.",
+    "intrebare": "Cine stă la mijlocul băncii?",
+    "optiuni": [
+     "Marius",
+     "Sorin",
+     "Mihai",
+     "Andrei"
+    ]
+   },
+   "en": {
+    "text": "Three colleagues are sitting on a bench. Sorin sits to the left of Marius, and Mihai sits to the right of Marius. Next to the bench, Andrei is standing and waiting.",
+    "intrebare": "Who is sitting in the middle of the bench?",
+    "optiuni": [
+     "Marius",
+     "Sorin",
+     "Mihai",
+     "Andrei"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I10-5",
+   "sablon": "I10",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Trei colegi stau pe o bancă. Sorin stă în stânga lui Marius, iar Andrei stă în dreapta lui Marius. Lângă bancă, în picioare, așteaptă Lucian.",
+    "intrebare": "Cine stă la mijlocul băncii?",
+    "optiuni": [
+     "Marius",
+     "Andrei",
+     "Lucian",
+     "Sorin"
+    ]
+   },
+   "en": {
+    "text": "Three colleagues are sitting on a bench. Sorin sits to the left of Marius, and Andrei sits to the right of Marius. Next to the bench, Lucian is standing and waiting.",
+    "intrebare": "Who is sitting in the middle of the bench?",
+    "optiuni": [
+     "Marius",
+     "Andrei",
+     "Lucian",
+     "Sorin"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I10-6",
+   "sablon": "I10",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Trei colegi stau pe o bancă. Cristian stă în stânga lui Sorin, iar Dan stă în dreapta lui Sorin. Lângă bancă, în picioare, așteaptă Paul.",
+    "intrebare": "Cine stă la mijlocul băncii?",
+    "optiuni": [
+     "Dan",
+     "Sorin",
+     "Paul",
+     "Cristian"
+    ]
+   },
+   "en": {
+    "text": "Three colleagues are sitting on a bench. Cristian sits to the left of Sorin, and Dan sits to the right of Sorin. Next to the bench, Paul is standing and waiting.",
+    "intrebare": "Who is sitting in the middle of the bench?",
+    "optiuni": [
+     "Dan",
+     "Sorin",
+     "Paul",
+     "Cristian"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I11-1",
+   "sablon": "I11",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: Vlad mănâncă orice, Paul nu mănâncă lactate, Andrei nu mănâncă nuci, Alina nu mănâncă gluten.",
+    "intrebare": "Cine poate mânca prăjitura?",
+    "optiuni": [
+     "Paul",
+     "Vlad",
+     "Alina",
+     "Andrei"
+    ]
+   },
+   "en": {
+    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Vlad eats anything, Paul does not eat dairy, Andrei does not eat nuts, Alina does not eat gluten.",
+    "intrebare": "Who can eat the cake?",
+    "optiuni": [
+     "Paul",
+     "Vlad",
+     "Alina",
+     "Andrei"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I11-2",
+   "sablon": "I11",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: Simona nu mănâncă gluten, Paul nu mănâncă nuci, Lucian mănâncă orice, Ioana nu mănâncă lactate.",
+    "intrebare": "Cine poate mânca prăjitura?",
+    "optiuni": [
+     "Ioana",
+     "Simona",
+     "Paul",
+     "Lucian"
+    ]
+   },
+   "en": {
+    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Simona does not eat gluten, Paul does not eat nuts, Lucian eats anything, Ioana does not eat dairy.",
+    "intrebare": "Who can eat the cake?",
+    "optiuni": [
+     "Ioana",
+     "Simona",
+     "Paul",
+     "Lucian"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I11-3",
+   "sablon": "I11",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: Diana nu mănâncă nuci, Raluca nu mănâncă lactate, Sorina mănâncă orice, Alina nu mănâncă gluten.",
+    "intrebare": "Cine poate mânca prăjitura?",
+    "optiuni": [
+     "Sorina",
+     "Raluca",
+     "Alina",
+     "Diana"
+    ]
+   },
+   "en": {
+    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Diana does not eat nuts, Raluca does not eat dairy, Sorina eats anything, Alina does not eat gluten.",
+    "intrebare": "Who can eat the cake?",
+    "optiuni": [
+     "Sorina",
+     "Raluca",
+     "Alina",
+     "Diana"
+    ]
+   },
+   "corect": "A"
+  },
+  {
+   "id": "I11-4",
+   "sablon": "I11",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: Raluca mănâncă orice, Sorina nu mănâncă nuci, Simona nu mănâncă gluten, Andrei nu mănâncă lactate.",
+    "intrebare": "Cine poate mânca prăjitura?",
+    "optiuni": [
+     "Andrei",
+     "Raluca",
+     "Sorina",
+     "Simona"
+    ]
+   },
+   "en": {
+    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Raluca eats anything, Sorina does not eat nuts, Simona does not eat gluten, Andrei does not eat dairy.",
+    "intrebare": "Who can eat the cake?",
+    "optiuni": [
+     "Andrei",
+     "Raluca",
+     "Sorina",
+     "Simona"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I11-5",
+   "sablon": "I11",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: Alina nu mănâncă nuci, Andrei nu mănâncă lactate, Florin nu mănâncă gluten, Radu mănâncă orice.",
+    "intrebare": "Cine poate mânca prăjitura?",
+    "optiuni": [
+     "Florin",
+     "Alina",
+     "Radu",
+     "Andrei"
+    ]
+   },
+   "en": {
+    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Alina does not eat nuts, Andrei does not eat dairy, Florin does not eat gluten, Radu eats anything.",
+    "intrebare": "Who can eat the cake?",
+    "optiuni": [
+     "Florin",
+     "Alina",
+     "Radu",
+     "Andrei"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I11-6",
+   "sablon": "I11",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: Daniela mănâncă orice, Radu nu mănâncă nuci, Alina nu mănâncă lactate, Corina nu mănâncă gluten.",
+    "intrebare": "Cine poate mânca prăjitura?",
+    "optiuni": [
+     "Corina",
+     "Daniela",
+     "Alina",
+     "Radu"
+    ]
+   },
+   "en": {
+    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Daniela eats anything, Radu does not eat nuts, Alina does not eat dairy, Corina does not eat gluten.",
+    "intrebare": "Who can eat the cake?",
+    "optiuni": [
+     "Corina",
+     "Daniela",
+     "Alina",
+     "Radu"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I12-1",
+   "sablon": "I12",
+   "tip": "intelegere",
+   "instanta": 1,
+   "ro": {
+    "text": "Atelierul de croitorie este deschis doar luni, joi și vineri. Paul este liber doar luni, sâmbătă și duminică. Vrea să-și ducă acolo paltonul la scurtat.",
+    "intrebare": "În ce zi poate merge la atelier?",
+    "optiuni": [
+     "sâmbătă",
+     "luni",
+     "duminică",
+     "vineri"
+    ]
+   },
+   "en": {
+    "text": "The tailor's workshop is open only on Monday, Thursday and Friday. Paul is free only on Monday, Saturday and Sunday. They want to take their coat there to be shortened.",
+    "intrebare": "On which day can they go to the workshop?",
+    "optiuni": [
+     "Saturday",
+     "Monday",
+     "Sunday",
+     "Friday"
+    ]
+   },
+   "corect": "B"
+  },
+  {
+   "id": "I12-2",
+   "sablon": "I12",
+   "tip": "intelegere",
+   "instanta": 2,
+   "ro": {
+    "text": "Atelierul de croitorie este deschis doar luni, joi și sâmbătă. Gabriel este liber doar marți, sâmbătă și duminică. Vrea să-și ducă acolo paltonul la scurtat.",
+    "intrebare": "În ce zi poate merge la atelier?",
+    "optiuni": [
+     "joi",
+     "marți",
+     "duminică",
+     "sâmbătă"
+    ]
+   },
+   "en": {
+    "text": "The tailor's workshop is open only on Monday, Thursday and Saturday. Gabriel is free only on Tuesday, Saturday and Sunday. They want to take their coat there to be shortened.",
+    "intrebare": "On which day can they go to the workshop?",
+    "optiuni": [
+     "Thursday",
+     "Tuesday",
+     "Sunday",
+     "Saturday"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I12-3",
+   "sablon": "I12",
+   "tip": "intelegere",
+   "instanta": 3,
+   "ro": {
+    "text": "Atelierul de croitorie este deschis doar miercuri, vineri și sâmbătă. Florin este liber doar luni, vineri și duminică. Vrea să-și ducă acolo paltonul la scurtat.",
+    "intrebare": "În ce zi poate merge la atelier?",
+    "optiuni": [
+     "luni",
+     "miercuri",
+     "vineri",
+     "duminică"
+    ]
+   },
+   "en": {
+    "text": "The tailor's workshop is open only on Wednesday, Friday and Saturday. Florin is free only on Monday, Friday and Sunday. They want to take their coat there to be shortened.",
+    "intrebare": "On which day can they go to the workshop?",
+    "optiuni": [
+     "Monday",
+     "Wednesday",
+     "Friday",
+     "Sunday"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I12-4",
+   "sablon": "I12",
+   "tip": "intelegere",
+   "instanta": 4,
+   "ro": {
+    "text": "Atelierul de croitorie este deschis doar miercuri, vineri și sâmbătă. Bogdan este liber doar luni, sâmbătă și duminică. Vrea să-și ducă acolo paltonul la scurtat.",
+    "intrebare": "În ce zi poate merge la atelier?",
+    "optiuni": [
+     "vineri",
+     "luni",
+     "duminică",
+     "sâmbătă"
+    ]
+   },
+   "en": {
+    "text": "The tailor's workshop is open only on Wednesday, Friday and Saturday. Bogdan is free only on Monday, Saturday and Sunday. They want to take their coat there to be shortened.",
+    "intrebare": "On which day can they go to the workshop?",
+    "optiuni": [
+     "Friday",
+     "Monday",
+     "Sunday",
+     "Saturday"
+    ]
+   },
+   "corect": "D"
+  },
+  {
+   "id": "I12-5",
+   "sablon": "I12",
+   "tip": "intelegere",
+   "instanta": 5,
+   "ro": {
+    "text": "Atelierul de croitorie este deschis doar luni, miercuri și joi. Gabriel este liber doar miercuri, vineri și sâmbătă. Vrea să-și ducă acolo paltonul la scurtat.",
+    "intrebare": "În ce zi poate merge la atelier?",
+    "optiuni": [
+     "luni",
+     "joi",
+     "miercuri",
+     "sâmbătă"
+    ]
+   },
+   "en": {
+    "text": "The tailor's workshop is open only on Monday, Wednesday and Thursday. Gabriel is free only on Wednesday, Friday and Saturday. They want to take their coat there to be shortened.",
+    "intrebare": "On which day can they go to the workshop?",
+    "optiuni": [
+     "Monday",
+     "Thursday",
+     "Wednesday",
+     "Saturday"
+    ]
+   },
+   "corect": "C"
+  },
+  {
+   "id": "I12-6",
+   "sablon": "I12",
+   "tip": "intelegere",
+   "instanta": 6,
+   "ro": {
+    "text": "Atelierul de croitorie este deschis doar miercuri, vineri și sâmbătă. Bogdan este liber doar marți, sâmbătă și duminică. Vrea să-și ducă acolo paltonul la scurtat.",
+    "intrebare": "În ce zi poate merge la atelier?",
+    "optiuni": [
+     "miercuri",
+     "marți",
+     "sâmbătă",
+     "duminică"
+    ]
+   },
+   "en": {
+    "text": "The tailor's workshop is open only on Wednesday, Friday and Saturday. Bogdan is free only on Tuesday, Saturday and Sunday. They want to take their coat there to be shortened.",
+    "intrebare": "On which day can they go to the workshop?",
+    "optiuni": [
+     "Wednesday",
+     "Tuesday",
+     "Saturday",
+     "Sunday"
+    ]
+   },
+   "corect": "C"
+  }
+ ]
+}

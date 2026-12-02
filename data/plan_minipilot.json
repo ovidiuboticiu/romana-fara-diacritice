@@ -1,0 +1,1568 @@
+{
+ "faza": "minipilot",
+ "set_sarcini": "pilot",
+ "seed_plan": 20261202,
+ "blocuri": [
+  {
+   "bloc": 1,
+   "model": "M3-3B",
+   "model_id": "ministral-3-3b-instruct-2512",
+   "rulari": [
+    {
+     "id": "minipilot-M3-3B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-M3-3B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-M3-3B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-M3-3B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-M3-3B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-M3-3B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-M3-3B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-M3-3B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-M3-3B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-M3-3B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-M3-3B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-M3-3B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-M3-3B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-M3-3B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-M3-3B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-M3-3B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-M3-3B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-M3-3B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-M3-3B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-M3-3B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-M3-3B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-M3-3B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-M3-3B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-M3-3B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-M3-3B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-M3-3B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-M3-3B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-M3-3B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-M3-3B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-M3-3B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-M3-3B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-M3-3B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-M3-3B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-M3-3B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-M3-3B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-M3-3B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    }
+   ]
+  },
+  {
+   "bloc": 2,
+   "model": "Q3.5-4B",
+   "model_id": "qwen3.5-4b",
+   "rulari": [
+    {
+     "id": "minipilot-Q3.5-4B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-Q3.5-4B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    }
+   ]
+  },
+  {
+   "bloc": 3,
+   "model": "G4-E4B",
+   "model_id": "gemma-4-e4b-it",
+   "rulari": [
+    {
+     "id": "minipilot-G4-E4B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-E4B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-E4B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-E4B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-E4B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-E4B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-E4B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-E4B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-E4B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-E4B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-E4B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-E4B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-E4B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-E4B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-E4B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-E4B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-E4B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-E4B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-E4B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-E4B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-E4B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-E4B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-E4B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-E4B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-E4B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-E4B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-E4B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-E4B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-E4B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-E4B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-E4B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-E4B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-E4B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-E4B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-E4B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-E4B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    }
+   ]
+  },
+  {
+   "bloc": 4,
+   "model": "M3-8B",
+   "model_id": "ministral-3-8b-instruct-2512",
+   "rulari": [
+    {
+     "id": "minipilot-M3-8B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-M3-8B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-M3-8B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-M3-8B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-M3-8B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-M3-8B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-M3-8B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-M3-8B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-M3-8B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-M3-8B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-M3-8B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-M3-8B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-M3-8B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-M3-8B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-M3-8B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-M3-8B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-M3-8B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-M3-8B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-M3-8B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-M3-8B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-M3-8B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-M3-8B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-M3-8B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-M3-8B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-M3-8B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-M3-8B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-M3-8B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-M3-8B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-M3-8B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-M3-8B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-M3-8B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-M3-8B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-M3-8B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-M3-8B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-M3-8B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-M3-8B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    }
+   ]
+  },
+  {
+   "bloc": 5,
+   "model": "Q3.5-9B",
+   "model_id": "qwen3.5-9b",
+   "rulari": [
+    {
+     "id": "minipilot-Q3.5-9B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-Q3.5-9B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    }
+   ]
+  },
+  {
+   "bloc": 6,
+   "model": "G4-12B",
+   "model_id": "gemma-4-12b-it",
+   "rulari": [
+    {
+     "id": "minipilot-G4-12B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-12B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-12B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-12B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-12B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-12B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-12B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-12B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-12B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-12B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-12B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-12B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-12B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-12B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-12B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-12B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-12B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-12B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-12B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-12B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-12B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-12B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-12B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-12B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-12B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-12B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-12B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-12B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-12B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-12B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-12B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-12B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-12B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-12B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-12B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-12B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    }
+   ]
+  },
+  {
+   "bloc": 7,
+   "model": "G4-26B-A4B",
+   "model_id": "gemma-4-26b-a4b-it",
+   "rulari": [
+    {
+     "id": "minipilot-G4-26B-A4B-I13-2-A",
+     "sarcina": "I13-2",
+     "conditie": "A",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E14-1-B",
+     "sarcina": "E14-1",
+     "conditie": "B",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C14-1-C",
+     "sarcina": "C14-1",
+     "conditie": "C",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E14-2-A",
+     "sarcina": "E14-2",
+     "conditie": "A",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C13-1-A",
+     "sarcina": "C13-1",
+     "conditie": "A",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E14-1-C",
+     "sarcina": "E14-1",
+     "conditie": "C",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C13-1-B",
+     "sarcina": "C13-1",
+     "conditie": "B",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I13-1-B",
+     "sarcina": "I13-1",
+     "conditie": "B",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I14-2-A",
+     "sarcina": "I14-2",
+     "conditie": "A",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I14-1-A",
+     "sarcina": "I14-1",
+     "conditie": "A",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C14-2-A",
+     "sarcina": "C14-2",
+     "conditie": "A",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C13-1-C",
+     "sarcina": "C13-1",
+     "conditie": "C",
+     "seed": 1983557000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C13-2-A",
+     "sarcina": "C13-2",
+     "conditie": "A",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E13-2-B",
+     "sarcina": "E13-2",
+     "conditie": "B",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I13-2-C",
+     "sarcina": "I13-2",
+     "conditie": "C",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I13-2-B",
+     "sarcina": "I13-2",
+     "conditie": "B",
+     "seed": 1906957000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I14-2-B",
+     "sarcina": "I14-2",
+     "conditie": "B",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E13-2-A",
+     "sarcina": "E13-2",
+     "conditie": "A",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I13-1-C",
+     "sarcina": "I13-1",
+     "conditie": "C",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C13-2-B",
+     "sarcina": "C13-2",
+     "conditie": "B",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E14-1-A",
+     "sarcina": "E14-1",
+     "conditie": "A",
+     "seed": 1819607000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E14-2-C",
+     "sarcina": "E14-2",
+     "conditie": "C",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E13-2-C",
+     "sarcina": "E13-2",
+     "conditie": "C",
+     "seed": 1988577000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C14-1-A",
+     "sarcina": "C14-1",
+     "conditie": "A",
+     "seed": 1611227000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C14-2-C",
+     "sarcina": "C14-2",
+     "conditie": "C",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I14-2-C",
+     "sarcina": "I14-2",
+     "conditie": "C",
+     "seed": 1726287000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E13-1-C",
+     "sarcina": "E13-1",
+     "conditie": "C",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C14-2-B",
+     "sarcina": "C14-2",
+     "conditie": "B",
+     "seed": 330917000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E13-1-B",
+     "sarcina": "E13-1",
+     "conditie": "B",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C13-2-C",
+     "sarcina": "C13-2",
+     "conditie": "C",
+     "seed": 1547587000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I14-1-B",
+     "sarcina": "I14-1",
+     "conditie": "B",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E14-2-B",
+     "sarcina": "E14-2",
+     "conditie": "B",
+     "seed": 1787237000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-E13-1-A",
+     "sarcina": "E13-1",
+     "conditie": "A",
+     "seed": 342977000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I14-1-C",
+     "sarcina": "I14-1",
+     "conditie": "C",
+     "seed": 69807000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-I13-1-A",
+     "sarcina": "I13-1",
+     "conditie": "A",
+     "seed": 1054097000
+    },
+    {
+     "id": "minipilot-G4-26B-A4B-C14-1-B",
+     "sarcina": "C14-1",
+     "conditie": "B",
+     "seed": 1611227000
+    }
+   ]
+  }
+ ]
+}
