@@ -1,78 +1,97 @@
 # Protocol — Româna fără diacritice (E1)
 
-**Stare:** proiect, înainte de auditul pre-execuție.
+**Stare:** proiect; auditul pre-execuție (Codex și ChatGPT, commit `d93dd1a`) a fost făcut, iar corecturile aprobate sunt aplicate. Urmează pilotul.
 
-Experimentul E1 din `triere-cercetare` (Q01 + Q02, cu măsurile secundare Q20, Q24 și Q25). Protocolul urmează `standarde/protocol_model.md`. Regulile tehnice pentru cod sunt în `standarde/cerinte_cod.md` și se verifică prin teste (`scripts/test_*.py`), deci nu se repetă aici. Până la înghețare, acest document este un proiect de preînregistrare.
+Experimentul E1 din `triere-cercetare` (Q01 + Q02, cu măsurile secundare Q20, Q24 și Q25). Protocolul urmează `standarde/protocol_model.md`. Regulile tehnice pentru cod sunt în `standarde/cerinte_cod.md` și se verifică prin teste (`scripts/test_*.py`), deci nu se repetă aici. Până la înghețare, acest document este un proiect de preînregistrare. Trierea auditului e în secțiunea 12.
 
 ---
 
 ## 1. Întrebarea
 
-**Întrebarea, într-o propoziție.** Răspund modelele locale mici (3–26B, Q4_K_M, rulate pe procesor) mai prost la aceleași sarcini când cererea în română e scrisă fără diacritice decât atunci când e scrisă cu diacritice?
+**Întrebarea, într-o propoziție (C01).** La modelele locale mici (3–26B, Q4_K_M, rulate pe procesor), se schimbă rata răspunsurilor cu literă corectă, extrasă automat, la sarcini scurte cu alegere multiplă, când eliminăm diacriticele din mesajul în română?
+
+Măsura cuprinde atât rezolvarea, cât și producerea unei ieșiri pe care oracolul o poate citi. Nu măsoară separat „înțelegerea limbii” (secțiunea 3.4).
 
 **Ipotezele.**
 
-- *Principală (Q01, confirmatorie):* diferența de acuratețe A − B (cu diacritice − fără diacritice), mediată pe cele 7 modele.
-- *Secundară (Q02, confirmatorie, ca reper):* diferența A − C (română cu diacritice − engleză), mediată pe cele 7 modele.
+- *Principală (Q01, confirmatorie):* diferența A − B (cu diacritice − fără diacritice), mediată pe modelele din planul principal.
+- *Secundară (Q02, confirmatorie, ca reper):* diferența A − C (versiunea română cu diacritice − versiunea engleză a acelorași cereri), mediată pe aceleași modele.
 - *Exploratorii:* diferențele pe fiecare model; diferențele pe tip de sarcină.
-- *Descriptive, din aceleași răspunsuri:* tokenii promptului și timpul pe procesor în fiecare condiție (Q20); limba răspunsului (Q24); literele ș/ț scrise cu virgulă sau cu sedilă și prezența diacriticelor în răspunsuri (Q25).
+- *Descriptive, din aceleași răspunsuri:*
+  - tokenii și timpul pe procesor în fiecare condiție (Q20);
+  - limba răspunsului (Q24);
+  - literele ș/ț cu virgulă sau cu sedilă și prezența diacriticelor (Q25);
+  - rata literelor recunoscute și acuratețea printre ele (C01, diagnostic).
 
-**Ce rezultat ar susține fiecare răspuns.** Pragul de relevanță practică e de 5 puncte procentuale (pp) și e simetric. Regulile complete sunt în secțiunea 6.
+**Ce rezultat ar susține fiecare răspuns.** Pragul de relevanță practică e de 5 puncte procentuale (pp) și e simetric (regulile complete în secțiunea 6.2; C07):
 
 | Rezultat (A − B) | Răspunsul |
 |---|---|
-| intervalul de încredere 95% e în întregime între −5 și +5 pp | diacriticele nu contează pentru acuratețe (practic echivalente) |
-| intervalul e peste 0, iar estimarea e ≥ 5 pp | lipsa diacriticelor strică |
-| intervalul e sub 0, iar estimarea e ≤ −5 pp | fără diacritice e mai bine |
-| orice altceva | neconcludent |
+| intervalul de încredere 95% e strict între −5 și +5 pp | **practic echivalente**: diferența medie e compatibilă doar cu efecte sub marja practică |
+| intervalul e strict peste 0, iar estimarea e ≥ 5 pp | **diferență detectabilă, estimată la ≥ 5 pp în favoarea textului cu diacritice** |
+| intervalul e strict sub 0, iar estimarea e ≤ −5 pp | **diferență detectabilă, estimată la ≥ 5 pp în favoarea textului fără diacritice** |
+| orice altceva | **neconcludent** |
 
-Pentru A − C se aplică aceleași reguli, cu etichetele „practic echivalente”, „româna e mai bună” și „engleza e mai bună”.
+Regula de superioritate nu demonstrează că efectul real depășește 5 pp. Arată o diferență sigur diferită de zero, a cărei estimare atinge pragul. De exemplu, +5,2 pp cu intervalul [+0,3; +10,1] primește a doua etichetă, deși datele sunt compatibile și cu o pierdere sub 5 pp. Pentru A − C se aplică aceleași reguli, cu „versiunea românească” și „versiunea englezească”.
 
 **Ce decizie practică s-ar schimba.**
 
-- Cine scrie unui model local în română află dacă trebuie să-și pună diacriticele sau le poate omite fără pierdere.
-- Dacă pierderea e mare, are o soluție simplă: să refacă automat diacriticele înainte de trimitere.
-- Reperul A − C arată dacă merită să scrie în engleză.
-- Rezultatele pe model (descriptive) arată ce model local se descurcă mai bine în română și cât costă româna în timp pe laptop.
+- Cine scrie unui model local în română află dacă, la acest tip de cereri și pe aceste modele, își poate omite diacriticele fără pierdere.
+- Dacă pierderea e mare, are o opțiune: refacerea automată a diacriticelor înainte de trimitere.
+- Reperul A − C arată dacă versiunea englezească a acelorași cereri iese mai bine.
+- Rezultatele pe model (descriptive) arată ce model se descurcă mai bine și costul românei în timp.
 
 **Cui îi folosește.** Celor care folosesc asistenți locali (LM Studio, Ollama și altele) în română, pe laptopuri fără placă video, și celor care construiesc aplicații pentru utilizatori români și decid dacă normalizează textul.
 
 **Ce nu testează experimentul.**
 
-- Textele cu diacritice greșite sau amestecate (de exemplu, ş/ţ cu sedilă în prompt). Decizia din 2 decembrie 2026 le lasă pentru un experiment separat.
-- Cuantizarea (Q03), modelele prin API, promptul de sistem în engleză (Q35).
-- Sarcinile în care lipsa diacriticelor schimbă sensul pentru un om (de tipul „pături/paturi”). Materialul e construit astfel încât textul fără diacritice să rămână neambiguu pentru un cititor uman, ca în scrisul obișnuit.
-- Textul lung, conversațiile cu mai multe mesaje, generarea de text liber (eseuri, rezumate).
+- Textul cu diacritice greșite sau amestecate (sedila în prompt); cuantizarea (Q03); modelele prin API; promptul de sistem în engleză (Q35).
+- Sarcinile în care lipsa diacriticelor schimbă sensul pentru un om.
+- Textul lung, conversațiile cu mai multe mesaje, generarea liberă.
+- Un efect pur al limbii: A − C compară două cereri complete (secțiunea 2).
+- Populația tuturor modelelor locale: inferența privește acest set fix de modele (C06, C12).
 
 **Ce știe autorul dinainte.**
 
-- Nu are date proprii despre diacritice. NoveltyGate (29–30 noiembrie 2026) n-a găsit un studiu despre asistenții generativi locali. Toma și Popescu (2026) au testat textul fără diacritice doar pe modele de tip codificator, ajustate, pe sarcini clasice.
-- Comparațiile română/engleză din literatură se contrazic (Q02).
-- Româna costă mai mulți tokeni decât engleza (Q20).
-- În `cuprinsul-memoriei` (1 decembrie 2026), Qwen3.5 4B și 9B au lucrat în română fără probleme vizibile de înțelegere, dar fără comparație cu engleza sau cu textul fără diacritice.
-- Sarcinile E1 sunt noi și nu au fost văzute de niciun model înainte de pilot. Ipotezele nu s-au născut pe ele (L13), deci toate comparațiile confirmatorii sunt confirmatorii în sens strict.
+- Nu are date proprii despre diacritice. NoveltyGate (29–30 noiembrie 2026) n-a găsit un studiu despre asistenții generativi locali. Toma și Popescu (2026) au testat doar modele de tip codificator, ajustate, pe sarcini clasice.
+- Comparațiile română/engleză din literatură se contrazic (Q02). Româna costă mai mulți tokeni (Q20).
+- În `cuprinsul-memoriei`, Qwen3.5 4B și 9B au lucrat în română fără probleme vizibile, dar fără comparație.
+- Sarcinile E1 sunt noi și n-au fost văzute de niciun model înainte de pilot. Ipotezele nu s-au născut pe ele (L13).
 
 ## 2. Design
 
-**Condițiile.** Fiecare sarcină e trimisă fiecărui model în trei condiții, ca un singur mesaj de utilizator, fără prompt de sistem:
+**Condițiile.** Fiecare sarcină e trimisă fiecărui model în trei condiții, ca un singur mesaj de utilizator, fără prompt de sistem explicit:
 
 - **A** — sarcina și instrucțiunea în română, cu diacritice (ș, ț cu virgulă);
-- **B** — exact textul lui A, din care codul elimină toate diacriticele (ă, â → a; î → i; ș → s; ț → t; la fel majusculele);
+- **B** — exact textul lui A, din care codul elimină toate diacriticele (ă, â → a; î → i; ș → s; ț → t; la fel majusculele), inclusiv din instrucțiune și din marcajul răspunsului;
 - **C** — aceeași sarcină și aceeași instrucțiune, scrise în paralel în engleză.
 
-**Ce diferă între condiții.** Între A și B diferă un singur lucru: prezența diacriticelor. B se obține prin cod din A, iar testul `test_conditia_b_difera_de_a_doar_prin_diacritice` verifică, caracter cu caracter, că nu diferă nimic altceva (L12). Între A și C diferă limba, deci totul. A − C e o comparație „ca întreg”: limba sarcinii, limba instrucțiunii, marcajul răspunsului („RĂSPUNS:” sau „ANSWER:”) și formularea. Numerele, numele și ordinea variantelor sunt identice.
+„Fără prompt de sistem explicit” nu înseamnă prompt brut: LM Studio aplică șablonul de chat al fiecărui model (C05). Șablonul efectiv se consemnează la pilot (secțiunea 12).
+
+**Ce diferă între condiții.** Între A și B diferă doar prezența diacriticelor. B se obține prin cod din A, iar un test verifică, caracter cu caracter, că nu diferă nimic altceva (L12). Efectul total A − B poate trece prin mai multe căi (C02), toate parte din intervenția studiată:
+
+- tokenizarea;
+- dezambiguizarea cuvintelor;
+- urmărirea instrucțiunii;
+- calitatea explicației.
+
+Între A și C diferă limba, deci totul: limba sarcinii, a instrucțiunii, marcajul („RĂSPUNS:” / „ANSWER:”) și realizarea lingvistică a traducerii (de exemplu, „ciorbă de perișoare” / „meatball sour soup”). A − C compară **versiunile românești și englezești ale acestor cereri**, nu limba română cu limba engleză în general (C03). Numerele, numele, faptele, operațiile, distractorii și ordinea variantelor sunt identice.
 
 **Comparațiile.**
 
 - Principală, confirmatorie: A − B, verdict comun.
 - Secundară, confirmatorie: A − C, verdict comun.
-- Descriptive, fără verdict confirmator: A − B și A − C pe fiecare model, raportate fără corecție pentru comparații multiple; diferențele pe tip de sarcină (exploratorii); măsurile Q20, Q24, Q25.
+- Descriptive, fără verdict confirmator: A − B și A − C pe fiecare model, raportate fără corecție pentru comparații multiple; diferențele pe tip de sarcină (exploratorii); măsurile descriptive din secțiunea 1.
 
-**Comparațiile multiple.** Fiecare dintre cele două comparații confirmatorii are un singur verdict comun: media neponderată, pe cele 7 modele, a diferenței de acuratețe a fiecărui model. Cele două comparații răspund la întrebări diferite (Q01, Q02), deci nu se aplică o corecție între ele. Verdictele pe model sunt descriptive și se raportează ca atare.
+**Comparațiile multiple.** Fiecare dintre cele două comparații confirmatorii are un singur verdict comun: media neponderată a diferenței fiecărui model din planul principal. Cele două comparații răspund la întrebări diferite (Q01, Q02), deci au câte un interval marginal de 95%, fără a pretinde acoperire simultană de 95%.
 
-**Unitatea de analiză** este perechea (model, sarcină): aceeași sarcină, același model, în cele două condiții comparate, cu rezultatul corect/greșit în fiecare. **Unitatea de bootstrap este șablonul** (36 de șabloane în setul principal). Sarcinile aceluiași șablon seamănă între ele, deci nu sunt observații independente. Un eșantion bootstrap trage șabloane cu înlocuire și păstrează toate sarcinile lor, pentru toate modelele deodată.
+**Ce înseamnă media comună (C12).** Media comună privește setul fix de modele. Nu reprezintă un model anume și nu spune că fiecare model se comportă la fel: trei modele cu +10 pp și trei cu −10 pp pot da media 0. De aceea, efectele pe fiecare model se prezintă obligatoriu lângă medie, ca descriptive.
 
-**Perechile și seed-urile.** Seed-ul depinde doar de (fază, sarcină) și e același în toate condițiile și la toate modelele (`scripts/plan.py`). La temperatura 0 seed-ul n-ar trebui să conteze, dar se trimite și se verifică.
+**Unitatea de analiză** este perechea (model, sarcină) în cele două condiții comparate. **Unitatea de bootstrap este șablonul** (36 în setul principal). Bootstrapul e **stratificat pe tip** (C06): fiecare replică trage, cu înlocuire, câte 12 șabloane din fiecare tip, deci ponderea tipurilor rămâne cea din design. Un șablon tras își păstrează toate sarcinile, pentru toate modelele deodată.
+
+**Generalizarea.** Inferența e condiționată de modelele alese și de familiile de sarcini construite. Șabloanele sunt construite intenționat, nu extrase la întâmplare din cererile utilizatorilor.
+
+**Seed-urile.** Seed-ul depinde doar de (fază, sarcină) și e același în toate condițiile și la toate modelele (`scripts/plan.py`).
 
 ## 3. Material, sarcini și măsură
 
@@ -80,42 +99,49 @@ Pentru A − C se aplică aceleași reguli, cu etichetele „practic echivalente
 
 **Tipurile.** Întrebări cu alegere multiplă (4 variante, A–D), din viața de zi cu zi, de trei tipuri, câte 12 șabloane pe tip:
 
-- **calcul**: o problemă scurtă cu numere întregi (rest, chirie împărțită, ora sosirii, rețetă scalată, reducere, rate, benzină, economii, vârste, ore plătite, parcare, cutii);
-- **extragere**: o informație dintr-un text cu mai multe informații de același fel (program, anunț, e-mail, orar, meniu, listă, regulament, mesaj de la curier, prognoză, date de expirare, programări);
-- **înțelegere**: o regulă sau o relație aplicată (condițiile unei reduceri, retur, ordinea evenimentelor, rude, comparații, pașii unor instrucțiuni, acces într-o clădire, cauza reală, excepția, poziția, restricții alimentare, ziua comună).
+- **calcul:** rest, chirie împărțită, ora sosirii, rețetă scalată, reducere, rate, benzină, economii, vârste, ore plătite, parcare, cutii;
+- **extragere:** program, anunț, e-mail, orar, meniu, listă, regulament, mesaj de la curier, prognoză, date de expirare, programări;
+- **înțelegere:** condițiile unei reduceri, retur, ordinea evenimentelor, rude, comparații, pașii unor instrucțiuni, acces într-o clădire, cauza reală, excepția, poziția, restricții alimentare, ziua comună.
 
-**Construcția.** Fiecare șablon (`scripts/sabloane.py`) e o funcție care generează, cu un generator aleator cu seed fix, o sarcină scrisă în paralel în română și în engleză. Generatorul variază numele, numerele, zilele și obiectele, iar varianta corectă se calculează, nu se scrie de mână. Distractorii sunt greșeli plauzibile (de exemplu, totalul în loc de rest) sau alte informații din același text.
+**Construcția.** Fiecare șablon (`scripts/sabloane.py`) generează, cu seed fix, o sarcină scrisă în paralel în română și în engleză. Varianta corectă se calculează, nu se scrie de mână.
 
 **Volumul.**
 
-- **Setul principal:** 36 de șabloane × 6 instanțe = **216 sarcini** (72 pe tip), adică 216 × 3 condiții × 7 modele = **4.536 de rulări**.
-- **Setul pilotului:** 6 șabloane separate (2 pe tip) × 2 instanțe = 12 sarcini (252 de rulări).
+- **Setul principal:** 36 de șabloane × 6 instanțe = **216 sarcini**, adică 216 × 3 condiții × 7 modele = **4.536 de rulări**.
+- **Setul pilotului:** 6 șabloane separate × 2 instanțe = 12 sarcini (252 de rulări).
 
-Volumul e justificat în secțiunea 5.
+**Corecturile de material după audit**, înainte ca vreun model să vadă sarcinile (C10, C03):
+
+- *Ordinea în text variază la 7 șabloane.* Informația corectă nu mai stă mereu pe aceeași poziție în text: ziua nouă (E03), cauza reală (I08), primul eveniment (I03, în trei ordini), etajul (E02), limita de timp (E08), mătușa (I04) și limita bagajului de mână (E14).
+- *Distractori corectați la 5 șabloane.* La C06, C09, C10, E14 și I07, varianta corectă nu mai e sistematic cea mai mare, cea mai mică sau cea mai lungă.
+- *Gramatică:* numeralele urmate de „de” sunt corectate peste tot (de exemplu, „105 minute”, „15 minute”).
+- *Traducere:* „sour cream” pentru „smântână” și „walnuts” consecvent pentru „nuci” (I11); „cleaning break of N minutes” (E08), ca varianta să apară literal și în engleză.
 
 **Regulile verificate automat** (`scripts/test_date.py`):
 
-- fișierele de sarcini sunt exact cele produse de generator;
+- fișierele sunt exact cele produse de generator;
 - șabloanele pilotului nu apar în setul principal;
 - textele sunt unice;
 - cele 4 variante sunt distincte în fiecare limbă și după eliminarea diacriticelor;
-- litera corectă e distribuită egal pe A–D;
+- litera corectă e distribuită egal pe A–D (54/54/54/54);
 - B diferă de A doar prin diacritice;
 - fiecare sarcină are cel puțin 8 diacritice în A (minimum real: 17, mediana 24);
-- în prompt apar doar ș/ț cu virgulă;
-- textul englezesc nu are diacritice românești;
-- numerele sunt întregi, fără zecimale și fără separatoare de mii, deci formatul numerelor nu diferă între limbi;
-- textele RO și EN conțin exact aceleași numere;
-- numele de persoane nu au diacritice și rămân identice în A, B și C;
+- în prompt apar doar ș/ț cu virgulă, iar textul englezesc nu are diacritice românești;
+- numerele sunt întregi, fără zecimale și fără separatoare de mii, și aceleași în RO și EN;
+- numele de persoane nu au diacritice;
 - instrucțiunea nu conține niciun exemplu de literă (L10).
 
-**Verificarea de mână.** Asistentul a citit câte o instanță din fiecare dintre cele 42 de șabloane, în română și în engleză, și a verificat calculul variantei corecte. Autorul verifică în pilot fiecare verdict (L14) și, înainte de audit, poate citi oricare dintre instanțe (`data/sarcini.json`).
+**Verificarea de mână.**
 
-**Ambiguitatea creată de lipsa diacriticelor.** Scriptul `scripts/repere_naive.py` listează cuvintele din tot materialul care devin identice prin eliminarea diacriticelor (de exemplu, *pește/peste*, *pană/până*, *că/ca*, *să/sa*, *ușa/ușă*). Sunt ambiguități obișnuite în scrisul fără diacritice, rezolvate de context. Lista completă e în `rezultate/repere_naive.md`. Niciun răspuns corect nu depinde de o astfel de pereche.
+- Asistentul a citit câte o instanță din fiecare dintre cele 42 de șabloane, în română și în engleză.
+- Auditorii au recalculat independent cheile a 84 de instanțe (Codex: instanțele 1 și 2 ale fiecărui șablon), toate corecte, și au examinat alte 72 (ChatGPT).
+- Înainte de înghețare, autorul citește `rezultate/material_B_de_citit.md` (câte o instanță din fiecare șablon, exact cum o vede modelul în B), **ca text autonom**. Confirmă că varianta corectă e aceeași și că nu devin apărabile mai multe variante (C02). Corectează doar ambiguitățile care schimbă răspunsul. Ambiguitățile rezolvabile din context rămân: fac parte din intervenția studiată.
+
+**Cuvintele care devin identice prin eliminarea diacriticelor** (de exemplu, *pește/peste*, *pană/până*, *că/ca*) sunt listate în `rezultate/repere_naive.md`. Lista cuprinde doar formele prezente efectiv în material, nu toate interpretările posibile ale unui cuvânt fără diacritice. Absența unui cuvânt din listă nu dovedește lipsa ambiguității.
 
 ### 3.2 Contaminarea
 
-Sarcinile sunt generate pentru acest experiment, cu nume, numere și combinații aleatoare, deci nu pot apărea în datele de antrenare. Pilotul folosește șabloane separate, ale căror date nu intră în analiză.
+Sarcinile sunt generate pentru acest experiment, cu nume, numere și combinații aleatoare. Asta reduce riscul contaminării exacte, dar nu putem exclude suprapuneri cu texte similare din datele de antrenare (C12). Pilotul folosește șabloane separate, ale căror date nu intră în analiză.
 
 ### 3.3 Textele văzute de model
 
@@ -135,54 +161,71 @@ D) …
 Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.
 ```
 
-În C: „Question:”, „Options:” și instrucțiunea *Explain briefly, in at most two sentences, then write on the last line only the word “ANSWER:” followed by the letter of the correct option.* În B, același text ca în A, fără diacritice (inclusiv „RASPUNS:”).
+În C: „Question:”, „Options:” și *Explain briefly, in at most two sentences, then write on the last line only the word “ANSWER:” followed by the letter of the correct option.* În B: textul lui A, fără diacritice.
 
-Explicația scurtă e cerută cu un scop: din ea se măsoară limba răspunsului (Q24) și literele ș/ț (Q25). Cerința e aceeași în toate condițiile.
+Explicația scurtă permite măsurile Q24 și Q25. Cerința e aceeași în toate condițiile, dar efectul ei asupra performanței poate diferi între condiții (C04). Efectul A − B poate apărea și la generarea explicației, nu doar la înțelegerea cererii. E un mecanism posibil al efectului total, nu o confundare.
 
 ### 3.4 Măsura
 
-**Reușită** înseamnă că litera extrasă din răspuns e litera variantei corecte. Litera se extrage determinist (`scripts/oracol.py`) din **ultima** apariție a marcajului „RĂSPUNS:”, „RASPUNS:”, „RĂSPUNSUL:” sau „ANSWER:” (în orice condiție, cu orice majuscule, cu sau fără bold Markdown, paranteze, punct sau două puncte de lățime dublă), urmat de o literă A–D ca cuvânt separat.
+**Reușită** înseamnă că litera extrasă automat din răspuns e litera variantei corecte (`scripts/oracol.py`, după corectura Codex 6).
+
+**Cum se extrage litera:**
+
+- Textul se normalizează la NFC doar pentru evaluare; textul brut rămâne neschimbat în jurnal.
+- **Decide ultimul marcaj** „RĂSPUNS:”, „RASPUNS:”, „RĂSPUNSUL:” sau „ANSWER:” din răspuns, în orice condiție. Marcajul trebuie să fie cuvânt separat (nu „NONANSWER:”), cu orice majuscule, cu sau fără bold Markdown.
+- După ultimul marcaj trebuie să urmeze o singură literă A–D, eventual în paranteze, urmată de punct, paranteză sau text. Minuscula e acceptată doar urmată de sfârșit de rând sau de punctuație, ca „Răspuns: a doua variantă” să nu fie citit ca A.
+- Dacă după ultimul marcaj urmează altceva, răspunsul e „fără format”, chiar dacă un marcaj anterior avea o literă validă. Exemple: o literă E, nimic, două litere de tipul „A/B”, „A sau B”, „C, D”.
 
 **Categoriile, exclusive, în ordinea aplicării:**
 
-- **trunchiat**: răspunsul s-a oprit la limita de tokeni și nu are marcaj valid;
-- **fără format**: niciun marcaj valid;
-- **corect** sau **greșit**: după litera extrasă.
+- **trunchiat:** răspunsul s-a oprit la limita de tokeni și nu are literă validă;
+- **fără format:** nicio literă validă după ultimul marcaj (sau niciun marcaj);
+- **corect** sau **greșit:** după litera extrasă.
 
-„Trunchiat” și „fără format” sunt eșecuri și se numără separat. În plus, se numără toate răspunsurile oprite la limită, chiar dacă au marcaj (L22). Nu se folosește niciun evaluator LLM (L20).
+„Trunchiat” și „fără format” sunt eșecuri și se numără separat. În plus se numără toate răspunsurile oprite la limită (L22). Nu se folosește niciun evaluator LLM (L20). Oracolul nu se schimbă după vederea rezultatelor principale.
+
+**Ce măsoară scorul (C01).** Scorul măsoară rezolvarea împreună cu producerea unei ieșiri pe care oracolul o poate citi:
+
+- un model care calculează corect, dar nu scrie marcajul, primește 0;
+- un model care explică greșit, dar scrie litera corectă, primește 1.
+
+Pentru fiecare condiție se raportează separat, ca diagnostic: rata literelor recunoscute, acuratețea printre literele recunoscute și cele patru categorii. Acuratețea printre cele recunoscute nu e un verdict nou, pentru că selecția răspunsurilor cu literă poate depinde de condiție.
 
 **Măsurile descriptive.**
 
-- *Q24, limba răspunsului:* explicația (fără rândul cu marcajul) se clasifică „română”, „engleză”, „amestec” sau „nedeterminat”, după cuvinte-marcaj care nu există în cealaltă limbă. Clasa e „amestec” dacă ambele limbi au cel puțin 2 marcaje și limba minoritară are cel puțin 20% din ele.
-- *Q25:* numărul de litere ș/ț cu virgulă și ş/ţ cu sedilă, plus ă/â/î, în explicație. De aici rezultă și cât de des răspunde modelul cu diacritice când utilizatorul a scris fără (condiția B).
-- *Q20:* tokenii promptului (`usage.prompt_tokens`), tokenii răspunsului, durata, viteza și timpul până la primul token (`stats` din răspunsul LM Studio).
+- *Q24:* limba explicației (fără rândul cu marcajul): „română”, „engleză”, „amestec” sau „nedeterminat”, după cuvinte-marcaj care nu există în cealaltă limbă. Clasa e „amestec” dacă ambele limbi au cel puțin 2 marcaje și limba minoritară are cel puțin 20% din ele.
+- *Q25:* literele ș/ț cu virgulă și ş/ţ cu sedilă, plus ă/â/î, în explicație.
+- *Q20:* tokenii promptului și ai răspunsului, durata, viteza și timpul până la primul token.
 
 ### 3.5 Componentele care nu sunt obiectul testului
 
-- **Oracolul (extragerea literei).** E testat pe cazuri-limită (`scripts/test_oracol.py`) și se verifică de mână în pilot (L14). Dacă pilotul arată un format valid nerecunoscut, el se corectează în corectura unică. Un răspuns fără literă recognoscibilă e un eșec al modelului (n-a respectat formatul cerut), nu al instrumentului, dar se raportează separat, pe condiție. Diferența de format între condiții face parte din efect: dacă modelul uită formatul mai des fără diacritice, utilizatorul pierde la fel.
-- **Clasificatorul de limbă (Q24).** E un instrument descriptiv, aproximativ; nu intră în verdicte. Autorul verifică clasa pe eșantionul din secțiunea 9.
-- Nu există unelte, căutare sau parser de unelte.
+- **Oracolul** e testat pe cazuri-limită (`scripts/test_oracol.py`) și se verifică de mână în pilot (L14). Diferența de format între condiții face parte din efectul măsurat: dacă modelul uită formatul mai des fără diacritice, utilizatorul pierde la fel. De aceea, categoriile se raportează pe condiție.
+- **Clasificatorul de limbă** e aproximativ, nu intră în verdicte și se verifică pe eșantionul din secțiunea 9.1.
+- **Răspunsurile API incomplete** sunt erori de infrastructură, nu greșeli ale modelului (Codex 5): fără conținut, fără motiv de oprire recunoscut, fără contoare de tokeni valide sau cu câmpuri de raționament de tip neașteptat. Un text gol, cu structură validă, e un răspuns al modelului (fără format).
 
-### 3.6 Reperele strategiilor naive (L27)
+### 3.6 Reperele strategiilor naive (L27, C10)
 
-Calculate înainte de audit pe materialul actual (`rezultate/repere_naive.md`). Pe setul principal, în română:
+Calculate pe materialul actual (`rezultate/repere_naive.md`), pe A, B și C separat, pe tip și pe șablon. Strategiile caută literal varianta în text; când nu se aplică, ghicesc (25%). Nu sunt limite superioare ale tuturor strategiilor superficiale.
 
-- alegerea la întâmplare: 25%;
-- mereu aceeași literă: 25% pentru fiecare literă;
-- varianta cea mai lungă: 22,2%;
-- cea mai mare valoare numerică: 16,9%;
-- cea mai mică valoare: 20,1%;
-- prima variantă care apare în text: 25,6%;
-- ultima variantă care apare în text: 29,7% (31,6% în engleză);
-- singura variantă absentă din text: 24,2%.
+**Pe setul principal** (A și B; C între paranteze, unde diferă):
 
-Strategia banală cea mai bună ajunge deci la ~30%. Un model care rămâne sub ~35% într-o condiție nu se distinge practic de o strategie banală; el rămâne în analiză, dar se semnalează în raport. Reperele se recalculează pe materialul înghețat (L30).
+- la întâmplare și „mereu aceeași literă”: 25%;
+- prima variantă din text: 28,2%;
+- ultima variantă din text: 25,5%;
+- cea mai lungă: 20,8% (24,5%);
+- cea mai mare / cea mai mică valoare: 14,6% / 15,0%.
+
+**Pe tip,** cea mai bună strategie banală atinge 27,8% (calcul), 34,7% (extragere) și 30,6% (înțelegere).
+
+**Verificarea sistematică:** 300 de instanțe noi pe fiecare șablon, cu variante amestecate. Nicio strategie de conținut nu mai rezolvă un șablon întreg. La 7 șabloane (E02, E03, E08, I04, I05, I08, E14), o strategie de poziție atinge 45–57%, deoarece informația corectă e la început sau la sfârșit în aproximativ jumătate din instanțe. Acesta e un rest declarat ca limită (secțiunea 11). Sarcinile nu se elimină.
+
+**Pragul de 35%** (secțiunea 7.3) e un semnal orientativ, nu un test statistic al înțelegerii. Reperele se recalculează pe materialul înghețat (L30).
 
 ## 4. Mediul și execuția
 
 ### 4.1 Modelele și setările de încărcare
 
-Șapte modele, din trei familii, toate Q4_K_M, de la `lmstudio-community`, varianta Instruct, cu raționamentul oprit (decizia din 2 decembrie 2026):
+Șapte modele, din trei familii, toate Q4_K_M, de la `lmstudio-community`, varianta Instruct, cu raționamentul oprit:
 
 | Eticheta | ID LM Studio (de confirmat în `/v1/models` la pilot) | Fișier GGUF | Pe disc |
 |---|---|---|---|
@@ -194,102 +237,117 @@ Strategia banală cea mai bună ajunge deci la ~30%. Un model care rămâne sub 
 | G4-12B | `gemma-4-12b-it` | gemma-4-12B-it | 7,6 GB |
 | G4-26B-A4B | `gemma-4-26b-a4b-it` | gemma-4-26B-A4B-it (MoE, nu QAT) | 18,0 GB |
 
-**Proveniența.** Înainte de pilot, autorul confirmă ID-urile exacte din `/v1/models`; o diferență se corectează în `scripts/comun.py` și nu e o abatere. Înainte de înghețare, autorul consemnează pentru fiecare model calea fișierului încărcat (cu publisher-ul) și SHA-256 al fișierului GGUF, în tabelul de la secțiunea 12 (L05, L06).
+**Proveniența.** Înainte de pilot, autorul confirmă ID-urile în `/v1/models`; o diferență se corectează în `scripts/comun.py` și nu e o abatere. Înainte de înghețare, autorul consemnează în secțiunea 12, pentru fiecare model (L05, L06, Codex 13, C05):
 
-**Setările LM Studio** sunt aceleași pentru toate modelele (L23), configurate și verificate pe capturi pe 2 decembrie 2026, salvate ca setări per model:
+- calea fișierului încărcat (cu publisher-ul);
+- SHA-256 al fișierului GGUF;
+- șablonul de chat afișat de LM Studio (Prompt Template), cu o captură.
+
+**Setările LM Studio** sunt aceleași pentru toate modelele (L23), salvate ca setări per model:
 
 - LM Studio 0.4.29;
-- runtime CPU llama.cpp `llama.cpp-win-x86_64-avx2` 2.84.0;
+- runtime CPU `llama.cpp-win-x86_64-avx2` 2.84.0;
 - Context Length 8192;
 - GPU Offload 0;
 - CPU Thread Pool Size 8;
-- Evaluation Batch Size 512 și Physical Batch Size 512;
+- Evaluation Batch Size și Physical Batch Size 512;
 - Max Concurrent Predictions 1;
-- Unified KV Cache activat, Context Checkpoints 32;
-- Engine Override gol;
+- Unified KV Cache activat, Context Checkpoints 32, Engine Override gol;
 - Context Overflow „Stop at Limit”;
-- „Enable Thinking” oprit la Qwen3.5 și Gemma 4 (Ministral 3 Instruct nu are mod de raționament);
+- „Enable Thinking” oprit la Qwen3.5 și Gemma 4;
 - „Only Keep Last JIT Loaded Model” activ.
 
 **Verificarea automată** (`scripts/ruleaza.py`, `scripts/lmstudio.py`):
 
-- *La începutul fiecărei sesiuni,* autorul confirmă setările de mai sus (Enter = valoarea din protocol), iar codul consemnează răspunsurile `/v1/models` și `/api/v0/models`. Codul citește și `lms runtime ls` (L32). În rularea principală, o abatere declarată sau lipsa runtime-ului din protocol în `lms runtime ls` oprește sesiunea.
-- *La începutul fiecărui bloc,* după apelul de încălzire, `/api/v0/models` trebuie să arate modelul `loaded`, Q4_K_M, contextul încărcat 8192 și niciun alt model încărcat (L06).
-- *La fiecare apel* (cererile merg pe `/api/v0/chat/completions`), răspunsul trebuie să conțină modelul cerut (L05), runtime-ul `llama.cpp-win-x86_64-avx2` 2.84.0 (L32) și cuantizarea Q4_K_M. Nu trebuie să aibă niciun semn de raționament: `reasoning_content`, `<think>` sau `reasoning_tokens > 0` (L07). Un runtime sau o cuantizare diferită face rularea invalidă și oprește imediat sesiunea. Dacă runtime-ul s-a schimbat, autorul revine cu `lms runtime select` la versiunea din protocol, iar rulările afectate se refac (L32).
-- *La fiecare apel, memoria:* codul consemnează încărcarea memoriei fizice (Windows), înainte și după apel.
+- *La începutul sesiunii:*
+  - autorul confirmă toate setările de mai sus, inclusiv Unified KV Cache, Context Checkpoints și Engine Override;
+  - codul consemnează `/v1/models` și `/api/v0/models`;
+  - codul citește `lms runtime ls` (L32): comanda trebuie să se încheie cu codul 0, iar numele și versiunea runtime-ului să apară exact, ca elemente separate (Codex 13);
+  - în rularea principală, o abatere declarată sau lipsa runtime-ului opresc sesiunea.
+- *La începutul fiecărui bloc:* după apelul de încălzire, `/api/v0/models` arată modelul `loaded`, Q4_K_M, contextul încărcat 8192 și niciun alt model încărcat (L06). Un răspuns `/v1/models` fără listă oprește blocul cu diagnostic.
+- *La fiecare apel* (pe `/api/v0/chat/completions`): răspunsul trebuie să aibă modelul cerut (L05), runtime-ul exact din protocol (L32), cuantizarea Q4_K_M și o structură completă (secțiunea 3.5), fără raționament (L07). Un runtime sau o cuantizare diferită oprește imediat sesiunea; se revine cu `lms runtime select`, iar rulările afectate se refac.
+- *Memoria fizică* (Windows) se consemnează înainte și după fiecare apel.
 
 ### 4.2 Eșantionarea și limita de tokeni
 
-- **Decodare lacomă, aceeași pentru toate modelele și condițiile:** `temperature` 0, `top_k` 1, `top_p` 1, `min_p` 0, `repeat_penalty` 1,0, `seed` din plan. Toți parametrii se trimit explicit la fiecare apel (L08).
-- **De ce temperatura 0:** comparația e între condiții, pe același model, iar decodarea lacomă face rezultatul repetabil. Pilotul verifică asta (secțiunea 7.2). Dezavantaj declarat: unii producători recomandă eșantionare pentru modul fără raționament, iar decodarea lacomă poate produce bucle. Buclele apar ca răspunsuri trunchiate și se numără (L22).
-- **Raționamentul** e oprit; orice semn de raționament face rularea invalidă.
-- **Câte rulări pe sarcină:** o rulare pe (model, sarcină, condiție), dacă testul de repetabilitate dă texte identice (secțiunea 7.2).
-- **Limita de tokeni:** provizoriu 300 la pilot. Cea finală se fixează după pilot, înainte de înghețare: cel puțin dublul celui mai lung răspuns din pilot, rotunjit în sus la 50, și nu mai puțin de 300 (L22). `raport_pilot.py` o calculează. Contextul de 8192 de tokeni lasă o marjă foarte mare: promptul are câteva sute de tokeni.
+- **Decodare lacomă, aceeași pentru toate modelele și condițiile:** `temperature` 0, `top_k` 1, `top_p` 1, `min_p` 0, `repeat_penalty` 1,0, `seed` din plan, toți trimiși explicit (L08).
+- **Ce acoperă concluziile (C05):** această configurație, cu raționamentul oprit. Eșantionarea ar putea schimba nu doar acuratețea absolută, ci și diferența A − B. Decodarea lacomă poate produce bucle; ele apar ca răspunsuri oprite la limită și se numără (L22).
+- **Motivele de oprire acceptate:** „stop” și „length”. Altul e eroare de infrastructură, iar pilotul arată dacă LM Studio folosește alte valori.
+- **Câte rulări pe sarcină:** o rulare pe (model, sarcină, condiție), dacă testul de repetabilitate permite (regula din 7.2, care acceptă cel mult 2 cereri cu litere diferite din 84). Altfel, două rulări. Testul de repetabilitate e o verificare empirică limitată, nu o garanție de determinism.
+- **Limita de tokeni:** provizoriu 300 la pilot. Cea finală e cel puțin dublul celui mai lung răspuns din pilot, rotunjit în sus la 50, și nu mai puțin de 300 (L22). Înghețarea refuză o limită sub cea recomandată.
 
 ### 4.3 Ordinea, blocurile, sesiunile
 
-- Un bloc = un model, în ordinea M3-3B, Q3.5-4B, G4-E4B, M3-8B, Q3.5-9B, G4-12B, G4-26B-A4B (de la mic la mare).
-- În fiecare bloc, toate perechile (sarcină, condiție) rulează în ordine amestecată, fixată în plan. Astfel, cele trei condiții rulează în același interval și cu aceeași stare a memoriei de prompt (ghidul LM Studio, punctul 5).
-- Modelul se încarcă la prima cerere a blocului (încărcare JIT, cu setările salvate pentru model), iar contextul încărcat se verifică prin API.
-- Rularea se poate opri oricând (Ctrl+C sau `--max-rulari`) și se reia automat de unde a rămas, cu aceleași seed-uri (L18). Atenție la QuickEdit din PowerShell: un clic în fereastră pune rularea pe pauză.
-- Pe durata blocului G4-26B-A4B nu rulează alte programe mari pe laptop.
+- Un bloc = un model, de la mic la mare: M3-3B, Q3.5-4B, G4-E4B, M3-8B, Q3.5-9B, G4-12B, G4-26B-A4B.
+- În bloc, toate perechile (sarcină, condiție) rulează în ordine amestecată, fixată în plan.
+- Modelul se încarcă la prima cerere (JIT, cu setările salvate).
+- Rularea se poate opri oricând și se reia automat, cu aceleași seed-uri (L18). Atenție la QuickEdit în PowerShell.
+- **Planurile executate nu se schimbă** (Codex 8). Pilotul, repetabilitatea și mini-pilotul folosesc mereu toate cele 7 modele. O excludere decisă după pilot (secțiunea 7.4) se trece în `comun.EXCLUSE_PRINCIPAL` și atinge doar planul principal.
+- Un model adăugat după pilot (Ministral 3 14B) ar avea nevoie de faze proprii de calificare, implementate în corectura unică.
 
 ### 4.4 Rulările invalide
 
-Erorile de infrastructură se tratează așa:
-
-- *Ce e o rulare invalidă:* o eroare HTTP sau de rețea, o formă greșită a răspunsului, alt model, alt runtime, raționament neașteptat. Aceste rulări se reiau o dată, la finalul blocului, cu același seed.
-- *Dacă rămân invalide,* se exclud și se raportează.
-- *Peste 5% invalide definitiv* în rularea principală: rezultatul e declarat „afectat de infrastructură”.
-- *Două rulări invalide la rând* opresc sesiunea, ca autorul să verifice LM Studio.
-- *Greșelile modelului* (literă greșită, format lipsă, răspuns trunchiat) sunt eșecuri, nu rulări invalide.
+- **Ce e o rulare invalidă:** o eroare HTTP sau de rețea, un răspuns cu structură incompletă, alt model, alt runtime, altă cuantizare sau raționament neașteptat. Aceste rulări se reiau o dată, la finalul blocului, cu același seed.
+- **Dacă rămân invalide,** se exclud și se raportează. Regulile pentru comparații sunt în 6.3.
+- **Peste 5% invalide definitiv** în rularea principală: rezultatul e declarat „afectat de infrastructură”.
+- **Două rulări invalide la rând** opresc sesiunea.
+- **Greșelile modelului** sunt eșecuri, nu rulări invalide: literă greșită, format lipsă, răspuns trunchiat.
 
 ### 4.5 Regula de oprire
 
-Rularea se încheie la volumul planificat (4.536 de rulări). Nu se adaugă rulări după vederea rezultatelor.
+Rularea se încheie la volumul planificat. Nu se adaugă rulări după vederea rezultatelor și nu se extinde experimentul după un rezultat neconcludent.
 
 ### 4.6 Bugetul de timp
 
-Estimarea dinainte vine din `cuprinsul-memoriei`: generare ~11 tokeni/s la Qwen3.5 4B și ~6,6 la 9B. Din testul autorului: ~10,6 tokeni/s la Gemma 4 26B-A4B. Celelalte modele sunt estimate prin analogie.
+Estimarea dinainte vine din `cuprinsul-memoriei` (~11 tokeni/s la Qwen3.5 4B, ~6,6 la 9B) și din testul autorului (~10,6 la Gemma 4 26B-A4B); celelalte modele sunt estimate prin analogie. La ~10 s pe apel:
 
-Cu un răspuns de ~50–80 de tokeni și un prompt de ~200–350 de tokeni, un apel durează ~6–18 s, în medie ~10 s. Pentru 7 modele:
+- **pilotul:** 252 de rulări ≈ 42 de minute;
+- **repetabilitatea:** 84 de poziții, fiecare cu 2 apeluri ≈ 28 de minute;
+- **rularea principală:** 4.536 de rulări ≈ **12,6 ore**, fără costurile auxiliare (încărcarea modelelor, încălzirea).
 
-- **pilotul**: 252 de rulări ≈ 45–60 de minute;
-- **repetabilitatea**: 168 de rulări ≈ 30 de minute;
-- **rularea principală**: 4.536 de rulări ≈ **12–14 ore**, în mai multe sesiuni.
-
-Pilotul măsoară timpii reali, iar `raport_pilot.py` dă estimarea rulării principale. Ministral 3 14B intră doar dacă timpii din pilot arată că 8 modele încap confortabil în buget. Decizia se ia înainte de înghețare și, dacă e „da”, se aplică și modelului 14B: pilot, repetabilitate și aceleași reguli.
+Pilotul măsoară timpii reali, iar `raport_pilot.py` actualizează estimarea (C08). Ministral 3 14B intră doar dacă timpii din pilot permit, cu decizia luată înainte de înghețare.
 
 ## 5. Volumul și verdictele accesibile
 
-**Simularea** (`scripts/estimare_volum.py`, rezultatul în `rezultate/estimare_volum.txt`), făcută înainte de audit.
+**Simularea** (`python scripts/estimare_volum.py`, 200 de seturi pe combinație; rezultatul în `rezultate/estimare_volum.txt`), făcută înainte de pilot.
 
-*Presupunerile:*
+**Presupunerile:**
 
 - 7 modele;
 - acuratețea în A uniformă între 55% și 90%;
-- pe scara logit: efectul șablonului ~ N(0, 1) și efectul sarcinii ~ N(0, 1);
+- pe scara logit: efectul șablonului ~ N(0, 1) și efectul sarcinii ~ N(0, 1), trase **independent pentru fiecare model** (ipoteza de independență între modele);
 - ieșire deterministă: același prag aleator pe (model, sarcină) în ambele condiții;
-- un zgomot propriu fiecărei condiții, care produce sarcini rezolvate într-o condiție și nu în cealaltă (perechi discordante): ~17% din perechi (σ = 1) sau ~24% (σ = 1,5), fără efect real;
-- 200 de seturi simulate pe combinație, cu bootstrap pe șabloane și aceleași reguli de verdict.
+- un zgomot propriu fiecărei condiții (σ = 1 sau 1,5), care produce ~17% sau ~24% perechi discordante fără efect real;
+- bootstrap stratificat pe tip, cu aceleași reguli de verdict.
 
-*Rezultatul, pentru 36 de șabloane (σ = 1; între paranteze, σ = 1,5):*
+**Incertitudinea simulării.** Probabilitățile simulate sunt condiționate de aceste presupuneri, nu garanții. Eroarea standard Monte Carlo a unei frecvențe de 50% e ~3,5 pp.
 
-| Instanțe pe șablon | Sarcini | Lățimea IC95% | Efect real 0 pp: „practic echivalente” | 3 pp: „echivalente” / neconcludent | 5 pp: „lipsa strică” | 8 pp: „lipsa strică” |
+**Tabelul principal, pentru 36 de șabloane** (σ = 1; între paranteze, σ = 1,5):
+
+| Instanțe | Sarcini | Lățimea IC95% (efect 0) | Efect 0 pp: „practic echivalente” | 3 pp: „echivalente” / neconcludent | 5 pp: „≥ 5 pp pentru A” | 8 pp: „≥ 5 pp pentru A” |
 |---|---|---|---|---|---|---|
-| 4 | 144 | ~5,0 (5,9) pp | 90% (82%) | 38% / 56% (30% / 58%) | 54% (50%) | 99% (97%) |
-| **6** | **216** | **~4,1 (4,8) pp** | **100% (96%)** | **48% / 49% (44% / 48%)** | **56% (45%)** | **100% (99%)** |
-| 8 | 288 | ~3,6 (4,2) pp | 100% (98%) | 52% / 46% (42% / 54%) | 57% (54%) | 100% (99%) |
+| 4 | 144 | 4,7 (5,7) pp | 91% (87%) | 36% / 53% (28% / 62%) | 56% (52%) | 98% (99%) |
+| **6** | **216** | **3,9 (4,6) pp** | **100% (96%)** | **47% / 48% (34% / 56%)** | **54% (49%)** | **100% (100%)** |
+| 8 | 288 | 3,4 (4,0) pp | 100% (99%) | 52% / 44% (42% / 56%) | 56% (51%) | 100% (100%) |
 
-**Ce verdicte sunt accesibile la volumul ales (6 instanțe, 216 sarcini).**
+**Sensibilitatea (C06).** Simularea s-a refăcut cu un efect comun al condiției pe șablon: unele șabloane devin mai grele sau mai ușoare fără diacritice pentru toate modelele deodată, ~ N(0, σ_s) pe logit (6 instanțe, σ = 1):
 
-- Dacă diacriticele nu contează, verdictul „practic echivalente” apare aproape sigur.
-- Dacă lipsa lor costă 8 pp sau mai mult, verdictul „lipsa diacriticelor strică” apare aproape sigur.
-- La un efect real de 3–5 pp (în jurul pragului), verdictul e de multe ori „neconcludent”. Asta ține de regula de verdict (un efect aflat chiar la prag nu poate fi clasat sigur de nicio parte a lui), nu doar de volum: de la 6 la 8 instanțe câștigul e de câteva puncte, cu ~4,5 ore de rulare în plus.
+| σ_s | Lățimea IC95% | Efect 0: „echivalente” / neconcludent | 3 pp: „echivalente” / „≥ 5 pp pentru A” / neconcludent | 5 pp: „≥ 5 pp pentru A” | 8 pp: „≥ 5 pp pentru A” |
+|---|---|---|---|---|---|
+| 0 | 3,9 pp | 100% / 0% | 47% / 6% / 48% | 54% | 100% |
+| 0,5 | ~6 pp | 74% / 26% | 16% / 22% / 62% | 66% | 98% |
+| 1 | ~10 pp | 8% / 86% | 4% / 33% / 62% | 60% | 94% |
 
-**De ce nu se mărește volumul (L26).** Volumul se poate mări ieftin doar prin instanțe. Instanțele aceluiași șablon sunt corelate, iar simularea arată un câștig mic de la 6 la 8. Mărirea efectivă ar cere șabloane noi, adică material nou scris și verificat, ceea ce nu e ieftin. Volumul rămâne 36 × 6. Simularea se refolosește după pilot, cu discordanța măsurată (`raport_pilot.py` dă acuratețea pe condiție). Dacă discordanța reală e mult peste 24%, autorul poate decide, **înainte de înghețare**, să mărească numărul de instanțe (de exemplu, la 8). Decizia se consemnează în secțiunea 12.
+**Ce verdicte sunt accesibile la 6 instanțe.**
 
-Pentru A − C, simularea e aceeași; efectul așteptat poate fi mai mare.
+- Fără efecte comune ale șablonului, un efect nul dă aproape mereu „practic echivalente”, iar un efect de 8 pp dă aproape mereu verdictul în favoarea lui A.
+- În jurul pragului (3–5 pp), verdictul iese des „neconcludent”, din cauza regulii de verdict.
+- Dacă eliminarea diacriticelor afectează unele șabloane la fel la toate modelele, intervalul se lărgește mult. Atunci „practic echivalente” devine greu de obținut, chiar dacă efectul mediu e nul.
+- Rezultatul real arată ce caz s-a produs: lățimea intervalului e raportată.
+
+**De ce nu se mărește volumul (L26).** Instanțele în plus aduc puțin (de la 6 la 8: câteva puncte), iar efectul comun pe șablon nu scade decât cu mai multe șabloane, adică material nou. Volumul rămâne 36 × 6.
+
+**Revizuirea după pilot.** Discordanța perechilor se calculează direct în pilot (`raport_pilot.py`), nu din acuratețe. Dacă e mult peste 24%, autorul poate decide, înainte de înghețare, alt număr de instanțe; atunci volumul și simularea se recalculează. La fel, dacă se schimbă numărul de modele sau de rulări pe sarcină. Publicarea nu e condiționată de atingerea unei precizii.
 
 ## 6. Analiza și regulile de decizie
 
@@ -297,40 +355,50 @@ Analiza e scrisă dinainte (`scripts/analiza.py`), înghețată și executată o
 
 ### 6.1 Statistica
 
-- Pentru fiecare model și fiecare comparație (A − B, A − C): diferența de acuratețe, în puncte procentuale, pe perechile (sarcină) valide în ambele condiții.
-- **Estimarea comună:** media neponderată a celor 7 diferențe.
-- **Intervalul de încredere 95%:** percentilele 2,5 și 97,5 din 10.000 de eșantioane bootstrap pe șabloane (seed 20261203), aceleași pentru estimarea comună și pentru estimările pe model.
+- **Cadrul** vine din plan, nu din datele valide (Codex 7): modelele din planul principal și șabloanele înghețate, grupate pe tip. Șablonul fiecărei sarcini se ia din sarcinile înghețate, nu din jurnal (Codex 4).
+- **Pe model:** pentru fiecare model și comparație, diferența de acuratețe (pp) pe sarcinile valide în ambele condiții.
+- **Estimarea comună:** media neponderată pe modele. Dacă un model nu are nicio pereche, estimarea comună e **neestimabilă**; nu se înlocuiește cu media pe mai puține modele.
+- **Intervalul 95%:** percentilele 2,5 și 97,5 din 10.000 de replici bootstrap pe șabloane, stratificat pe tip (seed 20261203). Replicile neestimabile se numără și se raportează.
+- Deciziile folosesc valorile nerotunjite.
 
 ### 6.2 Regulile de verdict
 
-Se aplică în ordine, simetric, cu pragul de relevanță practică de **5 pp**:
+Se aplică în ordine, simetric, cu limite stricte și pragul de **5 pp**:
 
-1. dacă intervalul e în întregime între −5 și +5 pp → **„practic echivalente”**;
-2. altfel, dacă limita inferioară e peste 0 și estimarea e ≥ 5 pp → **prima condiție e mai bună** (A − B: „lipsa diacriticelor strică”; A − C: „româna e mai bună”);
-3. altfel, dacă limita superioară e sub 0 și estimarea e ≤ −5 pp → **a doua condiție e mai bună** (A − B: „fără diacritice e mai bine”; A − C: „engleza e mai bună”);
+1. intervalul strict între −5 și +5 pp → **„practic echivalente”**: diferența medie e compatibilă doar cu efecte sub marja practică, conform intervalului estimat;
+2. altfel, limita inferioară > 0 și estimarea ≥ 5 pp → **„diferență detectabilă, estimată la ≥ 5 pp în favoarea primei condiții”** (A − B: textul cu diacritice; A − C: versiunea românească);
+3. altfel, limita superioară < 0 și estimarea ≤ −5 pp → **„diferență detectabilă, estimată la ≥ 5 pp în favoarea celei de-a doua condiții”**;
 4. altfel → **„neconcludent”**.
 
-**Ce dovadă ar produce verdictul opus.** Pentru „lipsa diacriticelor strică” trebuie ca intervalul să stea peste 0 cu estimarea de cel puțin 5 pp. Pentru „practic echivalente” trebuie ca intervalul să rămână între −5 și +5. Aceeași dovadă, în oglindă, ar produce „fără diacritice e mai bine”.
+Atingerea exactă a marginii ±5 nu e echivalență.
 
-O diferență mică, dar sigur diferită de zero (de exemplu, +2 pp, cu intervalul [+0,5; +3,5]), primește verdictul „practic echivalente”. Raportul o descrie însă ca diferență detectabilă, sub pragul practic.
+**Ce dovadă ar produce verdictul opus:**
 
-### 6.3 Regulile de excludere
+- pentru verdictul în favoarea lui A: intervalul strict peste 0 și estimarea de cel puțin 5 pp;
+- pentru „practic echivalente”: intervalul strict între ±5 pp;
+- aceeași dovadă, în oglindă, pentru verdictul în favoarea lui B.
 
-- O rulare invalidă definitiv (după reluare) scoate sarcina din comparațiile care o folosesc, numai pentru acel model.
-- Nimic altceva nu se exclude: nici răspunsurile fără format, nici cele trunchiate, nici modelele cu acuratețe mică.
-- Regula de excludere a modelului Gemma 4 26B-A4B (secțiunea 7.4) se aplică doar după pilot, înainte de înghețare. Dacă modelul iese, verdictul comun e media pe 6 modele, iar raportul o spune.
-- Alte reguli de excludere nu se pot adăuga după vederea datelor.
+O diferență mică, dar sigur diferită de zero (de exemplu, +2 pp, [+0,5; +3,5]), e „practic echivalente”. Raportul o descrie ca diferență detectabilă, sub marja practică.
+
+### 6.3 Datele lipsă și regulile de excludere (C09)
+
+- **O rulare invalidă definitiv** scoate sarcina din comparațiile care o folosesc, numai pentru acel model.
+- **Un model fără nicio pereche** într-o comparație face verdictul comun al comparației **„neestimabil”**: fără verdict confirmator.
+- **Peste 5% perechi pierdute** la oricare model, într-o comparație, fac comparația **„afectată de date lipsă”**: fără verdict confirmator; estimarea rămâne descriptivă.
+- **Ce se raportează:** pentru fiecare model și comparație, perechile planificate, valide și pierdute, plus sensibilitatea la perechile pierdute. Sensibilitatea completează rezultatele lipsă o dată în favoarea fiecărei condiții și dă media pe modele în ambele cazuri, descriptiv.
+- **Nimic altceva nu se exclude:** nici răspunsurile fără format, nici cele trunchiate, nici modelele cu acuratețe mică.
+- **Excluderea lui Gemma 4 26B-A4B** se poate decide doar după pilot și înainte de înghețare (7.4). Dacă iese, modelele planului principal sunt 6, iar raportul o spune.
 
 ### 6.4 Ce e exploratoriu
 
-Sunt exploratorii și se marchează ca atare în raport:
+Sunt exploratorii și marcate ca atare:
 
 - diferențele pe tip de sarcină;
-- orice comparație între modele;
+- comparațiile între modele;
 - legătura dintre tokeni și acuratețe;
 - orice analiză nescrisă aici.
 
-Măsurile Q20, Q24 și Q25 sunt descriptive.
+Măsurile Q20, Q24, Q25 și diagnosticul de format (C01) sunt descriptive. Semnalele de plafon și podea sunt în 7.3.
 
 ## 7. Pilot, repetabilitate, corectura unică, mini-pilot
 
@@ -340,153 +408,223 @@ Măsurile Q20, Q24 și Q25 sunt descriptive.
 
 **Raportul pilotului** (`scripts/raport_pilot.py --faza pilot`) dă:
 
-- tipurile de rezultat pe model și condiție (corect, greșit, fără format, trunchiat), nu doar scorul (L11);
-- numărul de răspunsuri trunchiate (L22);
-- cel mai lung răspuns, în tokeni și caractere;
-- durata medie și maximă, viteza și timpul până la primul token;
-- memoria maximă;
+- tipurile de rezultat pe model și condiție (L11);
+- răspunsurile oprite la limită (L22);
+- **perechile discordante A–B și A–C, calculate direct** (C08);
+- cel mai lung răspuns, durata, viteza, timpul până la primul token, memoria;
 - tokenii promptului pe condiție;
-- limba răspunsului și literele ș/ț;
+- limba și literele ș/ț;
+- semnalele de plafon și podea;
+- regula pentru Gemma 4 26B-A4B;
 - limita de tokeni recomandată;
 - estimarea duratei rulării principale.
 
-**Verificarea de mână.** Fiecare verdict al oracolului din pilot se verifică de mână în `rezultate/pilot/verdicte_pilot.csv` (L14).
+**Fișierul decizional** (`reper.json`) se scrie **doar pe jurnal complet și verificat** (planul încheiat, jurnalul identic cu ultima sesiune închisă, integritatea trecută), cu digestul jurnalului (Codex 2). Pe un jurnal incomplet, raportul se scrie marcat INTERMEDIAR, fără fișier decizional.
 
-### 7.2 Repetabilitatea (partea din Q23 care contează pentru protocol)
+**Verificarea de mână.** Fiecare verdict al oracolului se verifică de mână (L14) în `verificare_manuala_pilot.csv`. Foaia se creează o singură dată și nu se suprascrie (Codex 10); rândurile sunt legate de răspuns prin SHA-256 al textului.
 
-**Faza `repetabilitate`.** Pentru fiecare model se iau 4 sarcini ale pilotului × 3 condiții, cu aceleași setări și același seed ca în pilot. Fiecare cerere se trimite de două ori la rând, într-o sesiune ulterioară pilotului: **r1** după o cerere diferită, **r2** imediat după r1 (promptul întreg e deja în memoria de prompt). Comparația se face cu textul din pilot (**P**), obținut după încărcarea modelului. Fiecare bloc reîncarcă modelul, deci P și r1 sunt și o comparație „după reîncărcare”.
+### 7.2 Repetabilitatea
 
-**Regula, fixată dinainte:**
+**Cum se testează.** Pentru fiecare model se iau 4 sarcini ale pilotului × 3 condiții = 12 poziții, 84 în total, cu aceleași setări, același prompt, același seed și aceeași limită ca în pilot. Fiecare poziție trimite **aceeași cerere de două ori la rând, în aceeași rulare** (Codex 1):
 
-- dacă P = r1 = r2 la toate cererile, E1 rulează o dată pe (model, sarcină, condiție), iar argumentul se documentează în raport;
-- dacă textele diferă la cel puțin o cerere, se compară literele. Dacă literele diferă la cel mult 2 din cele 84 de cereri, E1 rulează tot o dată, iar variabilitatea măsurată se declară ca limită;
-- dacă literele diferă la mai mult de 2 cereri, rularea principală se face de două ori. Fiecare (model, sarcină, condiție) se scorează ca medie a celor două rulări (0, 0,5 sau 1). Planul se dublează înainte de înghețare, iar bugetul de timp se reevaluează cu autorul. Dublarea planului și scorarea pe medie se implementează în corectura unică (7.5), cu teste, și se consemnează în secțiunea 12. Codul actual presupune o singură rulare.
+- **r1** vine după o cerere diferită;
+- **r2** vine imediat după r1, cu promptul întreg în memoria de prompt;
+- cele două se salvează împreună, deci o întrerupere nu lasă o pereche incompletă; poziția se reface întreagă.
 
-### 7.3 Criteriul de plafon și de podea
+Comparația se face cu textul din pilot (**P**), dintr-o sesiune anterioară. Fiecare bloc reîncarcă modelul, deci P și r1 sunt și o comparație „după reîncărcare”.
 
-**Plafonul.** Dacă cel puțin 5 dintre cele 7 modele au în pilot o acuratețe de cel puțin 95% atât în A, cât și în B, sarcinile sunt prea ușoare ca să arate o pierdere. Decizia, fixată dinainte, e să nu se caute material mai greu până trece pragul (L02). E1 rulează așa cum e, iar raportul spune explicit că rezultatul se aplică doar sarcinilor ușoare de acest tip.
+**Concluzia** se calculează pornind de la toate cele 84 de poziții planificate. Fiecare trebuie să aibă P valid, cu același prompt, seed și limită, într-o sesiune anterioară. Valorile posibile:
 
-**Podeaua.** Un model sub ~35% în A în pilot (aproape de strategiile banale) rămâne în experiment, dar se semnalează. Rezultatele lui pe model nu se interpretează.
+- **„incomplet”:** o poziție lipsește, e invalidă definitiv sau nu se potrivește cu pilotul;
+- **„o rulare”:** P = r1 = r2 la toate pozițiile, sau literele diferă la cel mult 2 poziții din 84 (variabilitatea măsurată se declară ca limită);
+- **„două rulări”:** literele diferă la mai mult de 2 poziții. Fiecare (model, sarcină, condiție) se rulează de două ori și se scorează ca medie (0, 0,5 sau 1). Dublarea și scorarea se implementează în corectura unică, cu teste; bugetul se reevaluează cu autorul.
+
+Înghețarea și rularea principală refuză concluziile „incomplet” și „două rulări” (cât timp dublarea nu e implementată).
+
+### 7.3 Semnalele de plafon și de podea (C11)
+
+Sunt **semnale descriptive**, nu teste, și se calculează în pilot și în rularea principală:
+
+- **Plafonul,** separat pentru A − B și pentru A − C: modelele cu acuratețe de cel puțin 95% în ambele condiții. Semnalul apare când sunt cel puțin ⌈5N/7⌉ astfel de modele, unde N e numărul de modele din plan (5 din 7, 5 din 6).
+- **Podeaua,** pe fiecare condiție: modelele sub 35%, aproape de strategiile banale.
+
+Cu 12 sarcini în pilot, pragurile sunt grosiere: 95% înseamnă 12/12, iar sub 35% înseamnă cel mult 4/12.
+
+**Ce se face la un semnal.**
+
+- Nu se caută material mai greu după pilot (L02), iar semnalul nu schimbă verdictul.
+- La un semnal de plafon, verdictul se califică în raport: e valabil pentru sarcini ușoare de acest tip.
+- La un semnal de podea, rezultatele pe acel model nu se interpretează.
 
 ### 7.4 Regula de excludere pentru Gemma 4 26B-A4B (fixată pe 2 decembrie 2026)
 
-Gemma 4 26B-A4B **iese din E1**, iar E1 continuă cu 6 modele, dacă în pilot (cu setările finale și cu sarcinile pilotului):
+Gemma 4 26B-A4B **iese din E1**, iar E1 continuă cu 6 modele, dacă în pilot:
 
 - memoria trece de 92%;
 - discul lucrează intens (observat de autor în Task Manager);
 - sau viteza medie scade sub ~5 tokeni/s.
 
-`raport_pilot.py` evaluează automat memoria și viteza. Discul îl consemnează autorul. Decizia se ia înainte de înghețare și se trece în secțiunea 12.
+`raport_pilot.py` evaluează memoria și viteza. O măsurare lipsă dă **„nedeterminat”**, nu „în regulă” (Codex 9). Observația despre disc o consemnează autorul în secțiunea 12, iar decizia se ia înainte de înghețare.
 
 ### 7.5 Corectura unică și mini-pilotul
 
 **O singură corectură după pilot (L01).** Poate atinge:
 
 - oracolul (forme valide de marcaj nerecunoscute);
-- limita de tokeni (fixată după regula din 4.2);
+- limita de tokeni;
 - ID-urile modelelor;
-- formularea instrucțiunii, dacă pilotul arată o problemă sistematică de format;
-- o sarcină din setul principal cu o greșeală de conținut găsită la audit (se corectează șablonul, nu se înlocuiește).
+- formularea instrucțiunii, la o problemă sistematică de format;
+- o sarcină cu o greșeală de conținut;
+- dublarea rulărilor, dacă 7.2 o cere;
+- lista modelelor din planul principal (7.4).
 
-Nu poate atinge condițiile, măsura, regulile de decizie sau volumul (cu excepția deciziei din secțiunea 5).
+Nu poate atinge condițiile, măsura, regulile de decizie sau volumul (cu excepția deciziilor din secțiunile 5 și 7.2).
 
-**Mini-pilotul.** Dacă corectura atinge un text văzut de model (instrucțiunea sau sarcinile pilotului), urmează un mini-pilot (`--faza minipilot`, aceleași 12 sarcini, seed-uri proprii).
+**Mini-pilotul.** Dacă corectura atinge un text văzut de model, urmează un mini-pilot (`--faza minipilot`, aceleași 12 sarcini, seed-uri proprii). Raportul lui compară fiecare model și condiție cu pilotul: acuratețea și rata „fără format”, cu numitorii ambelor faze.
 
-**Pragul de „schimbare mare”, fixat dinainte:** o diferență de cel puțin 15 pp față de pilot în rata de răspunsuri fără format sau în acuratețe, la oricare model și condiție. O schimbare mare se raportează ca efect al formulării (L11). Nu se face o a doua corectură.
+**Pragul de „schimbare mare”, fixat dinainte:** o diferență de cel puțin 15 pp, marcată în tabel. Se raportează ca efect al formulării (L11). Nu se face o a doua corectură.
 
 ## 8. Înghețarea
 
-**Pașii:**
+**Pașii** (`python scripts/ingheata.py`, din clona repo-ului, L28):
 
-1. Autorul rulează `python scripts/ingheata.py` din clona repo-ului de pe laptop (L28).
-2. Scriptul verifică faptul că sarcinile și planurile sunt exact cele produse de generatoare.
-3. Trece antetul acestui protocol la „înghețat, tag `v1.0-inghetat`” (L24).
-4. Scrie manifestul SHA-256 (`scripts/SHA256SUMS`) al protocolului, al scripturilor, al sarcinilor, al planurilor și al listei de seed-uri anterioare.
-5. Urmează commitul, push-ul și tagul Git `v1.0-inghetat` pe acel commit, **înainte de prima rulare principală**. Cine execută pașii tehnici nu contează, dacă autorul i-a aprobat.
+1. Scriptul verifică, sub aceeași rezervare exclusivă ca rulările:
+   - sarcinile și planurile sunt exact cele produse de generatoare;
+   - pilotul și repetabilitatea sunt încheiate;
+   - fișierele lor decizionale sunt complete și corespund jurnalelor actuale;
+   - concluzia repetabilității e acceptabilă;
+   - limita de tokeni nu e sub cea recomandată;
+   - mini-pilotul, dacă a rulat, e încheiat și raportat (Codex 2).
+2. Trece antetul protocolului la „înghețat, tag `v1.0-inghetat`” (L24).
+3. Scrie manifestul `scripts/SHA256SUMS`: protocolul, scripturile, sarcinile, planurile, seed-urile anterioare.
+4. Urmează commitul, push-ul și tagul `v1.0-inghetat`, înainte de prima rulare principală. Cine execută pașii tehnici nu contează, dacă autorul i-a aprobat.
 
-**Verificarea la pornire.** Rularea principală și analiza verifică manifestul la pornire și refuză orice diferență (L09).
+**Terminațiile de linie** sunt fixate la LF prin `.gitattributes`, ca digesturile să fie aceleași în orice clonă (Codex 12). Înainte de prima rulare principală, manifestul se verifică într-o clonă nouă a tagului.
+
+**Ce se verifică după înghețare** (Codex 3):
+
+- *Rularea principală* refuză orice diferență față de manifest și orice manifest diferit de cel al sesiunilor principale anterioare.
+- *La închiderea fiecărei sesiuni* se recalculează hashurile tuturor fișierelor înghețate.
+- *Analiza* cere ca toate pornirile și închiderile principale să aibă manifestul curent și ca ultima închidere să fi trecut integritatea și verificarea fișierelor. Cere și ca manifestul curent să fie identic cu cel din tagul `v1.0-inghetat` (citit prin Git).
 
 **Eroare descoperită după înghețare.**
 
-- *Dacă invalidează date* (cod, oracol, infrastructură, runtime): rularea se oprește, eroarea se documentează și se corectează, se pune un tag nou (`v1.1-…`), iar rulările afectate se refac. Totul se raportează ca abatere.
-- *Dacă nu invalidează date:* rămâne limită și se raportează.
+- *Dacă invalidează date:* rularea se oprește, eroarea se documentează și se corectează, se pune un tag nou (`v1.1-…`), iar rulările afectate se refac. Totul se raportează ca abatere.
+- *Altfel:* rămâne limită și se raportează.
 
 ## 9. După rulare
 
-**9.1 Validarea umană.** `analiza.py` scrie `rezultate/principal/esantion_validare.csv`: un eșantion declarat aici, de 5 răspunsuri pe model și condiție (105 răspunsuri), ales cu seed fix (20261204). Autorul citește fiecare răspuns alături de verdictul oracolului și de clasa de limbă, notează acordul, iar rezultatul se consemnează în raport.
+**9.1 Validarea umană.** `analiza.py` scrie `rezultate/principal/esantion_validare.csv`: 5 răspunsuri pe model și condiție (105 la 7 modele), cu seed fix (20261204). Pentru fiecare răspuns, autorul notează (C01, C04):
 
-**9.2 Abaterile.** O abatere e o schimbare față de *ce* sau *când* prevedea protocolul (condiții, date, cod, ordinea etapelor, analize). Se raportează într-un tabel: abaterea, motivul, momentul, efectul. Pașii tehnici executați de altcineva, cu aprobarea autorului, nu sunt abateri.
+- acordul cu oracolul;
+- dacă explicația concordă cu litera;
+- dacă răspunsul e semantic corect fără marcaj;
+- dacă limba e clasificată corect.
 
-**9.3 Raportul** urmează `standarde/raport_model.md`. Cifrele se recalculează cu scripturi pe materialul înghețat și pe jurnalele finale (L30). Raportul trece printr-o evaluare independentă (L31).
+**9.2 Publicarea atomică a analizei** (Codex 10). Ieșirile se scriu întâi ca fișiere temporare, apoi se redenumesc; indicatorul `analiza_incheiata.json`, cu digesturile lor, se scrie ultimul. O analiză întreruptă înainte de indicator se poate executa din nou, pentru că e deterministă; după indicator, analiza refuză.
+
+**9.3 Abaterile.** O abatere e o schimbare față de *ce* sau *când* prevedea protocolul. Se raportează într-un tabel: abaterea, motivul, momentul, efectul. Pașii tehnici executați de altcineva, cu aprobarea autorului, nu sunt abateri.
+
+**9.4 Raportul** urmează `standarde/raport_model.md`. Cifrele se recalculează cu scripturi pe materialul înghețat și pe jurnalele finale (L30), iar raportul trece printr-o evaluare independentă (L31). Formulările finale se limitează la „versiunile românești și englezești ale acestor cereri”, la acest set de modele și la această configurație (C03, C05, C12).
 
 ## 10. Replicarea
 
-Nu e planificată. O replicare (de exemplu, cu alte modele, cu textul cu sedilă sau cu promptul de sistem în engleză) s-ar face doar dacă e decisă dinainte, cu material nou, cu volumul fixat din simulare și cu toate verdictele acceptate ca publicabile. Nu se face doar pentru că rezultatul a fost neconcludent (L02).
+Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu material nou, cu volumul fixat din simulare și cu toate verdictele acceptate ca publicabile. Exemple: alte modele, textul cu sedilă, promptul de sistem în engleză, eșantionarea în locul decodării lacome. Nu se face doar pentru că rezultatul a fost neconcludent (L02).
 
 ## 11. Limite cunoscute dinainte
 
-1. **Sarcini scurte, cu alegere multiplă.** Rezultatul nu se transferă automat la text lung, conversații sau generare liberă. Șabloanele generate seamănă între ele, iar bootstrapul pe șabloane ține cont de asta, dar numărul de șabloane (36) limitează generalizarea.
-2. **„Fără diacritice” înseamnă eliminarea sistematică a tuturor diacriticelor.** Scrisul real amestecă adesea cuvinte cu și fără diacritice sau folosește sedila. Aceste variante nu sunt testate.
-3. **A − C e o comparație „ca întreg”.** Traducerea paralelă poate schimba ușor dificultatea, deși numerele, numele și variantele sunt identice. A − C e un reper, nu o măsură curată a limbii.
-4. **Decodarea lacomă** (temperatura 0) diferă de setările recomandate de unii producători. Acuratețea absolută poate fi alta cu eșantionare; comparația dintre condiții e cea care contează.
-5. **Instrucțiunea cere o explicație înainte de literă.** Explicația poate ajuta modelele să rezolve calculele. Efectul e același în toate condițiile, dar acuratețea absolută ține de această cerință.
-6. **Fără prompt de sistem.** Utilizarea reală are adesea un prompt de sistem, eventual în altă limbă (Q35 nu e testată).
-7. **Măsurile de limbă și de litere sunt aproximative.** Clasificatorul de limbă folosește cuvinte-marcaj. Se validează pe eșantionul din 9.1 și nu intră în verdicte.
-8. **Un singur laptop, un singur runtime, o singură cuantizare.** Timpii sunt specifici laptopului autorului (Ryzen 7 5825U, 32 GB RAM, fără placă video dedicată).
-9. **Șabloanele și verificarea lor de conținut** au fost scrise cu asistență AI. Erorile de conținut se caută la audit și în pilot; o eroare rămasă afectează în mod egal toate condițiile.
+1. **Sarcini scurte, cu alegere multiplă,** din 36 de șabloane construite intenționat. Rezultatul nu se transferă automat la text lung, conversații sau generare liberă.
+2. **„Fără diacritice” înseamnă eliminarea sistematică a tuturor diacriticelor.** Scrisul real amestecă adesea formele sau folosește sedila.
+3. **A − C compară versiuni complete ale acelorași cereri.** Realizarea traducerii (termeni, ordinea zi–lună, marcajul) poate schimba dificultatea fără a schimba cheia.
+4. **Decodarea lacomă** (temperatura 0) diferă de setările recomandate de unii producători. Eșantionarea ar putea schimba și diferența dintre condiții, nu doar acuratețea absolută.
+5. **Explicația cerută înaintea literei** e aceeași cerință în toate condițiile, dar efectul ei asupra performanței poate diferi între condiții (C04).
+6. **Fără prompt de sistem explicit,** dar cu șablonul de chat al fiecărui model, aplicat de LM Studio.
+7. **Măsurile de limbă și de litere sunt aproximative** și nu intră în verdicte.
+8. **Un singur laptop, un singur runtime, o singură cuantizare.** Timpii sunt specifici laptopului autorului.
+9. **Șabloanele și verificarea lor** au fost scrise cu asistență AI și verificate de doi auditori. O eroare de conținut rămasă poate afecta condițiile diferit, dacă interacționează cu limba, cu oracolul sau cu variantele (C12).
+10. **Scurtăturile de poziție reziduale:** la 7 șabloane, o strategie de poziție atinge ~45–57% (secțiunea 3.6).
+11. **Media comună privește setul fix de modele** și poate ascunde efecte opuse între modele; de aceea, efectele pe model se raportează lângă medie.
+12. **Precizia depinde de efectele comune pe șablon:** dacă eliminarea diacriticelor afectează unele șabloane la fel la toate modelele, intervalul se lărgește (secțiunea 5).
 
 ## 12. Decizii confirmate de autor
 
 **Luate înainte de pornire** (`triere-cercetare`, nota E1, 2 decembrie 2026):
 
 - E1 e primul experiment; repetabilitatea din Q23 se verifică în pilotul E1.
-- Nu intră în E1: cuantizarea (Q03), brațul prin API, condiția cu sedilă în prompt (Q25 rămâne doar numărare), promptul de sistem în engleză (Q35).
-- Modelele: cele 7 din tabelul de la 4.1, toate Q4_K_M, `lmstudio-community`, Instruct, raționament oprit. Ministral 3 14B doar dacă timpii din pilot permit.
-- Setările LM Studio din 4.1, aceleași pentru toate modelele; codul trimite explicit eșantionarea, cu penalizarea repetiției 1,0.
-- Versiunea runtime-ului se citește, nu se declară (L32).
-- Regula de excludere pentru Gemma 4 26B-A4B (7.4).
-- Repo privat cât timp se lucrează, public la final; numele `romana-fara-diacritice`.
+- Nu intră în E1: cuantizarea, brațul prin API, sedila în prompt, promptul de sistem în engleză.
+- Modelele și setările LM Studio din 4.1; versiunea runtime-ului se citește, nu se declară (L32).
+- Regula pentru Gemma 4 26B-A4B (7.4). Repo privat cât timp se lucrează, public la final.
 
 **Aprobate la pornirea experimentului** (2 decembrie 2026):
 
-- Întrebarea: A − B principală, A − C reper confirmator; pragul ±5 pp, simetric.
-- Sarcinile: alegere multiplă, scrise de la zero în paralel RO/EN; B obținut prin eliminarea automată a diacriticelor.
-- Verdictul principal: comun, pe media celor 7 modele; estimările pe model sunt descriptive; volumul se fixează prin simulare.
+- Întrebarea: A − B principală, A − C reper confirmator, pragul ±5 pp simetric.
+- Sarcinile: alegere multiplă, scrise în paralel RO/EN; B obținut prin cod.
+- Verdictul principal: comun, pe media modelelor; volumul fixat prin simulare.
 
-**Propuse în acest protocol, de confirmat de autor după audit, înainte de înghețare:**
+**Trierea auditului pre-execuție** (2 decembrie 2026, commit auditat `d93dd1a`): autorul a acceptat toate cele **14 constatări Codex** și toate cele **12 constatări ChatGPT**, într-o singură rundă de corecturi.
 
-- un singur mesaj de utilizator, fără prompt de sistem; explicația scurtă cerută înaintea literei (3.3);
-- decodarea lacomă (temperatura 0, `top_k` 1) pentru toate modelele (4.2);
-- 36 de șabloane × 6 instanțe; bootstrap pe șabloane (2, 5);
-- regula de repetabilitate (7.2), criteriul de plafon și de podea (7.3), pragul mini-pilotului de 15 pp (7.5);
-- eșantionul de validare umană de 105 răspunsuri (9.1).
+| Constatarea | Corectura |
+|---|---|
+| Codex 1 (blocantă) | Repetabilitatea: perechi r1/r2 atomice; concluzia pornind de la toate cele 84 de poziții; „incomplet” / „o rulare” / „două rulări” (7.2) |
+| Codex 2 (blocantă) | Fișiere decizionale doar pe jurnal complet, cu digesturi; verificate la înghețare și la rularea principală (7.1, 8) |
+| Codex 3 (blocantă) | Analiza leagă manifestul de sesiunile principale și de tag; hashurile se recalculează la închidere (8) |
+| Codex 4 | Verificarea jurnalului compară șablonul, cuantizarea, limita și blocul acceptat; șablonul pentru statistică vine din sarcinile înghețate |
+| Codex 5 | Răspunsurile API incomplete sunt erori de infrastructură (3.5) |
+| Codex 6 | Oracolul: NFC, marcaj cuvânt separat, ultimul marcaj decide, răspunsurile multiple sunt „fără format” (3.4) |
+| Codex 7, ChatGPT C09 (blocantă) | Cadrul din plan; „neestimabil” când un model nu are perechi; „afectat” la peste 5% perechi pierdute; sensibilitate (6.1, 6.3) |
+| Codex 8 | Planurile executate nu se schimbă; excluderile ating doar planul principal (4.3) |
+| Codex 9 | „Nedeterminat” la măsurători lipsă; tabelul mini-pilot–pilot (7.4, 7.5) |
+| Codex 10 | Analiză publicată atomic; foaia de verificare manuală nu se suprascrie (7.1, 9.2) |
+| Codex 11 | Compatibilitate Python 3.10 (testele trec pe 3.10 și 3.12) |
+| Codex 12 | Rezervare și pentru generatoare și înghețare; `.gitattributes` cu LF (8) |
+| Codex 13 | Potrivire exactă în `lms runtime ls`, cu cod 0; trei setări în plus; GGUF și șablonul de chat consemnate (4.1) |
+| Codex 14 | Comanda simulării cu 200 de seturi; presupunerea de independență declarată (5) |
+| ChatGPT C01 | Întrebarea reformulată; diagnosticul de format (1, 3.4) |
+| ChatGPT C02, C03 | Efectul total A − B; A − C ca versiuni ale cererilor; corecturi de traducere; citirea materialului B (2, 3.1) |
+| ChatGPT C04, C05 | Formulările despre explicație, decodare și șablonul de chat (3.3, 4.2, 11) |
+| ChatGPT C06 | **Bootstrap stratificat pe tip, 12/12/12** (decizia autorului); sensibilitatea simulării (2, 5) |
+| ChatGPT C07 | Etichetele verdictelor; limite stricte (1, 6.2) |
+| ChatGPT C08 | Incertitudinea simulării; discordanța calculată direct în pilot; costul în timp (4.6, 5) |
+| ChatGPT C10 | **Ordinea informației în text variată la 7 șabloane și distractori corectați la 5** (decizia autorului: corectură, nu doar limită); repere pe condiție, tip și șablon (3.1, 3.6) |
+| ChatGPT C11 | Semnale descriptive de plafon și podea, pe comparație, cu prag ⌈5N/7⌉ (7.3) |
+| ChatGPT C12 | Media comună și efectele pe model; contaminarea redusă, nu exclusă (2, 3.2, 11) |
+
+**Propuse în acest protocol, de confirmat de autor înainte de înghețare:**
+
+- un singur mesaj de utilizator, fără prompt de sistem explicit; explicația scurtă înaintea literei;
+- decodarea lacomă pentru toate modelele;
+- 36 de șabloane × 6 instanțe;
+- regula de repetabilitate, semnalele de plafon și podea, pragul mini-pilotului de 15 pp;
+- eșantionul de validare umană.
 
 **De completat după pilot, înainte de înghețare:**
 
 | Decizie | Valoare |
 |---|---|
 | ID-urile modelelor (din `/v1/models`) | |
-| Calea și SHA-256 ale fiecărui fișier GGUF | |
+| Calea, publisher-ul și SHA-256 ale fiecărui fișier GGUF | |
+| Șablonul de chat al fiecărui model (captură) | |
 | Limita finală de tokeni | |
-| Rezultatul repetabilității și numărul de rulări pe sarcină | |
-| Gemma 4 26B-A4B: rămâne / iese (memorie, disc, viteză) | |
+| Concluzia repetabilității și numărul de rulări pe sarcină | |
+| Gemma 4 26B-A4B: memorie, disc (observat), viteză → rămâne / iese | |
 | Ministral 3 14B: intră / nu intră | |
-| Numărul de instanțe pe șablon (6, dacă nu se decide altfel, secțiunea 5) | |
+| Numărul de instanțe pe șablon (6, dacă nu se decide altfel) | |
+| Materialul B citit de autor (secțiunea 3.1): observații | |
 | Corectura unică: ce s-a schimbat; mini-pilot da/nu | |
 
 ## 13. Verificări din lecții
 
 | Lecția (regula de protocol) | Unde e aplicată |
 |---|---|
-| L01 — un audit, un pilot, o corectură | Procesul (README), 7.5 |
-| L02 — fără căutare de material până trece pragul | 7.3, 10 |
+| L01 — un audit, un pilot, o corectură | Procesul (README), 7.5, 12 |
+| L02 — fără căutare de material până trece pragul | 4.5, 7.3, 10 |
 | L03 — întrebarea clară înainte de design | 1 |
 | L04 — fără documente de stare separate | antetul „Stare”, structura repo-ului |
 | L11 — tipurile de eșec în pilot; mini-pilot cu prag fixat | 7.1, 7.5 |
-| L12 — o singură diferență între condiții | 2 (A–B verificat caracter cu caracter; A–C „ca întreg”) |
+| L12 — o singură diferență între condiții | 2 |
 | L13 — ipotezele nu s-au născut pe aceste sarcini; pilot pe șabloane separate | 1, 3.1, 3.2 |
 | L14 — verdictele oracolului verificate de mână în pilot | 3.5, 7.1 |
-| L19, L30, L31 — afirmații, cifre recalculate, evaluare independentă | 9.3 |
+| L19, L30, L31 — afirmații, cifre recalculate, evaluare independentă | 9.4 |
 | L20 — scorare deterministă, fără evaluator LLM | 3.4 |
 | L21, L26 — simularea volumului; de ce nu se mărește | 5 |
 | L22 — limita de tokeni după pilot; trunchierile numărate | 3.4, 4.2 |

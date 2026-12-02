@@ -1,5 +1,7 @@
 """Inghetarea (PROTOCOL 8): trece antetul protocolului la starea „inghetat” (L24), apoi scrie scripts/SHA256SUMS.
 Se ruleaza o singura data, dupa corectura unica (si dupa mini-pilot, daca a fost nevoie), din clona repo-ului.
+Refuza daca pilotul, repetabilitatea (si mini-pilotul, daca a rulat) nu sunt incheiate, daca fisierele lor
+decizionale nu corespund jurnalelor sau daca limita de tokeni e sub cea recomandata (porti.decizii_pilot).
 
 python scripts/ingheata.py
 """
@@ -14,9 +16,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import comun as C  # noqa: E402
 import construieste_date  # noqa: E402
 import plan  # noqa: E402
+import porti  # noqa: E402
 import verifica  # noqa: E402
 
-TAG = "v1.0-inghetat"
+TAG = porti.TAG
 STARE_INGHETAT = f"**Stare:** înghețat, tag `{TAG}` (manifestul în `scripts/SHA256SUMS`)."
 _RAND_STARE = re.compile(r"^\*\*Stare:\*\*.*$", re.MULTILINE)
 
@@ -28,6 +31,14 @@ def actualizeaza_antet() -> bool:
         return False
     C.scrie_atomic(p, _RAND_STARE.sub(lambda _: STARE_INGHETAT, text, count=1))
     return True
+
+
+def main() -> int:
+    with C.Rezervare("inghetare") as rez:
+        if rez is None:
+            print(C.MESAJ_REZERVAT)
+            return 2
+        return ingheata()
 
 
 def ingheata() -> int:
@@ -47,6 +58,10 @@ def ingheata() -> int:
     if planuri != plan.construieste_toate():
         print("OPRIT: planurile nu corespund generatorului (ruleaza scripts/plan.py).")
         return 2
+    pb = porti.decizii_pilot()                                                              # Codex 2
+    if pb:
+        print("OPRIT: deciziile din pilot nu sunt complete sau nu mai corespund jurnalelor:\n  " + "\n  ".join(pb))
+        return 2
     if not actualizeaza_antet():
         print("OPRIT: PROTOCOL.md trebuie sa aiba exact un rand care incepe cu **Stare:**")
         return 2
@@ -59,4 +74,4 @@ def ingheata() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(ingheata())
+    sys.exit(main())

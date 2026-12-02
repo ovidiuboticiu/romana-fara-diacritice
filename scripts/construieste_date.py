@@ -72,6 +72,14 @@ def construieste_set(sabloane: dict, instante: int, eticheta: str) -> dict:
 
 
 def main() -> int:
+    with C.Rezervare("construieste_date") as rez:
+        if rez is None:
+            print(C.MESAJ_REZERVAT)
+            return 2
+        return _main()
+
+
+def _main() -> int:
     for nume, sab, k in (("principal", S.SABLOANE, INSTANTE_PRINCIPAL), ("pilot", S.SABLOANE_PILOT, INSTANTE_PILOT)):
         d = construieste_set(sab, k, nume)
         C.scrie_json(C.cale_sarcini(nume), d)

@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import comun as C  # noqa: E402
 import lmstudio  # noqa: E402
 import oracol  # noqa: E402
+import porti  # noqa: E402
 import prompturi as P  # noqa: E402
 import verifica  # noqa: E402
 
@@ -39,6 +40,9 @@ MEDIU_PROTOCOL = [
     ("context_setat", "Context Length setat pentru modele", str(C.CONTEXT)),
     ("thinking_oprit", "„Enable Thinking” este oprit la Qwen3.5 și Gemma 4 (da/nu)", "da"),
     ("depasire", "Context Overflow", "Stop at Limit"),
+    ("kv_unificat", "Unified KV Cache activat (da/nu)", "da"),
+    ("checkpointuri", "Context Checkpoints", "32"),
+    ("engine_override", "Engine Override (Enter = gol)", ""),
     ("un_singur_model", "„Only Keep Last JIT Loaded Model” este activ (da/nu)", "da"),
     ("alte_programe", "Celelalte programe mari sunt închise (da/nu)", "da"),
 ]
@@ -84,16 +88,13 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
         if alte - {manifest}:
             print("OPRIT: manifestul difera de cel consemnat la sesiunile principale anterioare.")
             return 2
-        if (C.REZULTATE / "principal" / "rezultate.json").exists():
+        if (C.REZULTATE / "principal" / "analiza_incheiata.json").exists():
             print("OPRIT: analiza a fost publicata; rularea principala nu mai continua.")
             return 2
-        for f0 in ("pilot", "repetabilitate"):
-            if not verifica.plan_incheiat(verifica.stare_plan(f0)):
-                print(f"OPRIT: rularea principala cere faza {f0} incheiata (toate pozitiile valide sau invalide "
-                      "definitiv).")
-                return 2
-        if not (C.REZULTATE / "pilot" / "reper.json").exists():
-            print("OPRIT: lipseste reperul pilotului (ruleaza scripts/raport_pilot.py --faza pilot).")
+        pb_pilot = porti.decizii_pilot()                                                   # Codex 2
+        if pb_pilot:
+            print("OPRIT: deciziile din pilot nu sunt complete sau nu mai corespund jurnalelor:\n  "
+                  + "\n  ".join(pb_pilot))
             return 2
     probleme_cp = verifica.verifica_checkpoint(faza, exact=False)
     if probleme_cp:
@@ -107,7 +108,7 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
     # 3. Mediul (L08): valorile declarate de autor, separat de raspunsurile API.
     declarat, abateri = {}, []
     for cheie, intrebare, implicit in MEDIU_PROTOCOL:
-        v = intrare(f"{intrebare} (Enter = {implicit}): ").strip() or implicit
+        v = intrare(f"{intrebare} (Enter = {implicit or 'gol'}): ").strip() or implicit
         declarat[cheie] = v
         if v != implicit:
             abateri.append(f"{cheie}: declarat {v!r}, protocolul cere {implicit!r}")
@@ -132,8 +133,9 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
              "api": {"v1_models": v1, "v1_eroare": e1, "api_v0_models": v0, "api_v0_eroare": e0},
              "python": platform.python_version(), "sistem": platform.platform(),
              "esantionare": lmstudio.ESANTIONARE, "max_tokens": lmstudio.MAX_TOKENS}
+    versiuni_porniri = verifica.versiuni()
     C.adauga_linie(C.cale_sesiuni(), {"tip": "pornire", "sesiune": sesiune, "faza": faza, "ora_utc": C.acum(),
-                                      "sha256_manifest": manifest, "versiuni": verifica.versiuni(),
+                                      "sha256_manifest": manifest, "versiuni": versiuni_porniri,
                                       "mediu": mediu})
 
     sarcini = C.incarca_sarcini(plan["set_sarcini"])
@@ -160,10 +162,13 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
                 if not pregatit:                                                            # L05, L06
                     print(f"\nBlocul {bloc['bloc']}: {bloc['model_id']} (incarcare si incalzire)...")
                     v1b, e1b = get_json("/v1/models")
-                    disp = [m.get("id") for m in (v1b or {}).get("data", []) if isinstance(m, dict)]
+                    lista = (v1b or {}).get("data") if isinstance(v1b, dict) else None
+                    disp = [m.get("id") for m in lista if isinstance(m, dict)] if isinstance(lista, list) else []
                     pb, incalzire, v0b, e0b = [], None, None, None
                     if e1b:
                         pb.append(e1b)
+                    elif not isinstance(lista, list):
+                        pb.append("/v1/models nu a intors lista de modele")
                     elif bloc["model_id"] not in disp:
                         pb.append(f"modelul {bloc['model_id']} nu apare in /v1/models")
                     else:
@@ -189,9 +194,16 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
                 text = P.text_mesaj(s, x["conditie"])
                 ora = C.acum()
                 try:
-                    rezultat = apel(P.mesaje(s, x["conditie"]), bloc["model_id"], x["seed"], max_tokens)
-                    rezultat = {"mesaj_utilizator": text, **rezultat}
-                    stare, detalii, ev = "VALIDA", None, oracol.evalueaza(s, rezultat)
+                    if faza == "repetabilitate":                                          # PROTOCOL 7.2
+                        r1 = apel(P.mesaje(s, x["conditie"]), bloc["model_id"], x["seed"], max_tokens)
+                        r2 = apel(P.mesaje(s, x["conditie"]), bloc["model_id"], x["seed"], max_tokens)
+                        rezultat = {"mesaj_utilizator": text, "r1": r1, "r2": r2}
+                        ev = {"r1": oracol.evalueaza(s, r1), "r2": oracol.evalueaza(s, r2)}
+                    else:
+                        rezultat = apel(P.mesaje(s, x["conditie"]), bloc["model_id"], x["seed"], max_tokens)
+                        rezultat = {"mesaj_utilizator": text, **rezultat}
+                        ev = oracol.evalueaza(s, rezultat)
+                    stare, detalii = "VALIDA", None
                     invalide_consecutive = 0
                 except lmstudio.EroareInfrastructura as exc:                                   # L15
                     rezultat, stare, ev = None, "INVALIDA", None
@@ -206,12 +218,13 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
                     "detalii_eroare": detalii, "sesiune": sesiune, "ora_utc": ora,
                     "sha256_prompt": verifica.sha_prompt(text), "max_tokens": max_tokens,
                     "precedent": precedent, "rezultat": rezultat, "evaluare": ev}
-                if "trecere" in x:
-                    linie["trecere"] = x["trecere"]
                 C.adauga_linie(C.cale_rulari(faza), linie)
                 precedent = x["id"]
                 efectuate += 1
-                if stare == "VALIDA":
+                if stare == "VALIDA" and faza == "repetabilitate":
+                    print(f"  {x['id']}: r1 {ev['r1']['litera']} | r2 {ev['r2']['litera']} | "
+                          f"texte {'identice' if r1['raspuns'] == r2['raspuns'] else 'DIFERITE'}")
+                elif stare == "VALIDA":
                     print(f"  {x['id']}: {ev['categorie']} | litera {ev['litera']} | {rezultat['durata_s']:.0f} s")
                 else:
                     print(f"  {x['id']}: INVALIDA ({detalii['etapa']}: {detalii['mesaj']})")
@@ -231,11 +244,19 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
     if manifest_final != manifest:
         ok = False
         probleme.append("manifestul SHA256SUMS s-a schimbat in timpul sesiunii")
+    # Codex 3: hashurile fisierelor din pachet se recalculeaza la inchidere.
+    versiuni_finale = verifica.versiuni()
+    schimbate = [f for f, h in versiuni_finale.items() if versiuni_porniri.get(f) != h]
+    sums_final = verifica.verifica_sums() if faza == "principal" else []
+    fisiere_ok = not schimbate and not sums_final
+    if not fisiere_ok:
+        ok = False
+        probleme += [f"{f}: s-a schimbat in timpul sesiunii" for f in schimbate] + sums_final
     C.adauga_linie(C.cale_sesiuni(), {"tip": "inchidere", "sesiune": sesiune, "faza": faza, "ora_utc": C.acum(),
                                       "rulari_efectuate": efectuate, "oprire": oprire, "integritate_ok": ok,
                                       "probleme": probleme, "stare": numar, "reparat": reparat2,
                                       "sha256_rulari": C.sha256_bytes(date), "octeti_rulari": len(date),
-                                      "sha256_manifest": manifest_final})
+                                      "sha256_manifest": manifest_final, "fisiere_inghetate_ok": fisiere_ok})
     print(f"\nSesiune incheiata: {efectuate} rulari. Motiv: {oprire or 'planul este complet'}")
     print(f"Stare: {numar}")
     print("INTEGRITATE OK" if ok else "PROBLEME DE INTEGRITATE:\n  " + "\n  ".join(probleme))

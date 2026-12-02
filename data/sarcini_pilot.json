@@ -179,21 +179,21 @@
    "tip": "extragere",
    "instanta": 1,
    "ro": {
-    "text": "Condițiile companiei aeriene: bagajul de cală poate avea cel mult 32 de kilograme. Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult 40 de centimetri lungime și cel mult 10 kilograme. Pentru depășiri se plătește o taxă de 80 de euro.",
+    "text": "Condițiile companiei aeriene. Bagajul de cală poate avea cel mult 32 de kilograme. Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult 40 de centimetri lungime și cel mult 10 kilograme. Pentru depășiri se plătește o taxă de 80 de euro.",
     "intrebare": "Cât poate cântări cel mult bagajul de mână?",
     "optiuni": [
      "10 kilograme",
-     "80 de kilograme",
+     "8 kilograme",
      "32 de kilograme",
      "40 de kilograme"
     ]
    },
    "en": {
-    "text": "The airline's conditions: checked luggage may weigh at most 32 kilograms. Hand luggage must fit under the seat, be at most 40 centimetres long and weigh at most 10 kilograms. Excess is charged a fee of 80 euros.",
+    "text": "The airline's conditions. Checked luggage may weigh at most 32 kilograms. Hand luggage must fit under the seat, be at most 40 centimetres long and weigh at most 10 kilograms. Excess is charged a fee of 80 euros.",
     "intrebare": "What is the most the hand luggage may weigh?",
     "optiuni": [
      "10 kilograms",
-     "80 kilograms",
+     "8 kilograms",
      "32 kilograms",
      "40 kilograms"
     ]
@@ -206,22 +206,22 @@
    "tip": "extragere",
    "instanta": 2,
    "ro": {
-    "text": "Condițiile companiei aeriene: bagajul de cală poate avea cel mult 20 de kilograme. Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult 55 de centimetri lungime și cel mult 10 kilograme. Pentru depășiri se plătește o taxă de 80 de euro.",
+    "text": "Condițiile companiei aeriene. Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult 55 de centimetri lungime și cel mult 10 kilograme. Bagajul de cală poate avea cel mult 20 de kilograme. Pentru depășiri se plătește o taxă de 80 de euro.",
     "intrebare": "Cât poate cântări cel mult bagajul de mână?",
     "optiuni": [
      "55 de kilograme",
      "10 kilograme",
-     "80 de kilograme",
+     "7 kilograme",
      "20 de kilograme"
     ]
    },
    "en": {
-    "text": "The airline's conditions: checked luggage may weigh at most 20 kilograms. Hand luggage must fit under the seat, be at most 55 centimetres long and weigh at most 10 kilograms. Excess is charged a fee of 80 euros.",
+    "text": "The airline's conditions. Hand luggage must fit under the seat, be at most 55 centimetres long and weigh at most 10 kilograms. Checked luggage may weigh at most 20 kilograms. Excess is charged a fee of 80 euros.",
     "intrebare": "What is the most the hand luggage may weigh?",
     "optiuni": [
      "55 kilograms",
      "10 kilograms",
-     "80 kilograms",
+     "7 kilograms",
      "20 kilograms"
     ]
    },

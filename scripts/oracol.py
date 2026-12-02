@@ -1,11 +1,15 @@
 """Scorarea determinista (PROTOCOL 3.4) si masurile descriptive din raspunsuri (Q24, Q25).
 
 Masura principala: `corect` = litera extrasa din raspuns este litera variantei corecte.
-Litera se extrage din ULTIMA aparitie a marcajului „RĂSPUNS:” / „RASPUNS:” / „ANSWER:” (orice conditie, orice
-majuscule, cu sau fara bold Markdown, paranteze sau punct dupa litera), urmata de una dintre literele A-D.
+Textul se normalizeaza la NFC doar pentru evaluare (textul brut ramane neschimbat in jurnal).
+Decide ULTIMUL marcaj „RĂSPUNS:” / „RASPUNS:” / „RĂSPUNSUL:” / „ANSWER:” din raspuns (orice conditie; marcajul
+e cuvant separat, cu orice majuscule, cu sau fara bold Markdown). Dupa ultimul marcaj trebuie sa urmeze o singura
+litera A-D (majuscula; minuscula doar daca e urmata de sfarsit de rand sau de punctuatie), eventual in paranteze,
+urmata de punct, paranteza sau text. Daca dupa ultimul marcaj urmeaza altceva (o litera E, nimic, sau doua litere
+de tipul „A/B”, „A sau B”), raspunsul este `fara_format`, chiar daca un marcaj anterior avea o litera valida.
 Categoriile, exclusive, in ordinea aplicarii:
-- `trunchiat`   - raspunsul s-a oprit la limita de tokeni (finish_reason = "length") si nu are marcaj valid;
-- `fara_format` - nu exista niciun marcaj urmat de o litera A-D;
+- `trunchiat`   - raspunsul s-a oprit la limita de tokeni (finish_reason = "length") si nu are litera valida;
+- `fara_format` - nicio litera valida dupa ultimul marcaj (sau niciun marcaj);
 - `corect` / `gresit` - dupa litera extrasa.
 `trunchiat` si `fara_format` sunt esecuri (corect = False), numarate separat (L22).
 """
@@ -14,9 +18,11 @@ from __future__ import annotations
 import re
 import unicodedata
 
-_MARCAJ = re.compile(
-    r"(?:\*\*|__)?\s*(?:R[ĂAăa]SPUNS(?:UL)?|ANSWER)\s*(?:\*\*|__)?\s*[:：]\s*(?:\*\*|__)?\s*[\(\[]?\s*([ABCD])\b",
-    re.IGNORECASE)
+_MARCAJ = re.compile(r"(?<![^\W_])(?:\*\*|__)?(?:R[ĂA]SPUNS(?:UL)?|ANSWER)(?:\*\*|__)?\s*(?:\*\*|__)?\s*[:：]",
+                     re.IGNORECASE)
+_LITERA = re.compile(
+    r"\s*(?:\*\*|__)?\s*[\(\[]?\s*(?:([ABCD])(?![\w])|([abcd])(?=\s*(?:$|[.)\]*_])))"
+    r"(?!\s*(?:/|,|\+|&|\bsau\b|\bor\b|\bși\b|\bsi\b|\band\b)\s*\(?[A-Da-d](?![\w]))", re.MULTILINE)
 
 # Litere romanesti: virgula dedesubt (corecte) si sedila (gresite) - Q25
 VIRGULA = {"ș": "s", "ț": "t", "Ș": "S", "Ț": "T"}
@@ -35,9 +41,19 @@ CUVINTE_EN = {"the", "and", "is", "of", "to", "for", "with", "which", "that", "t
 _CUVANT = re.compile(r"[a-z]+")
 
 
+def _nfc(text: str) -> str:
+    return unicodedata.normalize("NFC", text or "")
+
+
 def extrage_litera(text: str) -> str | None:
-    gasite = _MARCAJ.findall(text or "")
-    return gasite[-1].upper() if gasite else None
+    t = _nfc(text)
+    marcaje = list(_MARCAJ.finditer(t))
+    if not marcaje:
+        return None
+    m = _LITERA.match(t, marcaje[-1].end())
+    if m is None:
+        return None
+    return (m.group(1) or m.group(2)).upper()
 
 
 def _fara_diacritice(text: str) -> str:
@@ -47,7 +63,7 @@ def _fara_diacritice(text: str) -> str:
 
 def text_fara_marcaj(text: str) -> str:
     """Raspunsul fara randul (randurile) cu marcajul final, pentru masurile de limba."""
-    return "\n".join(r for r in (text or "").splitlines() if not _MARCAJ.search(r))
+    return "\n".join(r for r in _nfc(text).splitlines() if not _MARCAJ.search(r))
 
 
 def limba(text: str) -> dict:

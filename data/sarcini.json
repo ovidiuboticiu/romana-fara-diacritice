@@ -398,7 +398,7 @@
    "tip": "calcul",
    "instanta": 2,
    "ro": {
-    "text": "Trenul pleacă din gară la ora 11:35. Drumul durează în mod normal 140 de minute, dar astăzi trenul are o întârziere de 15 de minute pe parcurs.",
+    "text": "Trenul pleacă din gară la ora 11:35. Drumul durează în mod normal 140 de minute, dar astăzi trenul are o întârziere de 15 minute pe parcurs.",
     "intrebare": "La ce oră ajunge trenul astăzi?",
     "optiuni": [
      "13:55",
@@ -479,7 +479,7 @@
    "tip": "calcul",
    "instanta": 5,
    "ro": {
-    "text": "Trenul pleacă din gară la ora 12:10. Drumul durează în mod normal 115 de minute, dar astăzi trenul are o întârziere de 40 de minute pe parcurs.",
+    "text": "Trenul pleacă din gară la ora 12:10. Drumul durează în mod normal 115 minute, dar astăzi trenul are o întârziere de 40 de minute pe parcurs.",
     "intrebare": "La ce oră ajunge trenul astăzi?",
     "optiuni": [
      "13:25",
@@ -506,7 +506,7 @@
    "tip": "calcul",
    "instanta": 6,
    "ro": {
-    "text": "Trenul pleacă din gară la ora 10:55. Drumul durează în mod normal 135 de minute, dar astăzi trenul are o întârziere de 10 de minute pe parcurs.",
+    "text": "Trenul pleacă din gară la ora 10:55. Drumul durează în mod normal 135 de minute, dar astăzi trenul are o întârziere de 10 minute pe parcurs.",
     "intrebare": "La ce oră ajunge trenul astăzi?",
     "optiuni": [
      "13:10",
@@ -860,7 +860,7 @@
     "text": "O mașină de spălat costă 740 de lei. Cumpărătorul plătește un avans de 300 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.",
     "intrebare": "Cât este o rată lunară?",
     "optiuni": [
-     "260 de lei",
+     "70 de lei",
      "110 lei",
      "120 de lei",
      "185 de lei"
@@ -870,7 +870,7 @@
     "text": "A washing machine costs 740 lei. The buyer pays a down payment of 300 lei, and the rest in 4 equal monthly instalments, with no interest.",
     "intrebare": "How much is one monthly instalment?",
     "optiuni": [
-     "260 lei",
+     "70 lei",
      "110 lei",
      "120 lei",
      "185 lei"
@@ -887,7 +887,7 @@
     "text": "O mașină de spălat costă 1900 de lei. Cumpărătorul plătește un avans de 400 de lei, iar restul îl achită în 6 rate lunare egale, fără dobândă.",
     "intrebare": "Cât este o rată lunară?",
     "optiuni": [
-     "383 de lei",
+     "60 de lei",
      "260 de lei",
      "316 lei",
      "250 de lei"
@@ -897,7 +897,7 @@
     "text": "A washing machine costs 1900 lei. The buyer pays a down payment of 400 lei, and the rest in 6 equal monthly instalments, with no interest.",
     "intrebare": "How much is one monthly instalment?",
     "optiuni": [
-     "383 lei",
+     "60 lei",
      "260 lei",
      "316 lei",
      "250 lei"
@@ -916,7 +916,7 @@
     "optiuni": [
      "610 lei",
      "520 de lei",
-     "710 lei",
+     "100 de lei",
      "510 lei"
     ]
    },
@@ -926,7 +926,7 @@
     "optiuni": [
      "610 lei",
      "520 lei",
-     "710 lei",
+     "100 lei",
      "510 lei"
     ]
    },
@@ -942,7 +942,7 @@
     "intrebare": "Cât este o rată lunară?",
     "optiuni": [
      "270 de lei",
-     "435 de lei",
+     "80 de lei",
      "260 de lei",
      "347 de lei"
     ]
@@ -952,7 +952,7 @@
     "intrebare": "How much is one monthly instalment?",
     "optiuni": [
      "270 lei",
-     "435 lei",
+     "80 lei",
      "260 lei",
      "347 lei"
     ]
@@ -969,7 +969,7 @@
     "intrebare": "Cât este o rată lunară?",
     "optiuni": [
      "120 de lei",
-     "236 de lei",
+     "50 de lei",
      "130 de lei",
      "178 de lei"
     ]
@@ -979,7 +979,7 @@
     "intrebare": "How much is one monthly instalment?",
     "optiuni": [
      "120 lei",
-     "236 lei",
+     "50 lei",
      "130 lei",
      "178 lei"
     ]
@@ -995,7 +995,7 @@
     "text": "O mașină de spălat costă 2320 de lei. Cumpărătorul plătește un avans de 200 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.",
     "intrebare": "Cât este o rată lunară?",
     "optiuni": [
-     "630 de lei",
+     "50 de lei",
      "580 de lei",
      "540 de lei",
      "530 de lei"
@@ -1005,7 +1005,7 @@
     "text": "A washing machine costs 2320 lei. The buyer pays a down payment of 200 lei, and the rest in 4 equal monthly instalments, with no interest.",
     "intrebare": "How much is one monthly instalment?",
     "optiuni": [
-     "630 lei",
+     "50 lei",
      "580 lei",
      "540 lei",
      "530 lei"
@@ -1346,9 +1346,9 @@
     "text": "Fiica are acum 14 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
     "intrebare": "Câți ani va avea mama peste 8 ani?",
     "optiuni": [
-     "22 de ani",
+     "72 de ani",
      "64 de ani",
-     "48 de ani",
+     "22 de ani",
      "56 de ani"
     ]
    },
@@ -1356,9 +1356,9 @@
     "text": "The daughter is now 14 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
     "intrebare": "How old will the mother be in 8 years?",
     "optiuni": [
-     "22 years",
+     "72 years",
      "64 years",
-     "48 years",
+     "22 years",
      "56 years"
     ]
    },
@@ -1373,9 +1373,9 @@
     "text": "Fiica are acum 6 ani, iar mama ei are de 3 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
     "intrebare": "Câți ani va avea mama peste 6 ani?",
     "optiuni": [
-     "27 de ani",
-     "18 ani",
      "12 ani",
+     "18 ani",
+     "30 de ani",
      "24 de ani"
     ]
    },
@@ -1383,9 +1383,9 @@
     "text": "The daughter is now 6 years old, and her mother is 3 times the daughter's age. Both celebrate their birthdays in the same month.",
     "intrebare": "How old will the mother be in 6 years?",
     "optiuni": [
-     "27 years",
-     "18 years",
      "12 years",
+     "18 years",
+     "30 years",
      "24 years"
     ]
    },
@@ -1401,9 +1401,9 @@
     "intrebare": "Câți ani va avea mama peste 6 ani?",
     "optiuni": [
      "39 de ani",
-     "19 ani",
+     "51 de ani",
      "45 de ani",
-     "33 de ani"
+     "19 ani"
     ]
    },
    "en": {
@@ -1411,9 +1411,9 @@
     "intrebare": "How old will the mother be in 6 years?",
     "optiuni": [
      "39 years",
-     "19 years",
+     "51 years",
      "45 years",
-     "33 years"
+     "19 years"
     ]
    },
    "corect": "C"
@@ -1427,20 +1427,20 @@
     "text": "Fiica are acum 7 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
     "intrebare": "Câți ani va avea mama peste 2 ani?",
     "optiuni": [
-     "9 ani",
+     "32 de ani",
      "28 de ani",
      "30 de ani",
-     "26 de ani"
+     "9 ani"
     ]
    },
    "en": {
     "text": "The daughter is now 7 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
     "intrebare": "How old will the mother be in 2 years?",
     "optiuni": [
-     "9 years",
+     "32 years",
      "28 years",
      "30 years",
-     "26 years"
+     "9 years"
     ]
    },
    "corect": "C"
@@ -1456,8 +1456,8 @@
     "optiuni": [
      "52 de ani",
      "58 de ani",
-     "19 ani",
-     "46 de ani"
+     "64 de ani",
+     "19 ani"
     ]
    },
    "en": {
@@ -1466,8 +1466,8 @@
     "optiuni": [
      "52 years",
      "58 years",
-     "19 years",
-     "46 years"
+     "64 years",
+     "19 years"
     ]
    },
    "corect": "B"
@@ -1481,20 +1481,20 @@
     "text": "Fiica are acum 6 ani, iar mama ei are de 4 ori vârsta fiicei. Amândouă își serbează ziua de naștere în aceeași lună.",
     "intrebare": "Câți ani va avea mama peste 3 ani?",
     "optiuni": [
-     "21 de ani",
+     "9 ani",
      "24 de ani",
      "27 de ani",
-     "9 ani"
+     "30 de ani"
     ]
    },
    "en": {
     "text": "The daughter is now 6 years old, and her mother is 4 times the daughter's age. Both celebrate their birthdays in the same month.",
     "intrebare": "How old will the mother be in 3 years?",
     "optiuni": [
-     "21 years",
+     "9 years",
      "24 years",
      "27 years",
-     "9 years"
+     "30 years"
     ]
    },
    "corect": "C"
@@ -1508,20 +1508,20 @@
     "text": "Irina lucrează 4 zile pe săptămână, de la ora 08:00 până la ora 17:30. În fiecare zi are o pauză de masă de 30 de minute, care nu se plătește.",
     "intrebare": "Câte ore plătite lucrează pe săptămână?",
     "optiuni": [
-     "40 de ore",
-     "36 de ore",
      "45 de ore",
-     "38 de ore"
+     "36 de ore",
+     "32 de ore",
+     "40 de ore"
     ]
    },
    "en": {
     "text": "Irina works 4 days a week, from 08:00 to 17:30. Every day there is an unpaid lunch break of 30 minutes.",
     "intrebare": "How many paid hours does this person work per week?",
     "optiuni": [
-     "40 hours",
-     "36 hours",
      "45 hours",
-     "38 hours"
+     "36 hours",
+     "32 hours",
+     "40 hours"
     ]
    },
    "corect": "B"
@@ -1536,9 +1536,9 @@
     "intrebare": "Câte ore plătite lucrează pe săptămână?",
     "optiuni": [
      "32 de ore",
-     "40 de ore",
+     "28 de ore",
      "36 de ore",
-     "33 de ore"
+     "40 de ore"
     ]
    },
    "en": {
@@ -1546,9 +1546,9 @@
     "intrebare": "How many paid hours does this person work per week?",
     "optiuni": [
      "32 hours",
-     "40 hours",
+     "28 hours",
      "36 hours",
-     "33 hours"
+     "40 hours"
     ]
    },
    "corect": "A"
@@ -1562,9 +1562,9 @@
     "text": "Ana lucrează 4 zile pe săptămână, de la ora 09:30 până la ora 19:00. În fiecare zi are o pauză de masă de 30 de minute, care nu se plătește.",
     "intrebare": "Câte ore plătite lucrează pe săptămână?",
     "optiuni": [
-     "38 de ore",
      "40 de ore",
      "45 de ore",
+     "32 de ore",
      "36 de ore"
     ]
    },
@@ -1572,9 +1572,9 @@
     "text": "Ana works 4 days a week, from 09:30 to 19:00. Every day there is an unpaid lunch break of 30 minutes.",
     "intrebare": "How many paid hours does this person work per week?",
     "optiuni": [
-     "38 hours",
      "40 hours",
      "45 hours",
+     "32 hours",
      "36 hours"
     ]
    },
@@ -1589,9 +1589,9 @@
     "text": "Simona lucrează 4 zile pe săptămână, de la ora 07:30 până la ora 16:00. În fiecare zi are o pauză de masă de 30 de minute, care nu se plătește.",
     "intrebare": "Câte ore plătite lucrează pe săptămână?",
     "optiuni": [
-     "40 de ore",
-     "34 de ore",
+     "28 de ore",
      "36 de ore",
+     "40 de ore",
      "32 de ore"
     ]
    },
@@ -1599,9 +1599,9 @@
     "text": "Simona works 4 days a week, from 07:30 to 16:00. Every day there is an unpaid lunch break of 30 minutes.",
     "intrebare": "How many paid hours does this person work per week?",
     "optiuni": [
-     "40 hours",
-     "34 hours",
+     "28 hours",
      "36 hours",
+     "40 hours",
      "32 hours"
     ]
    },
@@ -1618,8 +1618,8 @@
     "optiuni": [
      "45 de ore",
      "50 de ore",
-     "36 de ore",
-     "46 de ore"
+     "40 de ore",
+     "36 de ore"
     ]
    },
    "en": {
@@ -1628,8 +1628,8 @@
     "optiuni": [
      "45 hours",
      "50 hours",
-     "36 hours",
-     "46 hours"
+     "40 hours",
+     "36 hours"
     ]
    },
    "corect": "A"
@@ -1643,9 +1643,9 @@
     "text": "Elena lucrează 4 zile pe săptămână, de la ora 08:00 până la ora 18:00. În fiecare zi are o pauză de masă de 60 de minute, care nu se plătește.",
     "intrebare": "Câte ore plătite lucrează pe săptămână?",
     "optiuni": [
-     "37 de ore",
-     "36 de ore",
      "45 de ore",
+     "36 de ore",
+     "32 de ore",
      "40 de ore"
     ]
    },
@@ -1653,9 +1653,9 @@
     "text": "Elena works 4 days a week, from 08:00 to 18:00. Every day there is an unpaid lunch break of 60 minutes.",
     "intrebare": "How many paid hours does this person work per week?",
     "optiuni": [
-     "37 hours",
-     "36 hours",
      "45 hours",
+     "36 hours",
+     "32 hours",
      "40 hours"
     ]
    },
@@ -2153,7 +2153,7 @@
    "tip": "extragere",
    "instanta": 1,
    "ro": {
-    "text": "Vând apartament cu 3 camere, 92 de metri pătrați, la etajul 4 dintr-un bloc construit în 2005. Bucătăria și baia au fost renovate în 2019. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "text": "Vând apartament la etajul 4, într-un bloc construit în 2005: 3 camere, 92 de metri pătrați. Bucătăria și baia au fost renovate în 2019. Prețul este negociabil, iar vizionările se fac după-amiaza.",
     "intrebare": "La ce etaj se află apartamentul?",
     "optiuni": [
      "4",
@@ -2163,7 +2163,7 @@
     ]
    },
    "en": {
-    "text": "Flat for sale: 3 rooms, 92 square metres, on floor 4 of a block built in 2005. The kitchen and the bathroom were renovated in 2019. The price is negotiable, and viewings are in the afternoon.",
+    "text": "Flat for sale on floor 4, in a block built in 2005: 3 rooms, 92 square metres. The kitchen and the bathroom were renovated in 2019. The price is negotiable, and viewings are in the afternoon.",
     "intrebare": "On which floor is the flat?",
     "optiuni": [
      "4",
@@ -2207,7 +2207,7 @@
    "tip": "extragere",
    "instanta": 3,
    "ro": {
-    "text": "Vând apartament cu 4 camere, 75 de metri pătrați, la etajul 1 dintr-un bloc construit în 1976. Bucătăria și baia au fost renovate în 2018. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "text": "Vând apartament la etajul 1, într-un bloc construit în 1976: 4 camere, 75 de metri pătrați. Bucătăria și baia au fost renovate în 2018. Prețul este negociabil, iar vizionările se fac după-amiaza.",
     "intrebare": "La ce etaj se află apartamentul?",
     "optiuni": [
      "7",
@@ -2217,7 +2217,7 @@
     ]
    },
    "en": {
-    "text": "Flat for sale: 4 rooms, 75 square metres, on floor 1 of a block built in 1976. The kitchen and the bathroom were renovated in 2018. The price is negotiable, and viewings are in the afternoon.",
+    "text": "Flat for sale on floor 1, in a block built in 1976: 4 rooms, 75 square metres. The kitchen and the bathroom were renovated in 2018. The price is negotiable, and viewings are in the afternoon.",
     "intrebare": "On which floor is the flat?",
     "optiuni": [
      "7",
@@ -2288,7 +2288,7 @@
    "tip": "extragere",
    "instanta": 6,
    "ro": {
-    "text": "Vând apartament cu 2 camere, 59 de metri pătrați, la etajul 4 dintr-un bloc construit în 2009. Bucătăria și baia au fost renovate în 2020. Prețul este negociabil, iar vizionările se fac după-amiaza.",
+    "text": "Vând apartament la etajul 4, într-un bloc construit în 2009: 2 camere, 59 de metri pătrați. Bucătăria și baia au fost renovate în 2020. Prețul este negociabil, iar vizionările se fac după-amiaza.",
     "intrebare": "La ce etaj se află apartamentul?",
     "optiuni": [
      "11",
@@ -2298,7 +2298,7 @@
     ]
    },
    "en": {
-    "text": "Flat for sale: 2 rooms, 59 square metres, on floor 4 of a block built in 2009. The kitchen and the bathroom were renovated in 2020. The price is negotiable, and viewings are in the afternoon.",
+    "text": "Flat for sale on floor 4, in a block built in 2009: 2 rooms, 59 square metres. The kitchen and the bathroom were renovated in 2020. The price is negotiable, and viewings are in the afternoon.",
     "intrebare": "On which floor is the flat?",
     "optiuni": [
      "11",
@@ -2342,7 +2342,7 @@
    "tip": "extragere",
    "instanta": 2,
    "ro": {
-    "text": "Bună ziua, ședința de echipă programată marți în sala 4 se mută miercuri, la aceeași oră, 12:00, dar în sala 3, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "text": "Bună ziua, ședința de echipă va avea loc miercuri, în sala 3, la ora 12:00. Inițial fusese programată marți, în sala 4, dar acea sală e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
     "intrebare": "În ce zi are loc ședința?",
     "optiuni": [
      "marți",
@@ -2352,7 +2352,7 @@
     ]
    },
    "en": {
-    "text": "Hello, the team meeting scheduled for Tuesday in room 4 is moving to Wednesday, at the same time, 12:00, but in room 3, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "text": "Hello, the team meeting will take place on Wednesday, in room 3, at 12:00. It had first been scheduled for Tuesday, in room 4, but that room is taken. Please bring the monthly reports. Thank you!",
     "intrebare": "On which day does the meeting take place?",
     "optiuni": [
      "Tuesday",
@@ -2369,7 +2369,7 @@
    "tip": "extragere",
    "instanta": 3,
    "ro": {
-    "text": "Bună ziua, ședința de echipă programată vineri în sala 4 se mută joi, la aceeași oră, 12:00, dar în sala 6, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "text": "Bună ziua, ședința de echipă va avea loc joi, în sala 6, la ora 12:00. Inițial fusese programată vineri, în sala 4, dar acea sală e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
     "intrebare": "În ce zi are loc ședința?",
     "optiuni": [
      "vineri",
@@ -2379,7 +2379,7 @@
     ]
    },
    "en": {
-    "text": "Hello, the team meeting scheduled for Friday in room 4 is moving to Thursday, at the same time, 12:00, but in room 6, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "text": "Hello, the team meeting will take place on Thursday, in room 6, at 12:00. It had first been scheduled for Friday, in room 4, but that room is taken. Please bring the monthly reports. Thank you!",
     "intrebare": "On which day does the meeting take place?",
     "optiuni": [
      "Friday",
@@ -2396,7 +2396,7 @@
    "tip": "extragere",
    "instanta": 4,
    "ro": {
-    "text": "Bună ziua, ședința de echipă programată vineri în sala 5 se mută joi, la aceeași oră, 14:00, dar în sala 4, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "text": "Bună ziua, ședința de echipă va avea loc joi, în sala 4, la ora 14:00. Inițial fusese programată vineri, în sala 5, dar acea sală e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
     "intrebare": "În ce zi are loc ședința?",
     "optiuni": [
      "luni",
@@ -2406,7 +2406,7 @@
     ]
    },
    "en": {
-    "text": "Hello, the team meeting scheduled for Friday in room 5 is moving to Thursday, at the same time, 14:00, but in room 4, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "text": "Hello, the team meeting will take place on Thursday, in room 4, at 14:00. It had first been scheduled for Friday, in room 5, but that room is taken. Please bring the monthly reports. Thank you!",
     "intrebare": "On which day does the meeting take place?",
     "optiuni": [
      "Monday",
@@ -2450,7 +2450,7 @@
    "tip": "extragere",
    "instanta": 6,
    "ro": {
-    "text": "Bună ziua, ședința de echipă programată joi în sala 4 se mută luni, la aceeași oră, 10:00, dar în sala 3, pentru că sala obișnuită e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    "text": "Bună ziua, ședința de echipă va avea loc luni, în sala 3, la ora 10:00. Inițial fusese programată joi, în sala 4, dar acea sală e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
     "intrebare": "În ce zi are loc ședința?",
     "optiuni": [
      "joi",
@@ -2460,7 +2460,7 @@
     ]
    },
    "en": {
-    "text": "Hello, the team meeting scheduled for Thursday in room 4 is moving to Monday, at the same time, 10:00, but in room 3, because the usual room is taken. Please bring the monthly reports. Thank you!",
+    "text": "Hello, the team meeting will take place on Monday, in room 3, at 10:00. It had first been scheduled for Thursday, in room 4, but that room is taken. Please bring the monthly reports. Thank you!",
     "intrebare": "On which day does the meeting take place?",
     "optiuni": [
      "Thursday",
@@ -3125,7 +3125,7 @@
    "tip": "extragere",
    "instanta": 1,
    "ro": {
-    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 45 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
+    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. La fiecare oră se face o pauză de curățenie de 30 de minute. Un abonament de o zi permite cel mult 45 de minute în apă. Înotul fără cască este interzis.",
     "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
     "optiuni": [
      "45 de minute",
@@ -3135,7 +3135,7 @@
     ]
    },
    "en": {
-    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 45 minutes in the water, and every hour there is a 30-minute cleaning break. Swimming without a cap is forbidden.",
+    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 2 metres deep. Every hour there is a cleaning break of 30 minutes. A one-day pass allows at most 45 minutes in the water. Swimming without a cap is forbidden.",
     "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
     "optiuni": [
      "45 minutes",
@@ -3152,7 +3152,7 @@
    "tip": "extragere",
    "instanta": 2,
    "ro": {
-    "text": "Regulamentul piscinei: copiii sub 10 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 20 de minute. Înotul fără cască este interzis.",
+    "text": "Regulamentul piscinei: copiii sub 10 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. La fiecare oră se face o pauză de curățenie de 20 de minute. Un abonament de o zi permite cel mult 120 de minute în apă. Înotul fără cască este interzis.",
     "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
     "optiuni": [
      "150 de minute",
@@ -3162,7 +3162,7 @@
     ]
    },
    "en": {
-    "text": "Pool rules: children under 10 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 120 minutes in the water, and every hour there is a 20-minute cleaning break. Swimming without a cap is forbidden.",
+    "text": "Pool rules: children under 10 may enter only with an adult. The big pool is 2 metres deep. Every hour there is a cleaning break of 20 minutes. A one-day pass allows at most 120 minutes in the water. Swimming without a cap is forbidden.",
     "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
     "optiuni": [
      "150 minutes",
@@ -3179,7 +3179,7 @@
    "tip": "extragere",
    "instanta": 3,
    "ro": {
-    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 90 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
+    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 90 de minute în apă. La fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
     "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
     "optiuni": [
      "140 de minute",
@@ -3189,7 +3189,7 @@
     ]
    },
    "en": {
-    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 90 minutes in the water, and every hour there is a 30-minute cleaning break. Swimming without a cap is forbidden.",
+    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 90 minutes in the water. Every hour there is a cleaning break of 30 minutes. Swimming without a cap is forbidden.",
     "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
     "optiuni": [
      "140 minutes",
@@ -3206,7 +3206,7 @@
    "tip": "extragere",
    "instanta": 4,
    "ro": {
-    "text": "Regulamentul piscinei: copiii sub 12 ani intră doar însoțiți de un adult. Bazinul mare are 3 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
+    "text": "Regulamentul piscinei: copiii sub 12 ani intră doar însoțiți de un adult. Bazinul mare are 3 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă. La fiecare oră se face o pauză de curățenie de 30 de minute. Înotul fără cască este interzis.",
     "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
     "optiuni": [
      "30 de minute",
@@ -3216,7 +3216,7 @@
     ]
    },
    "en": {
-    "text": "Pool rules: children under 12 may enter only with an adult. The big pool is 3 metres deep. A one-day pass allows at most 120 minutes in the water, and every hour there is a 30-minute cleaning break. Swimming without a cap is forbidden.",
+    "text": "Pool rules: children under 12 may enter only with an adult. The big pool is 3 metres deep. A one-day pass allows at most 120 minutes in the water. Every hour there is a cleaning break of 30 minutes. Swimming without a cap is forbidden.",
     "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
     "optiuni": [
      "30 minutes",
@@ -3233,7 +3233,7 @@
    "tip": "extragere",
    "instanta": 5,
    "ro": {
-    "text": "Regulamentul piscinei: copiii sub 12 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 90 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 20 de minute. Înotul fără cască este interzis.",
+    "text": "Regulamentul piscinei: copiii sub 12 ani intră doar însoțiți de un adult. Bazinul mare are 2 metri adâncime. Un abonament de o zi permite cel mult 90 de minute în apă. La fiecare oră se face o pauză de curățenie de 20 de minute. Înotul fără cască este interzis.",
     "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
     "optiuni": [
      "20 de minute",
@@ -3243,7 +3243,7 @@
     ]
    },
    "en": {
-    "text": "Pool rules: children under 12 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 90 minutes in the water, and every hour there is a 20-minute cleaning break. Swimming without a cap is forbidden.",
+    "text": "Pool rules: children under 12 may enter only with an adult. The big pool is 2 metres deep. A one-day pass allows at most 90 minutes in the water. Every hour there is a cleaning break of 20 minutes. Swimming without a cap is forbidden.",
     "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
     "optiuni": [
      "20 minutes",
@@ -3260,7 +3260,7 @@
    "tip": "extragere",
    "instanta": 6,
    "ro": {
-    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 3 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă, iar la fiecare oră se face o pauză de curățenie de 15 de minute. Înotul fără cască este interzis.",
+    "text": "Regulamentul piscinei: copiii sub 14 ani intră doar însoțiți de un adult. Bazinul mare are 3 metri adâncime. Un abonament de o zi permite cel mult 120 de minute în apă. La fiecare oră se face o pauză de curățenie de 15 minute. Înotul fără cască este interzis.",
     "intrebare": "Cât timp poate sta cel mult în apă un client cu abonament de o zi?",
     "optiuni": [
      "150 de minute",
@@ -3270,7 +3270,7 @@
     ]
    },
    "en": {
-    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 3 metres deep. A one-day pass allows at most 120 minutes in the water, and every hour there is a 15-minute cleaning break. Swimming without a cap is forbidden.",
+    "text": "Pool rules: children under 14 may enter only with an adult. The big pool is 3 metres deep. A one-day pass allows at most 120 minutes in the water. Every hour there is a cleaning break of 15 minutes. Swimming without a cap is forbidden.",
     "intrebare": "What is the longest time a client with a one-day pass may spend in the water?",
     "optiuni": [
      "150 minutes",
@@ -4259,7 +4259,7 @@
    "tip": "intelegere",
    "instanta": 1,
    "ro": {
-    "text": "Înainte de vacanță, Simona a închiriat o mașină abia după ce a schimbat bani. Pasul acesta a venit imediat după ce a rezervat hotelul. Totul începuse atunci când și-a făcut bagajele.",
+    "text": "Înainte de vacanță, Simona a început cu un singur lucru: și-a făcut bagajele. Apoi a rezervat hotelul, iar după aceea a schimbat bani. Abia la sfârșit a închiriat o mașină.",
     "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
     "optiuni": [
      "a închiriat o mașină",
@@ -4269,7 +4269,7 @@
     ]
    },
    "en": {
-    "text": "Before the holiday, Simona rented a car only after they exchanged money. That step came right after they booked the hotel. It had all started when they packed the bags.",
+    "text": "Before the holiday, Simona began with one thing: they packed the bags. Then they booked the hotel, and after that they exchanged money. Only at the end they rented a car.",
     "intrebare": "What did they do first, before everything else?",
     "optiuni": [
      "rented a car",
@@ -4286,7 +4286,7 @@
    "tip": "intelegere",
    "instanta": 2,
    "ro": {
-    "text": "Înainte de vacanță, Victor a închiriat o mașină abia după ce a schimbat bani. Pasul acesta a venit imediat după ce și-a făcut bagajele. Totul începuse atunci când a cumpărat biletele.",
+    "text": "Înainte de vacanță, Victor a început cu un singur lucru: a cumpărat biletele. Apoi și-a făcut bagajele, iar după aceea a schimbat bani. Abia la sfârșit a închiriat o mașină.",
     "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
     "optiuni": [
      "și-a făcut bagajele",
@@ -4296,7 +4296,7 @@
     ]
    },
    "en": {
-    "text": "Before the holiday, Victor rented a car only after they exchanged money. That step came right after they packed the bags. It had all started when they bought the tickets.",
+    "text": "Before the holiday, Victor began with one thing: they bought the tickets. Then they packed the bags, and after that they exchanged money. Only at the end they rented a car.",
     "intrebare": "What did they do first, before everything else?",
     "optiuni": [
      "packed the bags",
@@ -4340,7 +4340,7 @@
    "tip": "intelegere",
    "instanta": 4,
    "ro": {
-    "text": "Înainte de vacanță, Gabriel a închiriat o mașină abia după ce a rezervat hotelul. Pasul acesta a venit imediat după ce a schimbat bani. Totul începuse atunci când și-a făcut bagajele.",
+    "text": "Înainte de vacanță, Gabriel a rezervat hotelul după ce a schimbat bani. Cu mult înaintea acestor pași, și-a făcut bagajele. Ultimul lucru pe care l-a făcut a fost acesta: a închiriat o mașină.",
     "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
     "optiuni": [
      "a închiriat o mașină",
@@ -4350,7 +4350,7 @@
     ]
    },
    "en": {
-    "text": "Before the holiday, Gabriel rented a car only after they booked the hotel. That step came right after they exchanged money. It had all started when they packed the bags.",
+    "text": "Before the holiday, Gabriel booked the hotel after they exchanged money. Long before these steps, they packed the bags. The last thing they did was this: they rented a car.",
     "intrebare": "What did they do first, before everything else?",
     "optiuni": [
      "rented a car",
@@ -4367,7 +4367,7 @@
    "tip": "intelegere",
    "instanta": 5,
    "ro": {
-    "text": "Înainte de vacanță, Elena a cumpărat biletele abia după ce a rezervat hotelul. Pasul acesta a venit imediat după ce a schimbat bani. Totul începuse atunci când a închiriat o mașină.",
+    "text": "Înainte de vacanță, Elena a rezervat hotelul după ce a schimbat bani. Cu mult înaintea acestor pași, a închiriat o mașină. Ultimul lucru pe care l-a făcut a fost acesta: a cumpărat biletele.",
     "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
     "optiuni": [
      "a cumpărat biletele",
@@ -4377,7 +4377,7 @@
     ]
    },
    "en": {
-    "text": "Before the holiday, Elena bought the tickets only after they booked the hotel. That step came right after they exchanged money. It had all started when they rented a car.",
+    "text": "Before the holiday, Elena booked the hotel after they exchanged money. Long before these steps, they rented a car. The last thing they did was this: they bought the tickets.",
     "intrebare": "What did they do first, before everything else?",
     "optiuni": [
      "bought the tickets",
@@ -4394,7 +4394,7 @@
    "tip": "intelegere",
    "instanta": 6,
    "ro": {
-    "text": "Înainte de vacanță, Diana a schimbat bani abia după ce a cumpărat biletele. Pasul acesta a venit imediat după ce a închiriat o mașină. Totul începuse atunci când a rezervat hotelul.",
+    "text": "Înainte de vacanță, Diana a cumpărat biletele după ce a închiriat o mașină. Cu mult înaintea acestor pași, a rezervat hotelul. Ultimul lucru pe care l-a făcut a fost acesta: a schimbat bani.",
     "intrebare": "Ce a făcut mai întâi, înaintea tuturor celorlalte?",
     "optiuni": [
      "a închiriat o mașină",
@@ -4404,7 +4404,7 @@
     ]
    },
    "en": {
-    "text": "Before the holiday, Diana exchanged money only after they bought the tickets. That step came right after they rented a car. It had all started when they booked the hotel.",
+    "text": "Before the holiday, Diana bought the tickets after they rented a car. Long before these steps, they booked the hotel. The last thing they did was this: they exchanged money.",
     "intrebare": "What did they do first, before everything else?",
     "optiuni": [
      "rented a car",
@@ -4421,7 +4421,7 @@
    "tip": "intelegere",
    "instanta": 1,
    "ro": {
-    "text": "Ioana este sora lui Radu. Radu este căsătorit cu Sorina, iar împreună au un fiu, pe Vlad. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "text": "Sorina și Radu sunt căsătoriți și au un fiu, pe Vlad. Radu are o soră, pe Ioana. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
     "intrebare": "Cine este mătușa lui Vlad?",
     "optiuni": [
      "Ioana",
@@ -4431,7 +4431,7 @@
     ]
    },
    "en": {
-    "text": "Ioana is Radu's sister. Radu is married to Sorina, and together they have a son, Vlad. They all live in the same town and often meet for Sunday lunch.",
+    "text": "Sorina and Radu are married and have a son, Vlad. Radu has a sister, Ioana. They all live in the same town and often meet for Sunday lunch.",
     "intrebare": "Who is Vlad's aunt?",
     "optiuni": [
      "Ioana",
@@ -4448,7 +4448,7 @@
    "tip": "intelegere",
    "instanta": 2,
    "ro": {
-    "text": "Ana este sora lui Sorin. Sorin este căsătorit cu Diana, iar împreună au un fiu, pe Marius. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "text": "Diana și Sorin sunt căsătoriți și au un fiu, pe Marius. Sorin are o soră, pe Ana. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
     "intrebare": "Cine este mătușa lui Marius?",
     "optiuni": [
      "nimeni dintre ei",
@@ -4458,7 +4458,7 @@
     ]
    },
    "en": {
-    "text": "Ana is Sorin's sister. Sorin is married to Diana, and together they have a son, Marius. They all live in the same town and often meet for Sunday lunch.",
+    "text": "Diana and Sorin are married and have a son, Marius. Sorin has a sister, Ana. They all live in the same town and often meet for Sunday lunch.",
     "intrebare": "Who is Marius's aunt?",
     "optiuni": [
      "none of them",
@@ -4475,7 +4475,7 @@
    "tip": "intelegere",
    "instanta": 3,
    "ro": {
-    "text": "Monica este sora lui Mihai. Mihai este căsătorit cu Simona, iar împreună au un fiu, pe Andrei. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "text": "Simona și Mihai sunt căsătoriți și au un fiu, pe Andrei. Mihai are o soră, pe Monica. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
     "intrebare": "Cine este mătușa lui Andrei?",
     "optiuni": [
      "Simona",
@@ -4485,7 +4485,7 @@
     ]
    },
    "en": {
-    "text": "Monica is Mihai's sister. Mihai is married to Simona, and together they have a son, Andrei. They all live in the same town and often meet for Sunday lunch.",
+    "text": "Simona and Mihai are married and have a son, Andrei. Mihai has a sister, Monica. They all live in the same town and often meet for Sunday lunch.",
     "intrebare": "Who is Andrei's aunt?",
     "optiuni": [
      "Simona",
@@ -4529,7 +4529,7 @@
    "tip": "intelegere",
    "instanta": 5,
    "ro": {
-    "text": "Roxana este sora lui Marius. Marius este căsătorit cu Carmen, iar împreună au un fiu, pe Victor. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "text": "Carmen și Marius sunt căsătoriți și au un fiu, pe Victor. Marius are o soră, pe Roxana. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
     "intrebare": "Cine este mătușa lui Victor?",
     "optiuni": [
      "nimeni dintre ei",
@@ -4539,7 +4539,7 @@
     ]
    },
    "en": {
-    "text": "Roxana is Marius's sister. Marius is married to Carmen, and together they have a son, Victor. They all live in the same town and often meet for Sunday lunch.",
+    "text": "Carmen and Marius are married and have a son, Victor. Marius has a sister, Roxana. They all live in the same town and often meet for Sunday lunch.",
     "intrebare": "Who is Victor's aunt?",
     "optiuni": [
      "none of them",
@@ -4556,7 +4556,7 @@
    "tip": "intelegere",
    "instanta": 6,
    "ro": {
-    "text": "Simona este sora lui Emil. Emil este căsătorit cu Carmen, iar împreună au un fiu, pe Paul. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    "text": "Carmen și Emil sunt căsătoriți și au un fiu, pe Paul. Emil are o soră, pe Simona. Toți locuiesc în același oraș și se întâlnesc des la masa de duminică.",
     "intrebare": "Cine este mătușa lui Paul?",
     "optiuni": [
      "Carmen",
@@ -4566,7 +4566,7 @@
     ]
    },
    "en": {
-    "text": "Simona is Emil's sister. Emil is married to Carmen, and together they have a son, Paul. They all live in the same town and often meet for Sunday lunch.",
+    "text": "Carmen and Emil are married and have a son, Paul. Emil has a sister, Simona. They all live in the same town and often meet for Sunday lunch.",
     "intrebare": "Who is Paul's aunt?",
     "optiuni": [
      "Carmen",
@@ -4910,8 +4910,8 @@
     "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 21:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
     "intrebare": "Ce îi trebuie unui angajat care vrea să intre sâmbătă la ora 10:00 în clădire?",
     "optiuni": [
-     "o adeverință de la șeful de departament",
-     "nu are nevoie de nimic, ușa e deschisă",
+     "o adeverință semnată de șeful de departament și un act de identitate valabil",
+     "nimic, pentru că ușa principală rămâne deschisă toată ziua",
      "cheia de la paznic și semnătura în registru",
      "doar cardul de acces, între orele 8:00 și 21:00"
     ]
@@ -4920,8 +4920,8 @@
     "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 21:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
     "intrebare": "What does an employee need to enter the building on Saturday at 10:00?",
     "optiuni": [
-     "a certificate from the head of department",
-     "nothing, the door is open",
+     "a certificate signed by the head of department and a valid identity card",
+     "nothing, because the main door stays open all day",
      "the key from the guard and a signature in the register",
      "only the access card, between 8:00 and 21:00"
     ]
@@ -4937,9 +4937,9 @@
     "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 21:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
     "intrebare": "Ce îi trebuie unui angajat care vrea să intre vineri la ora 10:00 în clădire?",
     "optiuni": [
-     "o adeverință de la șeful de departament",
+     "o adeverință semnată de șeful de departament și un act de identitate valabil",
      "cheia de la paznic și semnătura în registru",
-     "nu are nevoie de nimic, ușa e deschisă",
+     "nimic, pentru că ușa principală rămâne deschisă toată ziua",
      "doar cardul de acces, între orele 8:00 și 21:00"
     ]
    },
@@ -4947,9 +4947,9 @@
     "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 21:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
     "intrebare": "What does an employee need to enter the building on Friday at 10:00?",
     "optiuni": [
-     "a certificate from the head of department",
+     "a certificate signed by the head of department and a valid identity card",
      "the key from the guard and a signature in the register",
-     "nothing, the door is open",
+     "nothing, because the main door stays open all day",
      "only the access card, between 8:00 and 21:00"
     ]
    },
@@ -4964,20 +4964,20 @@
     "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 19:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
     "intrebare": "Ce îi trebuie unui angajat care vrea să intre luni la ora 10:00 în clădire?",
     "optiuni": [
-     "o adeverință de la șeful de departament",
+     "o adeverință semnată de șeful de departament și un act de identitate valabil",
      "cheia de la paznic și semnătura în registru",
      "doar cardul de acces, între orele 8:00 și 19:00",
-     "nu are nevoie de nimic, ușa e deschisă"
+     "nimic, pentru că ușa principală rămâne deschisă toată ziua"
     ]
    },
    "en": {
     "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 19:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
     "intrebare": "What does an employee need to enter the building on Monday at 10:00?",
     "optiuni": [
-     "a certificate from the head of department",
+     "a certificate signed by the head of department and a valid identity card",
      "the key from the guard and a signature in the register",
      "only the access card, between 8:00 and 19:00",
-     "nothing, the door is open"
+     "nothing, because the main door stays open all day"
     ]
    },
    "corect": "C"
@@ -4991,8 +4991,8 @@
     "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 8:00 și 20:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
     "intrebare": "Ce îi trebuie unui angajat care vrea să intre sâmbătă la ora 10:00 în clădire?",
     "optiuni": [
-     "o adeverință de la șeful de departament",
-     "nu are nevoie de nimic, ușa e deschisă",
+     "o adeverință semnată de șeful de departament și un act de identitate valabil",
+     "nimic, pentru că ușa principală rămâne deschisă toată ziua",
      "doar cardul de acces, între orele 8:00 și 20:00",
      "cheia de la paznic și semnătura în registru"
     ]
@@ -5001,8 +5001,8 @@
     "text": "In the office building, from Monday to Friday you enter with your access card, between 8:00 and 20:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
     "intrebare": "What does an employee need to enter the building on Saturday at 10:00?",
     "optiuni": [
-     "a certificate from the head of department",
-     "nothing, the door is open",
+     "a certificate signed by the head of department and a valid identity card",
+     "nothing, because the main door stays open all day",
      "only the access card, between 8:00 and 20:00",
      "the key from the guard and a signature in the register"
     ]
@@ -5018,9 +5018,9 @@
     "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 7:00 și 20:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
     "intrebare": "Ce îi trebuie unui angajat care vrea să intre luni la ora 10:00 în clădire?",
     "optiuni": [
-     "nu are nevoie de nimic, ușa e deschisă",
+     "nimic, pentru că ușa principală rămâne deschisă toată ziua",
      "doar cardul de acces, între orele 7:00 și 20:00",
-     "o adeverință de la șeful de departament",
+     "o adeverință semnată de șeful de departament și un act de identitate valabil",
      "cheia de la paznic și semnătura în registru"
     ]
    },
@@ -5028,9 +5028,9 @@
     "text": "In the office building, from Monday to Friday you enter with your access card, between 7:00 and 20:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
     "intrebare": "What does an employee need to enter the building on Monday at 10:00?",
     "optiuni": [
-     "nothing, the door is open",
+     "nothing, because the main door stays open all day",
      "only the access card, between 7:00 and 20:00",
-     "a certificate from the head of department",
+     "a certificate signed by the head of department and a valid identity card",
      "the key from the guard and a signature in the register"
     ]
    },
@@ -5045,8 +5045,8 @@
     "text": "În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele 6:00 și 20:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu cheia primită de la paznic, după ce semnați în registru.",
     "intrebare": "Ce îi trebuie unui angajat care vrea să intre sâmbătă la ora 10:00 în clădire?",
     "optiuni": [
-     "o adeverință de la șeful de departament",
-     "nu are nevoie de nimic, ușa e deschisă",
+     "o adeverință semnată de șeful de departament și un act de identitate valabil",
+     "nimic, pentru că ușa principală rămâne deschisă toată ziua",
      "cheia de la paznic și semnătura în registru",
      "doar cardul de acces, între orele 6:00 și 20:00"
     ]
@@ -5055,8 +5055,8 @@
     "text": "In the office building, from Monday to Friday you enter with your access card, between 6:00 and 20:00. On Saturdays and Sundays, the main door stays locked and you can only enter through the back door, with the key from the security guard, after signing the register.",
     "intrebare": "What does an employee need to enter the building on Saturday at 10:00?",
     "optiuni": [
-     "a certificate from the head of department",
-     "nothing, the door is open",
+     "a certificate signed by the head of department and a valid identity card",
+     "nothing, because the main door stays open all day",
      "the key from the guard and a signature in the register",
      "only the access card, between 6:00 and 20:00"
     ]
@@ -5069,7 +5069,7 @@
    "tip": "intelegere",
    "instanta": 1,
    "ro": {
-    "text": "Anunț: trenul de 8:15 are o întârziere de 30 de minute. Inițial s-a crezut că de vină este o defecțiune la locomotivă, dar verificările au arătat că motivul real este un copac căzut pe șine. Ne cerem scuze pentru neplăcere.",
+    "text": "Anunț: trenul de 8:15 are o întârziere de 30 de minute. Motivul real este un copac căzut pe șine, nu o defecțiune la locomotivă, cum s-a anunțat greșit la început. Ne cerem scuze pentru neplăcere.",
     "intrebare": "Care este motivul real al întârzierii?",
     "optiuni": [
      "o defecțiune la locomotivă",
@@ -5079,7 +5079,7 @@
     ]
    },
    "en": {
-    "text": "Announcement: the 8:15 train is delayed by 30 minutes. At first, it was thought that the cause was a fault in the locomotive, but checks have shown that the real reason is a tree fallen on the tracks. We apologise for the inconvenience.",
+    "text": "Announcement: the 8:15 train is delayed by 30 minutes. The real reason is a tree fallen on the tracks, not a fault in the locomotive, as was wrongly announced at first. We apologise for the inconvenience.",
     "intrebare": "What is the real reason for the delay?",
     "optiuni": [
      "a fault in the locomotive",
@@ -5096,7 +5096,7 @@
    "tip": "intelegere",
    "instanta": 2,
    "ro": {
-    "text": "Anunț: trenul de 8:15 are o întârziere de 40 de minute. Inițial s-a crezut că de vină este o pană de curent în stație, dar verificările au arătat că motivul real este lucrări la linie. Ne cerem scuze pentru neplăcere.",
+    "text": "Anunț: trenul de 8:15 are o întârziere de 40 de minute. Motivul real este lucrări la linie, nu o pană de curent în stație, cum s-a anunțat greșit la început. Ne cerem scuze pentru neplăcere.",
     "intrebare": "Care este motivul real al întârzierii?",
     "optiuni": [
      "lucrări la linie",
@@ -5106,7 +5106,7 @@
     ]
    },
    "en": {
-    "text": "Announcement: the 8:15 train is delayed by 40 minutes. At first, it was thought that the cause was a power cut at the station, but checks have shown that the real reason is engineering works on the line. We apologise for the inconvenience.",
+    "text": "Announcement: the 8:15 train is delayed by 40 minutes. The real reason is engineering works on the line, not a power cut at the station, as was wrongly announced at first. We apologise for the inconvenience.",
     "intrebare": "What is the real reason for the delay?",
     "optiuni": [
      "engineering works on the line",
@@ -5123,7 +5123,7 @@
    "tip": "intelegere",
    "instanta": 3,
    "ro": {
-    "text": "Anunț: trenul de 8:15 are o întârziere de 10 de minute. Inițial s-a crezut că de vină este un copac căzut pe șine, dar verificările au arătat că motivul real este o defecțiune la locomotivă. Ne cerem scuze pentru neplăcere.",
+    "text": "Anunț: trenul de 8:15 are o întârziere de 10 minute. Motivul real este o defecțiune la locomotivă, nu un copac căzut pe șine, cum s-a anunțat greșit la început. Ne cerem scuze pentru neplăcere.",
     "intrebare": "Care este motivul real al întârzierii?",
     "optiuni": [
      "o pană de curent în stație",
@@ -5133,7 +5133,7 @@
     ]
    },
    "en": {
-    "text": "Announcement: the 8:15 train is delayed by 10 minutes. At first, it was thought that the cause was a tree fallen on the tracks, but checks have shown that the real reason is a fault in the locomotive. We apologise for the inconvenience.",
+    "text": "Announcement: the 8:15 train is delayed by 10 minutes. The real reason is a fault in the locomotive, not a tree fallen on the tracks, as was wrongly announced at first. We apologise for the inconvenience.",
     "intrebare": "What is the real reason for the delay?",
     "optiuni": [
      "a power cut at the station",
@@ -5204,7 +5204,7 @@
    "tip": "intelegere",
    "instanta": 6,
    "ro": {
-    "text": "Anunț: trenul de 8:15 are o întârziere de 35 de minute. Inițial s-a crezut că de vină este un copac căzut pe șine, dar verificările au arătat că motivul real este lucrări la linie. Ne cerem scuze pentru neplăcere.",
+    "text": "Anunț: trenul de 8:15 are o întârziere de 35 de minute. Motivul real este lucrări la linie, nu un copac căzut pe șine, cum s-a anunțat greșit la început. Ne cerem scuze pentru neplăcere.",
     "intrebare": "Care este motivul real al întârzierii?",
     "optiuni": [
      "un copac căzut pe șine",
@@ -5214,7 +5214,7 @@
     ]
    },
    "en": {
-    "text": "Announcement: the 8:15 train is delayed by 35 minutes. At first, it was thought that the cause was a tree fallen on the tracks, but checks have shown that the real reason is engineering works on the line. We apologise for the inconvenience.",
+    "text": "Announcement: the 8:15 train is delayed by 35 minutes. The real reason is engineering works on the line, not a tree fallen on the tracks, as was wrongly announced at first. We apologise for the inconvenience.",
     "intrebare": "What is the real reason for the delay?",
     "optiuni": [
      "a tree fallen on the tracks",
@@ -5565,7 +5565,7 @@
     ]
    },
    "en": {
-    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Vlad eats anything, Paul does not eat dairy, Andrei does not eat nuts, Alina does not eat gluten.",
+    "text": "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: Vlad eats anything, Paul does not eat dairy, Andrei does not eat walnuts, Alina does not eat gluten.",
     "intrebare": "Who can eat the cake?",
     "optiuni": [
      "Paul",
@@ -5592,7 +5592,7 @@
     ]
    },
    "en": {
-    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Simona does not eat gluten, Paul does not eat nuts, Lucian eats anything, Ioana does not eat dairy.",
+    "text": "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: Simona does not eat gluten, Paul does not eat walnuts, Lucian eats anything, Ioana does not eat dairy.",
     "intrebare": "Who can eat the cake?",
     "optiuni": [
      "Ioana",
@@ -5619,7 +5619,7 @@
     ]
    },
    "en": {
-    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Diana does not eat nuts, Raluca does not eat dairy, Sorina eats anything, Alina does not eat gluten.",
+    "text": "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: Diana does not eat walnuts, Raluca does not eat dairy, Sorina eats anything, Alina does not eat gluten.",
     "intrebare": "Who can eat the cake?",
     "optiuni": [
      "Sorina",
@@ -5646,7 +5646,7 @@
     ]
    },
    "en": {
-    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Raluca eats anything, Sorina does not eat nuts, Simona does not eat gluten, Andrei does not eat dairy.",
+    "text": "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: Raluca eats anything, Sorina does not eat walnuts, Simona does not eat gluten, Andrei does not eat dairy.",
     "intrebare": "Who can eat the cake?",
     "optiuni": [
      "Andrei",
@@ -5673,7 +5673,7 @@
     ]
    },
    "en": {
-    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Alina does not eat nuts, Andrei does not eat dairy, Florin does not eat gluten, Radu eats anything.",
+    "text": "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: Alina does not eat walnuts, Andrei does not eat dairy, Florin does not eat gluten, Radu eats anything.",
     "intrebare": "Who can eat the cake?",
     "optiuni": [
      "Florin",
@@ -5700,7 +5700,7 @@
     ]
    },
    "en": {
-    "text": "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: Daniela eats anything, Radu does not eat nuts, Alina does not eat dairy, Corina does not eat gluten.",
+    "text": "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: Daniela eats anything, Radu does not eat walnuts, Alina does not eat dairy, Corina does not eat gluten.",
     "intrebare": "Who can eat the cake?",
     "optiuni": [
      "Corina",

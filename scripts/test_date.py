@@ -136,12 +136,25 @@ class TestPlanuri(unittest.TestCase):
                 self.assertEqual(len(b["rulari"]), n)
                 self.assertEqual(len({r["id"] for r in b["rulari"]}), n)
 
-    def test_repetabilitate_perechi_consecutive(self):
-        for b in plan.construieste_toate()["repetabilitate"]["blocuri"]:
-            r = b["rulari"]
-            for i in range(0, len(r), 2):
-                self.assertEqual((r[i]["trecere"], r[i + 1]["trecere"]), (1, 2))
-                self.assertEqual((r[i]["sarcina"], r[i]["conditie"]), (r[i + 1]["sarcina"], r[i + 1]["conditie"]))
+    def test_repetabilitate_refoloseste_pilotul(self):
+        p = plan.construieste_toate()
+        seed_pilot = {r["sarcina"]: r["seed"] for r in p["pilot"]["blocuri"][0]["rulari"]}
+        for b in p["repetabilitate"]["blocuri"]:
+            self.assertEqual(len(b["rulari"]), plan.SARCINI_REPETABILITATE * len(C.CONDITII))
+            for r in b["rulari"]:
+                self.assertEqual(r["seed"], seed_pilot[r["sarcina"]])
+
+    def test_planurile_executate_nu_depind_de_excluderi(self):                          # Codex 8
+        inainte = plan.construieste_toate()
+        vechi = C.EXCLUSE_PRINCIPAL
+        try:
+            C.EXCLUSE_PRINCIPAL = ("G4-26B-A4B",)
+            dupa = plan.construieste_toate()
+        finally:
+            C.EXCLUSE_PRINCIPAL = vechi
+        for f in ("pilot", "repetabilitate", "minipilot"):
+            self.assertEqual(inainte[f], dupa[f])
+        self.assertEqual(len(dupa["principal"]["blocuri"]), len(C.MODELE) - 1)
 
 
 if __name__ == "__main__":

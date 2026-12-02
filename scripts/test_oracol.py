@@ -4,9 +4,12 @@ python -m unittest discover -s scripts -p "test_*.py"
 """
 from __future__ import annotations
 
+import subprocess
 import sys
+import unicodedata
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -26,14 +29,32 @@ class TestExtragere(unittest.TestCase):
         for t in ("Calculul dă 18 lei.\nRĂSPUNS: C", "RASPUNS: C", "răspuns: c", "**RĂSPUNS:** C",
                   "**RĂSPUNS: C**", "RĂSPUNS: (C)", "RĂSPUNS: C)", "RĂSPUNS: C.", "ANSWER: C",
                   "Answer: C", "RĂSPUNSUL: C", "RĂSPUNS:C", "RĂSPUNS : C", "RĂSPUNS: [C]",
-                  "RĂSPUNS: C) 18 lei", "RĂSPUNS： C"):
+                  "RĂSPUNS: C) 18 lei", "RĂSPUNS： C", "**RĂSPUNS**: C", "RĂSPUNS: c.", "RĂSPUNS: C, deoarece",
+                  unicodedata.normalize("NFD", "RĂSPUNS: C"), "__RĂSPUNS:__ C"):
             with self.subTest(t=t):
                 self.assertEqual(ev(t)["litera"], "C")
                 self.assertTrue(ev(t)["corect"])
 
-    def test_ultima_aparitie_decide(self):
+    def test_ultimul_marcaj_decide(self):                                              # Codex 6
         self.assertEqual(ev("Mă gândesc la RĂSPUNS: A, dar nu.\nRĂSPUNS: C")["litera"], "C")
         self.assertEqual(ev("RĂSPUNS: C\nDe fapt, RĂSPUNS: B")["litera"], "B")
+        # ultimul marcaj fara litera valida: fara format, chiar daca un marcaj anterior avea litera
+        self.assertEqual(ev("ANSWER: C\nANSWER: E")["categorie"], "fara_format")
+        self.assertEqual(ev("RĂSPUNS: C\nRĂSPUNS:")["categorie"], "fara_format")
+
+    def test_raspuns_multiplu(self):
+        for t in ("ANSWER: A/B", "RĂSPUNS: A sau B", "RĂSPUNS: C, D", "RĂSPUNS: A și C", "ANSWER: B or C"):
+            with self.subTest(t=t):
+                self.assertEqual(ev(t)["categorie"], "fara_format")
+
+    def test_marcajul_e_cuvant_separat(self):
+        for t in ("NONANSWER: C", "PRERĂSPUNS: C", "XANSWER: C"):
+            with self.subTest(t=t):
+                self.assertIsNone(ev(t)["litera"])
+
+    def test_minuscula_doar_la_final(self):
+        self.assertIsNone(ev("Răspuns: a doua variantă")["litera"])
+        self.assertEqual(ev("Răspuns: c")["litera"], "C")
 
     def test_fara_format(self):
         for t in ("Varianta corectă este C.", "C", "RĂSPUNS: E", "RĂSPUNS:", "", "RĂSPUNS: CD", "Răspunsul e C"):
@@ -116,18 +137,30 @@ class TestInterpretare(unittest.TestCase):
             lmstudio.interpreteaza(raspuns_v0(model_info={"quant": "Q8_0"}), "qwen3.5-4b", 1.0)
 
     def test_rationament(self):
-        cazuri = [raspuns_v0(choices=[{"message": {"content": "x", "reasoning_content": "gândesc"}}]),
-                  raspuns_v0(choices=[{"message": {"content": "<think>x</think>RĂSPUNS: A"}}]),
-                  raspuns_v0(usage={"completion_tokens_details": {"reasoning_tokens": 3}})]
+        cazuri = [raspuns_v0(choices=[{"message": {"content": "x", "reasoning_content": "gândesc"},
+                                       "finish_reason": "stop"}]),
+                  raspuns_v0(choices=[{"message": {"content": "<think>x</think>RĂSPUNS: A"}, "finish_reason": "stop"}]),
+                  raspuns_v0(usage={"prompt_tokens": 5, "completion_tokens": 3,
+                                    "completion_tokens_details": {"reasoning_tokens": 3}})]
         for r in cazuri:
             with self.subTest(r=r):
                 with self.assertRaises(lmstudio.EroareInfrastructura) as cm:
                     lmstudio.interpreteaza(r, "qwen3.5-4b", 1.0)
                 self.assertEqual(cm.exception.detalii["etapa"], "rationament")
 
-    def test_forma_gresita(self):
-        for r in ([], {"choices": []}, raspuns_v0(choices=[{"message": {"content": 3}}]),
-                  raspuns_v0(usage="x")):
+    def test_raspuns_gol_valid(self):
+        r = lmstudio.interpreteaza(raspuns_v0(choices=[{"message": {"content": ""}, "finish_reason": "stop"}]),
+                                   "qwen3.5-4b", 1.0)
+        self.assertEqual(r["raspuns"], "")
+
+    def test_forma_gresita(self):                                                       # Codex 5
+        for r in ([], {"choices": []}, raspuns_v0(choices=[{"message": {"content": 3}, "finish_reason": "stop"}]),
+                  raspuns_v0(usage="x"), raspuns_v0(choices=[{"message": {}, "finish_reason": "stop"}]),
+                  raspuns_v0(choices=[{"message": {"content": "x"}}]),
+                  raspuns_v0(choices=[{"message": {"content": "x"}, "finish_reason": "ciudat"}]),
+                  raspuns_v0(usage={}), raspuns_v0(usage={"prompt_tokens": 5}),
+                  raspuns_v0(usage={"prompt_tokens": 5, "completion_tokens": "3"}),
+                  raspuns_v0(choices=[{"message": {"content": "x", "reasoning_content": 3}, "finish_reason": "stop"}])):
             with self.subTest(r=r):
                 with self.assertRaises(lmstudio.EroareInfrastructura) as cm:
                     lmstudio.interpreteaza(r, "qwen3.5-4b", 1.0)
@@ -138,6 +171,18 @@ class TestInterpretare(unittest.TestCase):
         for camp in ("temperature", "top_p", "top_k", "min_p", "repeat_penalty", "seed", "max_tokens", "model"):
             self.assertIn(camp, p)
 
+    def test_lms_runtime_ls_potrivire_exacta(self):                                   # Codex 13
+        nume, ver = C.RUNTIME["name"], C.RUNTIME["version"]
+
+        def ruleaza(iesire, cod=0):
+            p = subprocess.CompletedProcess([], cod, iesire.encode(), b"")
+            with mock.patch("shutil.which", return_value="lms"), mock.patch("subprocess.run", return_value=p):
+                return lmstudio.lms_runtime_ls()["runtime_gasit"]
+        self.assertTrue(ruleaza(f"  {nume}   {ver}   (selected)\n"))
+        self.assertFalse(ruleaza(f"  {nume}   {ver}1\n"))
+        self.assertFalse(ruleaza(f"  {nume}-x   {ver}\n"))
+        self.assertFalse(ruleaza(f"  {nume}   {ver}\n", cod=1))
+
     def test_model_incarcat(self):
         v0 = {"data": [{"id": "m", "state": "loaded", "quantization": "Q4_K_M", "loaded_context_length": C.CONTEXT}]}
         self.assertEqual(lmstudio.verifica_model_incarcat("m", v0), [])
@@ -146,6 +191,8 @@ class TestInterpretare(unittest.TestCase):
         v0["data"][0]["loaded_context_length"] = C.CONTEXT
         v0["data"].append({"id": "n", "state": "loaded"})
         self.assertTrue(lmstudio.verifica_model_incarcat("m", v0))
+        self.assertTrue(lmstudio.verifica_model_incarcat("m", {"data": None}))
+        self.assertTrue(lmstudio.verifica_model_incarcat("m", None))
 
 
 if __name__ == "__main__":

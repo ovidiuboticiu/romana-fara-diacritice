@@ -1,12 +1,16 @@
-"""Teste: fluxul complet cu un model simulat, intr-o copie temporara a repo-ului (L09, L11, L15-L18, L24, L32).
+"""Teste: fluxul complet cu un model simulat, intr-o copie temporara a repo-ului (L09, L11, L15-L18, L24, L32 si
+corecturile auditului pre-execuție).
 
 Acopera: refuzul rularii principale inainte de pilot si de inghetare; pilotul cu sesiuni limitate, intrerupte si
-reluate; ultima linie incompleta in ambele jurnale; rezervarea unica (lansare dubla); erorile de infrastructura si
-reluarea lor; oprirea la doua erori la rand si la runtime schimbat; testul de repetabilitate; rapoartele pilotului;
-o corectura dupa pilot (pilotul ramane verificabil); mini-pilotul; inghetarea (cu antetul protocolului trecut la
-„inghetat”) si refuzul unei a doua inghetari; refuzul rularii principale cu alt mediu declarat, fara runtime-ul
-din protocol in `lms runtime ls` sau cu un fisier schimbat; rularea principala pe mai multe sesiuni; analiza unica;
-detectarea unui jurnal modificat.
+reluate; ultima linie incompleta in ambele jurnale; rezervarea unica (lansare dubla, inclusiv pentru generatoare);
+erorile de infrastructura si reluarea lor; oprirea la doua erori la rand si la runtime schimbat; raportul
+intermediar (fara fisier decizional); foaia de verificare manuala care nu se suprascrie; testul de repetabilitate
+(perechi atomice) si concluzia lui; refuzul inghetarii fara deciziile din pilot; o corectura dupa pilot (pilotul
+ramane verificabil); mini-pilotul si comparatia lui cu pilotul; inghetarea (antetul protocolului trecut la
+„inghetat”) si refuzul unei a doua inghetari; refuzul rularii principale cu alt mediu declarat, fara runtime-ul din
+protocol sau cu un fisier schimbat; rularea principala pe mai multe sesiuni; refuzul analizei cu manifestul
+regenerat; analiza unica, cu tagul Git verificat; detectarea unui jurnal modificat (evaluare, sablon, cuantizare);
+refuzul unui fisier decizional care nu mai corespunde jurnalului.
 
 Pentru viteza, copia de test foloseste 2 modele si o singura instanta pe sablon in setul principal.
 """
@@ -17,6 +21,7 @@ import hashlib
 import io
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -31,6 +36,7 @@ import construieste_date as CD  # noqa: E402
 import ingheata  # noqa: E402
 import lmstudio  # noqa: E402
 import plan  # noqa: E402
+import porti  # noqa: E402
 import prompturi as P  # noqa: E402
 import raport_pilot  # noqa: E402
 import ruleaza  # noqa: E402
@@ -111,9 +117,20 @@ def sesiune(faza, model=None, max_rulari=None, intrare=lambda _: "", runtime_ls=
                                        intrare=intrare, runtime_ls=runtime_ls)
 
 
-def tacut(f, *a):
+def tacut(f, *a, **k):
     with contextlib.redirect_stdout(io.StringIO()):
-        return f(*a)
+        return f(*a, **k)
+
+
+def raport(faza):
+    sys.argv = ["raport_pilot.py", "--faza", faza]
+    return tacut(raport_pilot.main)
+
+
+def git(radacina, *args):
+    return subprocess.run(["git", "-C", str(radacina), "-c", "user.name=Test", "-c", "user.email=t@t",
+                           "-c", "commit.gpgsign=false", "-c", "tag.gpgsign=false", *args],
+                          capture_output=True, check=True)
 
 
 class TestFlux(unittest.TestCase):
@@ -139,16 +156,25 @@ class TestFlux(unittest.TestCase):
         CD.INSTANTE_PRINCIPAL = INSTANTE_REALE
         shutil.rmtree(self.tmp, ignore_errors=True)
 
+    def pilot_si_repetabilitate(self):
+        self.assertEqual(sesiune("pilot"), 0)
+        self.assertEqual(raport("pilot"), 0)
+        self.assertEqual(sesiune("repetabilitate"), 0)
+        self.assertEqual(raport("repetabilitate"), 0)
+
     def test_flux_complet(self):
         # 1. Rularea principala inainte de pilot si de inghetare: refuzata, fara niciun apel.
         m = ModelSimulat()
         self.assertEqual(sesiune("principal", model=m), 2)
         self.assertEqual(m.n, 0)
 
-        # 2. Pilot: sesiune limitata, apoi intrerupta cu Ctrl+C.
+        # 2. Pilot: sesiune limitata; raportul pe jurnal incomplet e intermediar, fara fisier decizional.
         self.assertEqual(sesiune("pilot", max_rulari=20), 0)
+        self.assertEqual(raport("pilot"), 0)
+        self.assertFalse((C.REZULTATE / "pilot" / "reper.json").exists())
+        self.assertIn("INTERMEDIAR", (C.REZULTATE / "pilot" / "raport_pilot.md").read_text(encoding="utf-8"))
+        # Sesiune intrerupta cu Ctrl+C; oprire brusca: ultimele linii incomplete se muta in .fragment.
         self.assertEqual(sesiune("pilot", model=ModelSimulat(intrerupe_la=10)), 0)
-        # Oprire brusca: ultimele linii incomplete in ambele jurnale se muta in .fragment.
         with C.cale_rulari("pilot").open("ab") as f:
             f.write(b'{"id_rulare": "trunchiat')
         with C.cale_sesiuni().open("ab") as f:
@@ -159,7 +185,8 @@ class TestFlux(unittest.TestCase):
         m = ModelSimulat()
         self.assertEqual(sesiune("pilot", model=m), 2)
         self.assertEqual(m.n, 0)
-        self.assertEqual(tacut(analiza.main), 2)
+        self.assertEqual(tacut(analiza.main, verifica_tag=False), 2)
+        self.assertEqual(tacut(plan.main), 2)                                   # Codex 12
         lacat.unlink()
         # Doua erori de infrastructura la rand: sesiunea se opreste cu codul 3.
         self.assertEqual(sesiune("pilot", model=ModelSimulat(erori_la={3, 4})), 3)
@@ -172,38 +199,57 @@ class TestFlux(unittest.TestCase):
         self.assertEqual(sum(1 for v in st.values() if v == "invalida_definitiv"), 0)
         ok, probleme, _ = verifica.integritate("pilot")
         self.assertTrue(ok, probleme)
-        incercari2 = [x for x in C.citeste_jsonl(C.cale_rulari("pilot")) if x["incercare"] == 2]
-        self.assertEqual(len(incercari2), 3)
+        self.assertEqual(len([x for x in C.citeste_jsonl(C.cale_rulari("pilot")) if x["incercare"] == 2]), 3)
 
-        # 3. Repetabilitatea si rapoartele pilotului.
-        self.assertEqual(sesiune("repetabilitate"), 0)
-        for faza in ("pilot", "repetabilitate"):
-            sys.argv = ["raport_pilot.py", "--faza", faza]
-            self.assertEqual(tacut(raport_pilot.main), 0)
+        # 3. Raportul pilotului (complet) si foaia de verificare manuala, care nu se suprascrie.
+        self.assertEqual(raport("pilot"), 0)
         reper = C.citeste_json(C.REZULTATE / "pilot" / "reper.json")
+        self.assertTrue(reper["complet"])
         self.assertGreaterEqual(reper["max_tokens_recomandat"], lmstudio.MAX_TOKENS)
-        rep = C.citeste_json(C.REZULTATE / "repetabilitate" / "repetabilitate.json")
-        self.assertEqual(rep["concluzie"], "identice")
-        self.assertTrue((C.REZULTATE / "pilot" / "verdicte_pilot.csv").exists())
+        foaie = C.REZULTATE / "pilot" / "verificare_manuala_pilot.csv"
+        foaie.write_text(foaie.read_text(encoding="utf-8-sig") + "adnotare,,da,\n", encoding="utf-8")
+        self.assertEqual(raport("pilot"), 0)
+        self.assertIn("adnotare", foaie.read_text(encoding="utf-8"))
+        # Inghetarea e refuzata fara testul de repetabilitate.
+        self.assertEqual(tacut(ingheata.main), 2)
 
-        # 4. Corectura unica dupa pilot (un fisier de cod se schimba): pilotul ramane verificabil.
+        # 4. Repetabilitatea: o intrerupere nu lasa perechi incomplete; concluzia pe toate cererile planificate.
+        self.assertEqual(sesiune("repetabilitate", model=ModelSimulat(intrerupe_la=4)), 0)
+        self.assertEqual(raport("repetabilitate"), 0)
+        self.assertFalse((C.REZULTATE / "repetabilitate" / "repetabilitate.json").exists())
+        self.assertEqual(sesiune("repetabilitate"), 0)
+        self.assertEqual(raport("repetabilitate"), 0)
+        rep = C.citeste_json(C.REZULTATE / "repetabilitate" / "repetabilitate.json")
+        self.assertEqual(rep["concluzie"], "o rulare")
+        self.assertEqual(rep["cereri_planificate"], 2 * plan.SARCINI_REPETABILITATE * len(C.CONDITII))
+        for x in C.citeste_jsonl(C.cale_rulari("repetabilitate")):
+            if x["stare"] == "VALIDA":
+                self.assertIn("r1", x["rezultat"])
+                self.assertIn("r2", x["rezultat"])
+
+        # 5. Corectura unica dupa pilot (un fisier de cod se schimba): pilotul ramane verificabil.
         p = C.SCRIPTS / "prompturi.py"
         p.write_text(p.read_text(encoding="utf-8") + "\n# corectura dupa pilot\n", encoding="utf-8")
         ok, probleme, _ = verifica.integritate("pilot")
         self.assertTrue(ok, probleme)
-        # Mini-pilotul ruleaza si are raport.
+        # Mini-pilotul ruleaza; raportul lui compara cu pilotul.
         self.assertEqual(sesiune("minipilot"), 0)
-        sys.argv = ["raport_pilot.py", "--faza", "minipilot"]
-        self.assertEqual(tacut(raport_pilot.main), 0)
+        self.assertEqual(raport("minipilot"), 0)
+        self.assertIn("Diferențele față de pilot",
+                      (C.REZULTATE / "minipilot" / "raport_minipilot.md").read_text(encoding="utf-8"))
 
-        # 5. Fara inghetare, rularea principala e refuzata. Inghetarea: antetul trece la „inghetat”.
+        # 6. Fara inghetare, rularea principala e refuzata. Inghetarea: antetul trece la „inghetat”.
         self.assertEqual(sesiune("principal"), 2)
-        self.assertEqual(tacut(ingheata.ingheata), 0)
+        self.assertEqual(tacut(ingheata.main), 0)
         self.assertIn("**Stare:** înghețat", (self.tmp / "PROTOCOL.md").read_text(encoding="utf-8"))
         self.assertEqual(verifica.verifica_sums(), [])
-        self.assertEqual(tacut(ingheata.ingheata), 2)                  # a doua inghetare: refuzata
+        self.assertEqual(tacut(ingheata.main), 2)                       # a doua inghetare: refuzata
+        git(self.tmp, "init", "-q")
+        git(self.tmp, "add", "-A")
+        git(self.tmp, "commit", "-q", "-m", "inghetare")
+        git(self.tmp, "tag", porti.TAG)
 
-        # 6. Refuzuri la pornirea rularii principale.
+        # 7. Refuzuri la pornirea rularii principale.
         m = ModelSimulat()
         self.assertEqual(sesiune("principal", model=m, intrare=lambda q: "4" if "Thread" in q else ""), 2)
         self.assertEqual(sesiune("principal", model=m, runtime_ls=runtime_lipsa), 2)
@@ -214,7 +260,7 @@ class TestFlux(unittest.TestCase):
         self.assertEqual(m.n, 0)
         p.write_bytes(original)
 
-        # 7. Rularea principala: runtime schimbat in timpul sesiunii -> oprire imediata (L32), apoi reluare.
+        # 8. Rularea principala: runtime schimbat in timpul sesiunii -> oprire imediata (L32), apoi reluare.
         self.assertEqual(sesiune("principal", model=ModelSimulat(runtime_schimbat_la=15)), 3)
         rulari = C.citeste_jsonl(C.cale_rulari("principal"))
         self.assertEqual(rulari[-1]["stare"], "INVALIDA")
@@ -223,12 +269,24 @@ class TestFlux(unittest.TestCase):
         self.assertEqual(sesiune("principal"), 0)
         self.assertTrue(verifica.plan_incheiat(verifica.stare_plan("principal")))
 
-        # 8. Analiza: o singura data.
+        # 9. Manifest regenerat dupa rulare (alt cod statistic): analiza refuza (Codex 3).
+        st_py = C.SCRIPTS / "statistica.py"
+        st_orig, sums_orig = st_py.read_bytes(), C.SUMS.read_bytes()
+        st_py.write_bytes(st_orig + b"\n")
+        C.scrie_atomic(C.SUMS, verifica.text_manifest())
+        self.assertEqual(tacut(analiza.main, verifica_tag=False), 2)
+        self.assertEqual(tacut(analiza.main), 2)
+        st_py.write_bytes(st_orig)
+        C.SUMS.write_bytes(sums_orig)
+
+        # 10. Analiza: o singura data, cu tagul verificat.
         self.assertEqual(tacut(analiza.main), 0)
         rez = C.citeste_json(C.REZULTATE / "principal" / "rezultate.json")
         self.assertIn("A-B", rez["comparatii"])
         self.assertIn("A-C", rez["comparatii"])
+        self.assertTrue(rez["bootstrap"]["stratificat"])
         self.assertTrue((C.REZULTATE / "principal" / "esantion_validare.csv").exists())
+        self.assertTrue((C.REZULTATE / "principal" / "analiza_incheiata.json").exists())
         self.assertEqual(tacut(analiza.main), 2)
         # Dupa analiza, rularea principala nu mai continua.
         self.assertEqual(sesiune("principal"), 2)
@@ -236,18 +294,33 @@ class TestFlux(unittest.TestCase):
     def test_jurnal_modificat_detectat(self):
         self.assertEqual(sesiune("pilot"), 0)
         p = C.cale_rulari("pilot")
-        linii = p.read_text(encoding="utf-8").splitlines()
-        x = json.loads(linii[0])
-        if x["stare"] == "VALIDA":
-            x["evaluare"]["corect"] = not x["evaluare"]["corect"]
-        else:
-            x["sha256_prompt"] = "0" * 64
-        linii[0] = json.dumps(x, ensure_ascii=False)
-        p.write_text("\n".join(linii) + "\n", encoding="utf-8")
-        ok, probleme, _ = verifica.integritate("pilot")
-        self.assertFalse(ok)
-        # jurnalul nu mai coincide cu ce s-a consemnat la inchiderea sesiunii
-        self.assertTrue(verifica.verifica_checkpoint("pilot", exact=True))
+        original = p.read_text(encoding="utf-8").splitlines()
+        k = next(i for i, l in enumerate(original) if json.loads(l)["stare"] == "VALIDA")
+        for schimbare in ("evaluare", "sablon", "cuantizare"):
+            with self.subTest(schimbare=schimbare):
+                x = json.loads(original[k])
+                if schimbare == "evaluare":
+                    x["evaluare"]["corect"] = not x["evaluare"]["corect"]
+                elif schimbare == "sablon":                                    # Codex 4
+                    x["sablon"] = "XX"
+                else:
+                    x["rezultat"]["model_info"]["quant"] = "Q8_0"
+                linii = list(original)
+                linii[k] = json.dumps(x, ensure_ascii=False)
+                p.write_text("\n".join(linii) + "\n", encoding="utf-8")
+                ok, probleme, _ = verifica.integritate("pilot")
+                self.assertFalse(ok)
+                self.assertTrue(verifica.verifica_checkpoint("pilot", exact=True))
+        p.write_text("\n".join(original) + "\n", encoding="utf-8")
+
+    def test_decizie_veche_refuzata(self):
+        """Un fisier decizional care nu mai corespunde jurnalului nu e acceptat (Codex 2)."""
+        self.pilot_si_repetabilitate()
+        self.assertEqual(porti.decizii_pilot(), [])
+        reper = C.citeste_json(C.REZULTATE / "pilot" / "reper.json")
+        reper["sha256_rulari"]["pilot"] = "0" * 64
+        C.scrie_json(C.REZULTATE / "pilot" / "reper.json", reper)
+        self.assertTrue(porti.decizii_pilot())
 
 
 if __name__ == "__main__":

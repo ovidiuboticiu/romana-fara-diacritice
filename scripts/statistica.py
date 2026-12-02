@@ -1,8 +1,13 @@
 """Statistica comuna analizei, simularii si raportului pilotului (PROTOCOL 5, 6).
 
-Unitatea de bootstrap este SABLONUL (36 in setul principal): sarcinile aceluiasi sablon seamana intre ele, deci nu
-sunt observatii independente. Un esantion bootstrap trage sabloane cu inlocuire si pastreaza toate sarcinile lor,
-pentru toate modelele deodata (corelatia dintre modele pe aceeasi sarcina se pastreaza).
+Unitatea de bootstrap este SABLONUL: sarcinile aceluiasi sablon seamana intre ele, deci nu sunt observatii
+independente. Bootstrapul este STRATIFICAT pe tipul de sarcina: fiecare replica trage, cu inlocuire, cate atatea
+sabloane din fiecare tip cate are tipul in plan (12/12/12), deci ponderea tipurilor ramane cea din design. Un sablon
+tras isi pastreaza toate sarcinile, pentru toate modelele deodata (corelatia dintre modele se pastreaza).
+
+Cadrul (modelele si sabloanele) vine din plan, nu din datele valide: un model fara nicio pereche nu dispare din
+medie, ci face estimarea comuna NEESTIMABILA (None). O replica bootstrap in care un model nu are nicio pereche
+este si ea neestimabila; numarul lor se raporteaza.
 """
 from __future__ import annotations
 
@@ -19,33 +24,46 @@ def diferente_pe_sablon(perechi: dict) -> dict:
     return {m: {t: (sum(x - y for x, y in v), len(v)) for t, v in pe_t.items()} for m, pe_t in perechi.items()}
 
 
-def estimare(agregat: dict, sabloane: list) -> tuple[float | None, dict]:
-    """Diferenta medie (pp) pe fiecare model si media lor neponderata pe modele (verdictul comun)."""
+def estimare(agregat: dict, modele: list, sabloane: list) -> tuple[float | None, dict]:
+    """Diferenta (pp) pe fiecare model din cadru si media lor neponderata. Media este None daca vreun model din
+    cadru nu are nicio pereche in sabloanele date."""
     pe_model = {}
-    for m, pe_t in agregat.items():
+    for m in modele:
+        pe_t = agregat.get(m, {})
         d = sum(pe_t[t][0] for t in sabloane if t in pe_t)
         n = sum(pe_t[t][1] for t in sabloane if t in pe_t)
         pe_model[m] = 100.0 * d / n if n else None
-    vals = [v for v in pe_model.values() if v is not None]
-    return (sum(vals) / len(vals) if vals else None), pe_model
+    if not modele or any(v is None for v in pe_model.values()):
+        return None, pe_model
+    return sum(pe_model.values()) / len(pe_model), pe_model
 
 
-def bootstrap(agregat: dict, b: int = B_BOOTSTRAP, seed: int = SEED_BOOTSTRAP) -> dict:
-    """Intervale percentile 95% pentru media pe modele si pentru fiecare model."""
-    sabloane = sorted({t for pe_t in agregat.values() for t in pe_t})
+def bootstrap(agregat: dict, modele: list, straturi: dict[str, list], b: int = B_BOOTSTRAP,
+              seed: int = SEED_BOOTSTRAP) -> dict:
+    """straturi[tip] = sabloanele planificate ale tipului. Intervale percentile 95% pentru media pe modele si
+    pentru fiecare model; numarul de replici neestimabile."""
+    toate = [t for tip in sorted(straturi) for t in sorted(straturi[tip])]
     rng = random.Random(seed)
-    comun, pe_model = [], {m: [] for m in agregat}
+    comun, pe_model = [], {m: [] for m in modele}
+    neestimabile, neestimabile_model = 0, {m: 0 for m in modele}
     for _ in range(b):
-        es = [rng.choice(sabloane) for _ in sabloane]
-        c, pm = estimare(agregat, es)
-        if c is not None:
+        es = [rng.choice(sorted(straturi[tip])) for tip in sorted(straturi) for _ in straturi[tip]]
+        c, pm = estimare(agregat, modele, es)
+        if c is None:
+            neestimabile += 1
+        else:
             comun.append(c)
         for m, v in pm.items():
-            if v is not None:
+            if v is None:
+                neestimabile_model[m] += 1
+            else:
                 pe_model[m].append(v)
-    est, est_m = estimare(agregat, sabloane)
-    return {"estimare": est, "ic95": percentile(comun),
-            "pe_model": {m: {"estimare": est_m[m], "ic95": percentile(pe_model[m])} for m in agregat}}
+    est, est_m = estimare(agregat, modele, toate)
+    # Daca estimarea pe datele reale exista, dar unele replici nu, intervalul se raporteaza ca atare (rar).
+    return {"estimare": est, "ic95": percentile(comun) if est is not None else None,
+            "replici_neestimabile": neestimabile,
+            "pe_model": {m: {"estimare": est_m[m], "ic95": percentile(pe_model[m]) if est_m[m] is not None else None,
+                             "replici_neestimabile": neestimabile_model[m]} for m in modele}}
 
 
 def percentile(xs: list[float]) -> list[float] | None:
@@ -58,9 +76,9 @@ def percentile(xs: list[float]) -> list[float] | None:
 
 
 def verdict(est: float | None, ic: list[float] | None, prag: float = PRAG_PP) -> str:
-    """Regulile de verdict, in ordinea aplicarii (PROTOCOL 6.2). Simetrice."""
+    """Regulile de verdict, in ordinea aplicarii (PROTOCOL 6.2). Simetrice; limite stricte; valori nerotunjite."""
     if est is None or ic is None:
-        return "fara date"
+        return "neestimabil"
     lo, hi = ic
     if lo > -prag and hi < prag:
         return "practic echivalente"

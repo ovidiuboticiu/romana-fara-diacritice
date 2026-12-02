@@ -115,8 +115,8 @@ def c03_sosire(r):
     intarziere = r.randint(2, 9) * 5
     sosire = plecare + durata + intarziere
     v, c = variante_numerice(sosire, [plecare + durata, sosire + 60, plecare + durata - intarziere], r, 5)
-    return _s(f"Trenul pleacă din gară la ora {hm(plecare)}. Drumul durează în mod normal {durata} de minute, "
-              f"dar astăzi trenul are o întârziere de {intarziere} de minute pe parcurs.",
+    return _s(f"Trenul pleacă din gară la ora {hm(plecare)}. Drumul durează în mod normal {durata} {de(durata)}minute, "
+              f"dar astăzi trenul are o întârziere de {intarziere} {de(intarziere)}minute pe parcurs.",
               "La ce oră ajunge trenul astăzi?", [hm(x) for x in v],
               f"The train leaves the station at {hm(plecare)}. The journey normally takes {durata} minutes, "
               f"but today the train is delayed by {intarziere} minutes on the way.",
@@ -158,7 +158,7 @@ def c06_rate(r):
     rata = r.randint(10, 60) * 10
     avans = r.randint(2, 8) * 50
     pret = avans + k * rata
-    v, c = variante_numerice(rata, [pret // k, (pret + avans) // k, rata + avans // k], r, 10)
+    v, c = variante_numerice(rata, [pret // k, (avans // k) // 10 * 10 or 20, rata + avans // k], r, 10)
     return _s(f"O mașină de spălat costă {lei(pret)}. Cumpărătorul plătește un avans de {lei(avans)}, iar "
               f"restul îl achită în {k} rate lunare egale, fără dobândă.",
               "Cât este o rată lunară?", [lei(x) for x in v],
@@ -202,7 +202,7 @@ def c09_varste(r):
     mama = fiica * mult
     ani = r.randint(2, 8)
     rez = mama + ani
-    v, c = variante_numerice(rez, [mama, fiica + ani, mama - ani, rez + mult], r)
+    v, c = variante_numerice(rez, [mama, mama + 2 * ani, fiica + ani], r)
     return _s(f"Fiica are acum {fiica} ani, iar mama ei are de {mult} ori vârsta fiicei. Amândouă își serbează "
               f"ziua de naștere în aceeași lună.",
               f"Câți ani va avea mama peste {ani} ani?", [f"{x} {de(x)}ani" for x in v],
@@ -218,8 +218,7 @@ def c10_ore(r):
     sfarsit = inceput + ore * 60 + pauza
     zile = r.choice([4, 5])
     rez = ore * zile
-    v, c = variante_numerice(rez, [(ore + pauza // 60 or 1) * zile if pauza == 60 else ore * zile + zile // 2,
-                                   ore * 5 if zile == 4 else ore * 4, rez + zile], r)
+    v, c = variante_numerice(rez, [(ore + 1) * zile, (ore - 1) * zile, ore * 5 if zile == 4 else ore * 4], r)
     n = nume(r, 1)[0]
     return _s(f"{n} lucrează {zile} zile pe săptămână, de la ora {hm(inceput)} până la ora "
               f"{hm(sfarsit)}. În fiecare zi are o pauză de masă de {pauza} de minute, care nu se plătește.",
@@ -308,14 +307,23 @@ def e02_apartament(r):
     opt = [str(etaj), str(camere), str(etaj + 1 if etaj + 1 != camere else etaj + 2), str(mp // 10)]
     if len(set(opt)) < 4:
         opt = [str(etaj), str(camere), str(10), str(11)]
-    return _s(f"Vând apartament cu {camere} camere, {mp} de metri pătrați, la etajul {etaj} dintr-un bloc "
+    if r.random() < 0.5:        # C10: etajul apare cand inaintea, cand dupa numarul de camere
+        ro = (f"Vând apartament cu {camere} camere, {mp} de metri pătrați, la etajul {etaj} dintr-un bloc "
               f"construit în {an}. Bucătăria și baia au fost renovate în {an_rel}. Prețul este negociabil, iar "
-              f"vizionările se fac după-amiaza.",
-              "La ce etaj se află apartamentul?", opt,
-              f"Flat for sale: {camere} rooms, {mp} square metres, on floor {etaj} of a block built in {an}. "
+              f"vizionările se fac după-amiaza.")
+        en = (f"Flat for sale: {camere} rooms, {mp} square metres, on floor {etaj} of a block built in {an}. "
               f"The kitchen and the bathroom were renovated in {an_rel}. The price is negotiable, and "
-              f"viewings are in the afternoon.",
-              "On which floor is the flat?", opt, 0)
+              f"viewings are in the afternoon.")
+    else:
+        ro = (f"Vând apartament la etajul {etaj}, într-un bloc construit în {an}: {camere} camere, {mp} de metri "
+              f"pătrați. Bucătăria și baia au fost renovate în {an_rel}. Prețul este negociabil, iar vizionările "
+              f"se fac după-amiaza.")
+        en = (f"Flat for sale on floor {etaj}, in a block built in {an}: {camere} rooms, {mp} square metres. "
+              f"The kitchen and the bathroom were renovated in {an_rel}. The price is negotiable, and viewings "
+              f"are in the afternoon.")
+    return _s(ro,
+              "La ce etaj se află apartamentul?", opt,
+              en, "On which floor is the flat?", opt, 0)
 
 
 def e03_sedinta(r):
@@ -326,13 +334,22 @@ def e03_sedinta(r):
     alt2 = r.choice([z for z in range(5) if z not in (z_vechi, z_nou, alt)])
     opt_ro = [ZILE_RO[z_nou], ZILE_RO[z_vechi], ZILE_RO[alt], ZILE_RO[alt2]]
     opt_en = [ZILE_EN[z_nou], ZILE_EN[z_vechi], ZILE_EN[alt], ZILE_EN[alt2]]
-    return _s(f"Bună ziua, ședința de echipă programată {ZILE_RO[z_vechi]} în sala {s_veche} se mută "
-              f"{ZILE_RO[z_nou]}, la aceeași oră, {ora}:00, dar în sala {s_noua}, pentru că sala obișnuită "
-              f"e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+    if r.random() < 0.5:        # C10: ziua noua apare cand la final, cand la inceput
+        return _s(f"Bună ziua, ședința de echipă programată {ZILE_RO[z_vechi]} în sala {s_veche} se mută "
+                  f"{ZILE_RO[z_nou]}, la aceeași oră, {ora}:00, dar în sala {s_noua}, pentru că sala obișnuită "
+                  f"e ocupată. Vă rog să aduceți rapoartele lunare. Mulțumesc!",
+                  "În ce zi are loc ședința?", opt_ro,
+                  f"Hello, the team meeting scheduled for {ZILE_EN[z_vechi]} in room {s_veche} is moving to "
+                  f"{ZILE_EN[z_nou]}, at the same time, {ora}:00, but in room {s_noua}, because the usual room is "
+                  f"taken. Please bring the monthly reports. Thank you!",
+                  "On which day does the meeting take place?", opt_en, 0)
+    return _s(f"Bună ziua, ședința de echipă va avea loc {ZILE_RO[z_nou]}, în sala {s_noua}, la ora {ora}:00. "
+              f"Inițial fusese programată {ZILE_RO[z_vechi]}, în sala {s_veche}, dar acea sală e ocupată. "
+              f"Vă rog să aduceți rapoartele lunare. Mulțumesc!",
               "În ce zi are loc ședința?", opt_ro,
-              f"Hello, the team meeting scheduled for {ZILE_EN[z_vechi]} in room {s_veche} is moving to "
-              f"{ZILE_EN[z_nou]}, at the same time, {ora}:00, but in room {s_noua}, because the usual room is "
-              f"taken. Please bring the monthly reports. Thank you!",
+              f"Hello, the team meeting will take place on {ZILE_EN[z_nou]}, in room {s_noua}, at {ora}:00. "
+              f"It had first been scheduled for {ZILE_EN[z_vechi]}, in room {s_veche}, but that room is taken. "
+              f"Please bring the monthly reports. Thank you!",
               "On which day does the meeting take place?", opt_en, 0)
 
 
@@ -421,14 +438,19 @@ def e08_piscina(r):
     opt_en = [f"{minute} minutes", f"{pauza} minutes", f"{minute + 30} minutes", f"{varsta * 10} minutes"]
     if len(set(opt)) < 4:
         opt[3], opt_en[3] = "180 de minute", "180 minutes"
+    pauza_ro = f"La fiecare oră se face o pauză de curățenie de {pauza} {de(pauza)}minute."
+    pauza_en = f"Every hour there is a cleaning break of {pauza} minutes."
+    limita_ro = f"Un abonament de o zi permite cel mult {minute} {de(minute)}minute în apă."
+    limita_en = f"A one-day pass allows at most {minute} minutes in the water."
+    if r.random() < 0.5:        # C10: limita apare cand inaintea, cand dupa pauza
+        p_ro, p_en = f"{limita_ro} {pauza_ro}", f"{limita_en} {pauza_en}"
+    else:
+        p_ro, p_en = f"{pauza_ro} {limita_ro}", f"{pauza_en} {limita_en}"
     return _s(f"Regulamentul piscinei: copiii sub {varsta} ani intră doar însoțiți de un adult. Bazinul mare are "
-              f"{adancime} metri adâncime. Un abonament de o zi permite cel mult {minute} de minute în apă, "
-              f"iar la fiecare oră se face o pauză de curățenie de {pauza} de minute. Înotul fără cască "
-              f"este interzis.",
+              f"{adancime} metri adâncime. {p_ro} Înotul fără cască este interzis.",
               "Cât timp poate sta cel mult în apă un client cu abonament de o zi?", opt,
               f"Pool rules: children under {varsta} may enter only with an adult. The big pool is {adancime} "
-              f"metres deep. A one-day pass allows at most {minute} minutes in the water, and every hour there "
-              f"is a {pauza}-minute cleaning break. Swimming without a cap is forbidden.",
+              f"metres deep. {p_en} Swimming without a cap is forbidden.",
               "What is the longest time a client with a one-day pass may spend in the water?", opt_en, 0)
 
 
@@ -517,17 +539,22 @@ def e13_farmacie(r):
 def e14_bagaje(r):
     kg_cala, kg_mana, cm = r.choice([20, 23, 32]), r.choice([7, 8, 10]), r.choice([40, 55])
     taxa = r.randint(4, 9) * 10
-    opt = [f"{kg_mana} kilograme", f"{kg_cala} de kilograme", f"{cm} de kilograme", f"{taxa} de kilograme"]
-    opt_en = [f"{kg_mana} kilograms", f"{kg_cala} kilograms", f"{cm} kilograms", f"{taxa} kilograms"]
-    if len(set(opt)) < 4:
-        opt[3], opt_en[3] = "15 kilograme", "15 kilograms"
-    return _s(f"Condițiile companiei aeriene: bagajul de cală poate avea cel mult {kg_cala} de kilograme. "
-              f"Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult {cm} de centimetri lungime și "
-              f"cel mult {kg_mana} kilograme. Pentru depășiri se plătește o taxă de {taxa} de euro.",
+    mic = kg_mana - r.choice([2, 3])           # distractor mai mic decat raspunsul (C10)
+    opt = [f"{kg_mana} kilograme", f"{kg_cala} de kilograme", f"{cm} de kilograme", f"{mic} kilograme"]
+    opt_en = [f"{kg_mana} kilograms", f"{kg_cala} kilograms", f"{cm} kilograms", f"{mic} kilograms"]
+    mana_ro = (f"Bagajul de mână trebuie să încapă sub scaun, să aibă cel mult {cm} de centimetri lungime și "
+               f"cel mult {kg_mana} kilograme.")
+    mana_en = (f"Hand luggage must fit under the seat, be at most {cm} centimetres long and weigh at most "
+               f"{kg_mana} kilograms.")
+    cala_ro = f"Bagajul de cală poate avea cel mult {kg_cala} de kilograme."
+    cala_en = f"Checked luggage may weigh at most {kg_cala} kilograms."
+    if r.random() < 0.5:        # C10: limita bagajului de mana apare cand la inceput, cand la sfarsit
+        p_ro, p_en = f"{cala_ro} {mana_ro}", f"{cala_en} {mana_en}"
+    else:
+        p_ro, p_en = f"{mana_ro} {cala_ro}", f"{mana_en} {cala_en}"
+    return _s(f"Condițiile companiei aeriene. {p_ro} Pentru depășiri se plătește o taxă de {taxa} de euro.",
               "Cât poate cântări cel mult bagajul de mână?", opt,
-              f"The airline's conditions: checked luggage may weigh at most {kg_cala} kilograms. Hand luggage "
-              f"must fit under the seat, be at most {cm} centimetres long and weigh at most {kg_mana} "
-              f"kilograms. Excess is charged a fee of {taxa} euros.",
+              f"The airline's conditions. {p_en} Excess is charged a fee of {taxa} euros.",
               "What is the most the hand luggage may weigh?", opt_en, 0)
 
 
@@ -586,25 +613,46 @@ EVENIMENTE = [("a cumpărat biletele", "bought the tickets"), ("și-a făcut bag
 
 
 def i03_ordine(r):
-    ev = r.sample(EVENIMENTE, 4)            # ordinea reala: ev[0], ev[1], ev[2], ev[3]; textul le spune invers
+    ev = r.sample(EVENIMENTE, 4)            # ordinea reala: ev[0], ev[1], ev[2], ev[3]
     n = nume(r, 1)[0]
-    return _s(f"Înainte de vacanță, {n} {ev[3][0]} abia după ce {ev[2][0]}. Pasul acesta a venit imediat după "
-              f"ce {ev[1][0]}. Totul începuse atunci când {ev[0][0]}.",
-              "Ce a făcut mai întâi, înaintea tuturor celorlalte?", [ev[0][0], ev[1][0], ev[2][0], ev[3][0]],
-              f"Before the holiday, {n} {ev[3][1]} only after they {ev[2][1]}. That step came right after they "
-              f"{ev[1][1]}. It had all started when they {ev[0][1]}.",
-              "What did they do first, before everything else?", [ev[0][1], ev[1][1], ev[2][1], ev[3][1]], 0)
+    opt_ro, opt_en = [e[0] for e in ev], [e[1] for e in ev]
+    intreb_ro, intreb_en = "Ce a făcut mai întâi, înaintea tuturor celorlalte?", "What did they do first, before everything else?"
+    varianta = r.randrange(3)               # C10: ordinea in care textul mentioneaza pasii variaza
+    if varianta == 0:                       # invers: primul pas e mentionat ultimul
+        ro = (f"Înainte de vacanță, {n} {ev[3][0]} abia după ce {ev[2][0]}. Pasul acesta a venit imediat după "
+              f"ce {ev[1][0]}. Totul începuse atunci când {ev[0][0]}.")
+        en = (f"Before the holiday, {n} {ev[3][1]} only after they {ev[2][1]}. That step came right after they "
+              f"{ev[1][1]}. It had all started when they {ev[0][1]}.")
+    elif varianta == 1:                     # in ordine: primul pas e mentionat primul
+        ro = (f"Înainte de vacanță, {n} a început cu un singur lucru: {ev[0][0]}. Apoi {ev[1][0]}, iar după aceea "
+              f"{ev[2][0]}. Abia la sfârșit {ev[3][0]}.")
+        en = (f"Before the holiday, {n} began with one thing: they {ev[0][1]}. Then they {ev[1][1]}, and after "
+              f"that they {ev[2][1]}. Only at the end they {ev[3][1]}.")
+    else:                                   # amestecat: primul pas nu e nici primul, nici ultimul mentionat
+        ro = (f"Înainte de vacanță, {n} {ev[2][0]} după ce {ev[1][0]}. Cu mult înaintea acestor pași, {ev[0][0]}. "
+              f"Ultimul lucru pe care l-a făcut a fost acesta: {ev[3][0]}.")
+        en = (f"Before the holiday, {n} {ev[2][1]} after they {ev[1][1]}. Long before these steps, they "
+              f"{ev[0][1]}. The last thing they did was this: they {ev[3][1]}.")
+    return _s(ro, intreb_ro, opt_ro, en, intreb_en, opt_en, 0)
 
 
 def i04_rude(r):
     f1, f2 = nume(r, 2, 2)
     b1, b2 = nume(r, 2, 0)
     # f1 este sora lui b1; b1 este tatal lui b2; f2 este sotia lui b1  => matusa lui b2 este f1
-    return _s(f"{f1} este sora lui {b1}. {b1} este căsătorit cu {f2}, iar împreună au un fiu, pe {b2}. Toți "
-              f"locuiesc în același oraș și se întâlnesc des la masa de duminică.",
+    if r.random() < 0.5:        # C10: matusa e mentionata cand prima, cand dupa mama
+        ro = (f"{f1} este sora lui {b1}. {b1} este căsătorit cu {f2}, iar împreună au un fiu, pe {b2}. Toți "
+              f"locuiesc în același oraș și se întâlnesc des la masa de duminică.")
+        en = (f"{f1} is {b1}'s sister. {b1} is married to {f2}, and together they have a son, {b2}. They all "
+              f"live in the same town and often meet for Sunday lunch.")
+    else:
+        ro = (f"{f2} și {b1} sunt căsătoriți și au un fiu, pe {b2}. {b1} are o soră, pe {f1}. Toți locuiesc în "
+              f"același oraș și se întâlnesc des la masa de duminică.")
+        en = (f"{f2} and {b1} are married and have a son, {b2}. {b1} has a sister, {f1}. They all live in the "
+              f"same town and often meet for Sunday lunch.")
+    return _s(ro,
               f"Cine este mătușa lui {b2}?", [f1, f2, b1, "nimeni dintre ei"],
-              f"{f1} is {b1}'s sister. {b1} is married to {f2}, and together they have a son, {b2}. They all "
-              f"live in the same town and often meet for Sunday lunch.",
+              en,
               f"Who is {b2}'s aunt?", [f1, f2, b1, "none of them"], 0)
 
 
@@ -646,10 +694,12 @@ def i07_acces(r):
     zi = r.randrange(7)
     h1, h2 = r.choice([6, 7, 8]), r.choice([19, 20, 21, 22])
     opt_ro = ["cheia de la paznic și semnătura în registru", f"doar cardul de acces, între orele {h1}:00 și {h2}:00",
-              "o adeverință de la șeful de departament", "nu are nevoie de nimic, ușa e deschisă"]
+              "o adeverință semnată de șeful de departament și un act de identitate valabil",
+              "nimic, pentru că ușa principală rămâne deschisă toată ziua"]
     opt_en = ["the key from the guard and a signature in the register",
               f"only the access card, between {h1}:00 and {h2}:00",
-              "a certificate from the head of department", "nothing, the door is open"]
+              "a certificate signed by the head of department and a valid identity card",
+              "nothing, because the main door stays open all day"]
     corect = 0 if zi >= 5 else 1
     return _s(f"În clădirea de birouri, de luni până vineri se intră cu cardul de acces, între orele {h1}:00 și "
               f"{h2}:00. Sâmbăta și duminica, ușa principală rămâne încuiată și se intră doar pe ușa din spate, cu "
@@ -670,14 +720,20 @@ CAUZE = [("o defecțiune la locomotivă", "a fault in the locomotive"),
 def i08_cauza(r):
     c = r.sample(CAUZE, 4)
     m = r.randint(2, 9) * 5
-    return _s(f"Anunț: trenul de 8:15 are o întârziere de {m} de minute. Inițial s-a crezut că de vină este "
-              f"{c[1][0]}, "
-              f"dar verificările au arătat că motivul real este {c[0][0]}. Ne cerem scuze pentru neplăcere.",
-              "Care este motivul real al întârzierii?", [x[0] for x in c],
-              f"Announcement: the 8:15 train is delayed by {m} minutes. At first, it was thought that the cause "
+    if r.random() < 0.5:        # C10: cauza reala apare cand dupa, cand inaintea cauzei presupuse
+        ro = (f"Anunț: trenul de 8:15 are o întârziere de {m} {de(m)}minute. Inițial s-a crezut că de vină este "
+              f"{c[1][0]}, dar verificările au arătat că motivul real este {c[0][0]}. Ne cerem scuze pentru "
+              f"neplăcere.")
+        en = (f"Announcement: the 8:15 train is delayed by {m} minutes. At first, it was thought that the cause "
               f"was {c[1][1]}, but checks have shown that the real reason is {c[0][1]}. We apologise for the "
-              f"inconvenience.",
-              "What is the real reason for the delay?", [x[1] for x in c], 0)
+              f"inconvenience.")
+    else:
+        ro = (f"Anunț: trenul de 8:15 are o întârziere de {m} {de(m)}minute. Motivul real este {c[0][0]}, nu "
+              f"{c[1][0]}, cum s-a anunțat greșit la început. Ne cerem scuze pentru neplăcere.")
+        en = (f"Announcement: the 8:15 train is delayed by {m} minutes. The real reason is {c[0][1]}, not "
+              f"{c[1][1]}, as was wrongly announced at first. We apologise for the inconvenience.")
+    return _s(ro, "Care este motivul real al întârzierii?", [x[0] for x in c],
+              en, "What is the real reason for the delay?", [x[1] for x in c], 0)
 
 
 def i09_exceptie(r):
@@ -711,7 +767,7 @@ def i10_locuri(r):
 
 def i11_meniu(r):
     n = nume(r, 4)
-    restrictii = [("nu mănâncă lactate", "does not eat dairy"), ("nu mănâncă nuci", "does not eat nuts"),
+    restrictii = [("nu mănâncă lactate", "does not eat dairy"), ("nu mănâncă nuci", "does not eat walnuts"),
                   ("nu mănâncă gluten", "does not eat gluten"), ("mănâncă orice", "eats anything")]
     perm = list(range(4))
     r.shuffle(perm)
@@ -720,7 +776,7 @@ def i11_meniu(r):
     return _s("Prăjitura de casă conține smântână, făină de grâu și nuci. La masă sunt patru invitați: " +
               ", ".join(f"{n[j]} {restrictii[perm[j]][0]}" for j in range(4)) + ".",
               "Cine poate mânca prăjitura?", n,
-              "The homemade cake contains cream, wheat flour and walnuts. There are four guests at the table: " +
+              "The homemade cake contains sour cream, wheat flour and walnuts. There are four guests at the table: " +
               ", ".join(f"{n[j]} {restrictii[perm[j]][1]}" for j in range(4)) + ".",
               "Who can eat the cake?", n, tinta)
 

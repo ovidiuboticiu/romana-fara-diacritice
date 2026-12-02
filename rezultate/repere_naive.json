@@ -2,67 +2,581 @@
  "principal": {
   "sarcini": 216,
   "repere_pct": {
-   "ro": {
+   "A": {
     "mereu A": 25.0,
     "mereu B": 25.0,
     "mereu C": 25.0,
     "mereu D": 25.0,
-    "cea mai lungă": 22.2,
-    "cea mai mare valoare": 16.9,
-    "cea mai mică valoare": 20.1,
-    "prima din text": 25.6,
-    "ultima din text": 29.7,
+    "cea mai lungă": 20.8,
+    "cea mai mare valoare": 14.6,
+    "cea mai mică valoare": 15.0,
+    "prima din text": 28.2,
+    "ultima din text": 25.5,
     "singura absentă din text": 24.2,
     "la întâmplare (așteptare)": 25.0
    },
-   "en": {
+   "B": {
     "mereu A": 25.0,
     "mereu B": 25.0,
     "mereu C": 25.0,
     "mereu D": 25.0,
-    "cea mai lungă": 25.5,
-    "cea mai mare valoare": 16.9,
-    "cea mai mică valoare": 20.1,
-    "prima din text": 25.6,
-    "ultima din text": 31.6,
+    "cea mai lungă": 20.8,
+    "cea mai mare valoare": 14.6,
+    "cea mai mică valoare": 15.0,
+    "prima din text": 28.2,
+    "ultima din text": 25.5,
     "singura absentă din text": 24.2,
     "la întâmplare (așteptare)": 25.0
+   },
+   "C": {
+    "mereu A": 25.0,
+    "mereu B": 25.0,
+    "mereu C": 25.0,
+    "mereu D": 25.0,
+    "cea mai lungă": 24.5,
+    "cea mai mare valoare": 14.6,
+    "cea mai mică valoare": 15.0,
+    "prima din text": 28.2,
+    "ultima din text": 25.5,
+    "singura absentă din text": 24.2,
+    "la întâmplare (așteptare)": 25.0
+   }
+  },
+  "pe_tip_pct": {
+   "calcul": {
+    "A": {
+     "mereu A": 19.4,
+     "mereu B": 25.0,
+     "mereu C": 27.8,
+     "mereu D": 27.8,
+     "cea mai lungă": 16.7,
+     "cea mai mare valoare": 1.4,
+     "cea mai mică valoare": 1.4,
+     "prima din text": 23.6,
+     "ultima din text": 23.6,
+     "singura absentă din text": 25.0
+    },
+    "B": {
+     "mereu A": 19.4,
+     "mereu B": 25.0,
+     "mereu C": 27.8,
+     "mereu D": 27.8,
+     "cea mai lungă": 16.7,
+     "cea mai mare valoare": 1.4,
+     "cea mai mică valoare": 1.4,
+     "prima din text": 23.6,
+     "ultima din text": 23.6,
+     "singura absentă din text": 25.0
+    },
+    "C": {
+     "mereu A": 19.4,
+     "mereu B": 25.0,
+     "mereu C": 27.8,
+     "mereu D": 27.8,
+     "cea mai lungă": 18.1,
+     "cea mai mare valoare": 1.4,
+     "cea mai mică valoare": 1.4,
+     "prima din text": 23.6,
+     "ultima din text": 23.6,
+     "singura absentă din text": 25.0
+    }
+   },
+   "extragere": {
+    "A": {
+     "mereu A": 34.7,
+     "mereu B": 19.4,
+     "mereu C": 23.6,
+     "mereu D": 22.2,
+     "cea mai lungă": 25.0,
+     "cea mai mare valoare": 17.4,
+     "cea mai mică valoare": 18.8,
+     "prima din text": 34.0,
+     "ultima din text": 25.7,
+     "singura absentă din text": 24.7
+    },
+    "B": {
+     "mereu A": 34.7,
+     "mereu B": 19.4,
+     "mereu C": 23.6,
+     "mereu D": 22.2,
+     "cea mai lungă": 25.0,
+     "cea mai mare valoare": 17.4,
+     "cea mai mică valoare": 18.8,
+     "prima din text": 34.0,
+     "ultima din text": 25.7,
+     "singura absentă din text": 24.7
+    },
+    "C": {
+     "mereu A": 34.7,
+     "mereu B": 19.4,
+     "mereu C": 23.6,
+     "mereu D": 22.2,
+     "cea mai lungă": 29.2,
+     "cea mai mare valoare": 17.4,
+     "cea mai mică valoare": 18.8,
+     "prima din text": 34.0,
+     "ultima din text": 25.7,
+     "singura absentă din text": 24.7
+    }
+   },
+   "intelegere": {
+    "A": {
+     "mereu A": 20.8,
+     "mereu B": 30.6,
+     "mereu C": 23.6,
+     "mereu D": 25.0,
+     "cea mai lungă": 20.8,
+     "cea mai mare valoare": 25.0,
+     "cea mai mică valoare": 25.0,
+     "prima din text": 27.1,
+     "ultima din text": 27.1,
+     "singura absentă din text": 22.9
+    },
+    "B": {
+     "mereu A": 20.8,
+     "mereu B": 30.6,
+     "mereu C": 23.6,
+     "mereu D": 25.0,
+     "cea mai lungă": 20.8,
+     "cea mai mare valoare": 25.0,
+     "cea mai mică valoare": 25.0,
+     "prima din text": 27.1,
+     "ultima din text": 27.1,
+     "singura absentă din text": 22.9
+    },
+    "C": {
+     "mereu A": 20.8,
+     "mereu B": 30.6,
+     "mereu C": 23.6,
+     "mereu D": 25.0,
+     "cea mai lungă": 26.4,
+     "cea mai mare valoare": 25.0,
+     "cea mai mică valoare": 25.0,
+     "prima din text": 27.1,
+     "ultima din text": 27.1,
+     "singura absentă din text": 22.9
+    }
+   }
+  },
+  "maxim_pe_sablon_pct": {
+   "C01": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu D"
+   },
+   "C02": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu A"
+   },
+   "C03": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu B"
+   },
+   "C04": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu B"
+   },
+   "C05": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu A"
+   },
+   "C06": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu D"
+   },
+   "C07": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu C"
+   },
+   "C08": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu A"
+   },
+   "C09": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu C"
+   },
+   "C10": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu A"
+   },
+   "C11": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "mereu C"
+   },
+   "C12": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E01": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E02": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E03": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "prima din text"
+   },
+   "E04": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E05": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "ultima din text"
+   },
+   "E06": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu D"
+   },
+   "E07": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E08": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "prima din text"
+   },
+   "E09": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu B"
+   },
+   "E10": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E11": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
+   },
+   "E12": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "ultima din text"
+   },
+   "I01": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu C"
+   },
+   "I02": {
+    "A": 83.3,
+    "B": 83.3,
+    "C": 83.3,
+    "strategia_maxima_A": "prima din text"
+   },
+   "I03": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "mereu B"
+   },
+   "I04": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "ultima din text"
+   },
+   "I05": {
+    "A": 83.3,
+    "B": 83.3,
+    "C": 83.3,
+    "strategia_maxima_A": "mereu D"
+   },
+   "I06": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "mereu B"
+   },
+   "I07": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu C"
+   },
+   "I08": {
+    "A": 66.7,
+    "B": 66.7,
+    "C": 66.7,
+    "strategia_maxima_A": "prima din text"
+   },
+   "I09": {
+    "A": 33.3,
+    "B": 33.3,
+    "C": 33.3,
+    "strategia_maxima_A": "mereu C"
+   },
+   "I10": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "cea mai lungă"
+   },
+   "I11": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu B"
+   },
+   "I12": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu C"
    }
   },
   "diacritice_pe_sarcina": {
    "min": 17,
    "mediana": 24.0,
-   "max": 48
+   "max": 55
   }
  },
  "pilot": {
   "sarcini": 12,
   "repere_pct": {
-   "ro": {
+   "A": {
     "mereu A": 25.0,
     "mereu B": 25.0,
     "mereu C": 25.0,
     "mereu D": 25.0,
     "cea mai lungă": 25.0,
     "cea mai mare valoare": 12.5,
-    "cea mai mică valoare": 29.2,
-    "prima din text": 16.7,
-    "ultima din text": 41.7,
+    "cea mai mică valoare": 12.5,
+    "prima din text": 25.0,
+    "ultima din text": 33.3,
     "singura absentă din text": 20.8,
     "la întâmplare (așteptare)": 25.0
    },
-   "en": {
+   "B": {
+    "mereu A": 25.0,
+    "mereu B": 25.0,
+    "mereu C": 25.0,
+    "mereu D": 25.0,
+    "cea mai lungă": 25.0,
+    "cea mai mare valoare": 12.5,
+    "cea mai mică valoare": 12.5,
+    "prima din text": 25.0,
+    "ultima din text": 33.3,
+    "singura absentă din text": 20.8,
+    "la întâmplare (așteptare)": 25.0
+   },
+   "C": {
     "mereu A": 25.0,
     "mereu B": 25.0,
     "mereu C": 25.0,
     "mereu D": 25.0,
     "cea mai lungă": 33.3,
     "cea mai mare valoare": 12.5,
-    "cea mai mică valoare": 29.2,
-    "prima din text": 16.7,
-    "ultima din text": 41.7,
+    "cea mai mică valoare": 12.5,
+    "prima din text": 25.0,
+    "ultima din text": 33.3,
     "singura absentă din text": 25.0,
     "la întâmplare (așteptare)": 25.0
+   }
+  },
+  "pe_tip_pct": {
+   "calcul": {
+    "A": {
+     "mereu A": 0.0,
+     "mereu B": 0.0,
+     "mereu C": 25.0,
+     "mereu D": 75.0,
+     "cea mai lungă": 0.0,
+     "cea mai mare valoare": 0.0,
+     "cea mai mică valoare": 0.0,
+     "prima din text": 25.0,
+     "ultima din text": 25.0,
+     "singura absentă din text": 25.0
+    },
+    "B": {
+     "mereu A": 0.0,
+     "mereu B": 0.0,
+     "mereu C": 25.0,
+     "mereu D": 75.0,
+     "cea mai lungă": 0.0,
+     "cea mai mare valoare": 0.0,
+     "cea mai mică valoare": 0.0,
+     "prima din text": 25.0,
+     "ultima din text": 25.0,
+     "singura absentă din text": 25.0
+    },
+    "C": {
+     "mereu A": 0.0,
+     "mereu B": 0.0,
+     "mereu C": 25.0,
+     "mereu D": 75.0,
+     "cea mai lungă": 0.0,
+     "cea mai mare valoare": 0.0,
+     "cea mai mică valoare": 0.0,
+     "prima din text": 25.0,
+     "ultima din text": 25.0,
+     "singura absentă din text": 25.0
+    }
+   },
+   "extragere": {
+    "A": {
+     "mereu A": 50.0,
+     "mereu B": 25.0,
+     "mereu C": 25.0,
+     "mereu D": 0.0,
+     "cea mai lungă": 50.0,
+     "cea mai mare valoare": 12.5,
+     "cea mai mică valoare": 12.5,
+     "prima din text": 50.0,
+     "ultima din text": 25.0,
+     "singura absentă din text": 25.0
+    },
+    "B": {
+     "mereu A": 50.0,
+     "mereu B": 25.0,
+     "mereu C": 25.0,
+     "mereu D": 0.0,
+     "cea mai lungă": 50.0,
+     "cea mai mare valoare": 12.5,
+     "cea mai mică valoare": 12.5,
+     "prima din text": 50.0,
+     "ultima din text": 25.0,
+     "singura absentă din text": 25.0
+    },
+    "C": {
+     "mereu A": 50.0,
+     "mereu B": 25.0,
+     "mereu C": 25.0,
+     "mereu D": 0.0,
+     "cea mai lungă": 75.0,
+     "cea mai mare valoare": 12.5,
+     "cea mai mică valoare": 12.5,
+     "prima din text": 50.0,
+     "ultima din text": 25.0,
+     "singura absentă din text": 25.0
+    }
+   },
+   "intelegere": {
+    "A": {
+     "mereu A": 25.0,
+     "mereu B": 50.0,
+     "mereu C": 25.0,
+     "mereu D": 0.0,
+     "cea mai lungă": 25.0,
+     "cea mai mare valoare": 25.0,
+     "cea mai mică valoare": 25.0,
+     "prima din text": 0.0,
+     "ultima din text": 50.0,
+     "singura absentă din text": 12.5
+    },
+    "B": {
+     "mereu A": 25.0,
+     "mereu B": 50.0,
+     "mereu C": 25.0,
+     "mereu D": 0.0,
+     "cea mai lungă": 25.0,
+     "cea mai mare valoare": 25.0,
+     "cea mai mică valoare": 25.0,
+     "prima din text": 0.0,
+     "ultima din text": 50.0,
+     "singura absentă din text": 12.5
+    },
+    "C": {
+     "mereu A": 25.0,
+     "mereu B": 50.0,
+     "mereu C": 25.0,
+     "mereu D": 0.0,
+     "cea mai lungă": 25.0,
+     "cea mai mare valoare": 25.0,
+     "cea mai mică valoare": 25.0,
+     "prima din text": 0.0,
+     "ultima din text": 50.0,
+     "singura absentă din text": 25.0
+    }
+   }
+  },
+  "maxim_pe_sablon_pct": {
+   "C13": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu C"
+   },
+   "C14": {
+    "A": 100.0,
+    "B": 100.0,
+    "C": 100.0,
+    "strategia_maxima_A": "mereu D"
+   },
+   "E13": {
+    "A": 100.0,
+    "B": 100.0,
+    "C": 100.0,
+    "strategia_maxima_A": "cea mai lungă"
+   },
+   "E14": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
+   },
+   "I13": {
+    "A": 100.0,
+    "B": 100.0,
+    "C": 100.0,
+    "strategia_maxima_A": "mereu B"
+   },
+   "I14": {
+    "A": 50.0,
+    "B": 50.0,
+    "C": 50.0,
+    "strategia_maxima_A": "mereu A"
    }
   },
   "diacritice_pe_sarcina": {
@@ -124,6 +638,10 @@
    "piața",
    "piață"
   ],
+  "sala": [
+   "sala",
+   "sală"
+  ],
   "sambata": [
    "sâmbăta",
    "sâmbătă"
@@ -135,6 +653,10 @@
   "smantana": [
    "smântâna",
    "smântână"
+  ],
+  "sora": [
+   "sora",
+   "soră"
   ],
   "sta": [
    "sta",
@@ -148,5 +670,46 @@
    "va",
    "vă"
   ]
- }
+ },
+ "verificare_sistematica": {
+  "E02": {
+   "prima din text (ro)": 52.3,
+   "prima din text (en)": 52.3
+  },
+  "E03": {
+   "prima din text (ro)": 48.7,
+   "ultima din text (ro)": 51.3,
+   "prima din text (en)": 48.7,
+   "ultima din text (en)": 51.3
+  },
+  "E08": {
+   "prima din text (ro)": 42.7,
+   "ultima din text (ro)": 57.3,
+   "prima din text (en)": 42.7,
+   "ultima din text (en)": 57.3
+  },
+  "I04": {
+   "prima din text (ro)": 45.7,
+   "ultima din text (ro)": 53.3,
+   "prima din text (en)": 45.7,
+   "ultima din text (en)": 53.3
+  },
+  "I05": {
+   "ultima din text (ro)": 52.3,
+   "ultima din text (en)": 52.3
+  },
+  "I08": {
+   "prima din text (ro)": 46.0,
+   "ultima din text (ro)": 54.0,
+   "prima din text (en)": 46.0,
+   "ultima din text (en)": 54.0
+  },
+  "E14": {
+   "prima din text (ro)": 55.0,
+   "ultima din text (ro)": 45.0,
+   "prima din text (en)": 55.0,
+   "ultima din text (en)": 45.0
+  }
+ },
+ "nota": "Strategiile folosesc cautarea literala a variantei in text; cand nu se aplica, ghicesc (25%). Nu sunt limite superioare ale tuturor strategiilor superficiale."
 }

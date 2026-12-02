@@ -2,15 +2,17 @@
 
 python scripts/plan.py
 
-- Un bloc = un model, in ordinea din comun.MODELE. In bloc, toate perechile (sarcina, conditie) in ordine
+- Un bloc = un model, in ordinea din comun.MODELE. Pilotul, repetabilitatea si mini-pilotul folosesc toate cele 7
+  modele, iar planurile lor nu se schimba dupa executie; rularea principala foloseste comun.modele_principal()
+  (fara modelele excluse dupa pilot, PROTOCOL 7.4). In bloc, toate perechile (sarcina, conditie) in ordine
   amestecata, ca cele trei conditii sa ruleze in acelasi interval de timp si cu aceeasi stare a memoriei de prompt.
 - Seed-ul depinde doar de (faza, sarcina): acelasi pentru toate conditiile si toate modelele. La temperatura 0
   seed-ul nu ar trebui sa conteze, dar se trimite si se verifica oricum (L18).
   seed = (SHA-256("rfd|faza|sarcina|k") mod 200000) * 10000 + 7000, cu k = 0, 1, ... pana la primul seed liber
   (fata de celelalte faze si de experimentele anterioare, data/seeduri_anterioare.json).
-- Faza `repetabilitate` (PROTOCOL 7.2): pentru fiecare model, 4 sarcini ale pilotului x 3 conditii; fiecare cerere
-  se trimite de doua ori la rand (r1, r2), cu ACELASI seed ca in pilot. r1 vine dupa o cerere diferita, r2 imediat
-  dupa r1 (prefixul complet in memoria de prompt). Comparatia se face cu raspunsul din pilot.
+- Faza `repetabilitate` (PROTOCOL 7.2): pentru fiecare model, 4 sarcini ale pilotului x 3 conditii, cu ACELASI seed
+  ca in pilot. O pozitie din plan = doua apeluri identice trimise la rand in aceeasi rulare (r1 dupa o cerere
+  diferita, r2 imediat dupa r1), salvate impreuna: o intrerupere intre ele nu lasa o pereche incompleta.
 """
 from __future__ import annotations
 
@@ -61,15 +63,13 @@ def construieste(faza: str, ocupate: set[int], seeduri_pilot: dict[str, int] | N
         for model, mid in C.MODELE.items():
             perechi = [(sid, c) for sid in alese for c in C.CONDITII]
             rng.shuffle(perechi)
-            rulari = []
-            for sid, c in perechi:
-                for t in (1, 2):
-                    rulari.append({"id": f"{faza}-{model}-{sid}-{c}-r{t}", "sarcina": sid, "conditie": c,
-                                   "seed": seeduri_pilot[sid], "trecere": t})
-            blocuri.append({"bloc": len(blocuri) + 1, "model": model, "model_id": mid, "rulari": rulari})
+            blocuri.append({"bloc": len(blocuri) + 1, "model": model, "model_id": mid,
+                            "rulari": [{"id": f"{faza}-{model}-{sid}-{c}", "sarcina": sid, "conditie": c,
+                                        "seed": seeduri_pilot[sid]} for sid, c in perechi]})
     else:
         seeds = _seeduri(faza, sarcini, ocupate)
-        for model, mid in C.MODELE.items():
+        modele = C.modele_principal() if faza == "principal" else C.MODELE
+        for model, mid in modele.items():
             perechi = [(sid, c) for sid in sorted(sarcini) for c in C.CONDITII]
             rng.shuffle(perechi)
             blocuri.append({"bloc": len(blocuri) + 1, "model": model, "model_id": mid,
@@ -121,6 +121,14 @@ def verifica_seeduri(planuri: dict) -> list[str]:
 
 
 def main() -> int:
+    with C.Rezervare("plan") as rez:
+        if rez is None:
+            print(C.MESAJ_REZERVAT)
+            return 2
+        return _main()
+
+
+def _main() -> int:
     planuri = construieste_toate()
     probleme = verifica_seeduri(planuri)
     if probleme:

@@ -15,12 +15,13 @@ import os
 from pathlib import Path
 
 import comun as C
+import lmstudio
 import oracol
 import prompturi as P
 
 CAMPURI = {"id_rulare": str, "faza": str, "bloc": int, "model": str, "model_id": str, "sarcina": str, "tip": str,
            "conditie": str, "seed": int, "incercare": int, "stare": str, "sesiune": str, "ora_utc": str,
-           "sha256_prompt": str}
+           "sha256_prompt": str, "sablon": str, "max_tokens": int}
 
 
 def fisiere_inghetate() -> list[Path]:
@@ -146,6 +147,13 @@ def _acelasi_cod(vers_sesiune: dict | None, fisiere: tuple[str, ...], actual: di
     return bool(vers_sesiune) and all(vers_sesiune.get(f) == actual.get(f) for f in fisiere)
 
 
+def apeluri(faza: str, rez: dict, ev: dict) -> list[tuple[str, dict | None, dict | None]]:
+    """Apelurile unei rulari valide, cu evaluarea lor: unul singur; doua (r1, r2) in faza de repetabilitate."""
+    if faza == "repetabilitate":
+        return [(f" ({t})", rez.get(t), ev.get(t)) for t in ("r1", "r2")]
+    return [("", rez, ev)]
+
+
 def integritate(faza: str, octeti: bytes | None = None) -> tuple[bool, list[str], dict]:
     """Verifica jurnalul fazei. `octeti`: continutul deja citit (analiza foloseste o singura citire)."""
     probleme: list[str] = []
@@ -162,6 +170,7 @@ def integritate(faza: str, octeti: bytes | None = None) -> tuple[bool, list[str]
     sarcini = C.incarca_sarcini(plan["set_sarcini"])
     actual = versiuni()
     porniri = {s["sesiune"]: s for s in ses if s.get("tip") == "pornire"}
+    blocuri_acceptate = {(s["sesiune"], s.get("bloc")) for s in ses if s.get("tip") == "bloc" and s.get("acceptat")}
     incercari: dict[str, list[dict]] = {}
     for k, x in enumerate(rulari, 1):
         lipsa = [c for c, t in CAMPURI.items() if not isinstance(x.get(c), t) or isinstance(x.get(c), bool)]
@@ -177,12 +186,19 @@ def integritate(faza: str, octeti: bytes | None = None) -> tuple[bool, list[str]
         s = sarcini[r["sarcina"]]
         for camp, val in (("bloc", b["bloc"]), ("model", b["model"]), ("model_id", b["model_id"]),
                           ("sarcina", r["sarcina"]), ("conditie", r["conditie"]), ("seed", r["seed"]),
-                          ("tip", s["tip"]), ("trecere", r.get("trecere"))):
+                          ("tip", s["tip"]), ("sablon", s["sablon"])):
             if x.get(camp) != val:
                 probleme.append(f"linia {k}: {camp}={x[camp]!r}, in plan {val!r}")
         if x["sesiune"] not in porniri:
             probleme.append(f"linia {k}: sesiunea {x['sesiune']} nu are linie de pornire")
             continue
+        if (x["sesiune"], x["bloc"]) not in blocuri_acceptate:
+            probleme.append(f"linia {k}: blocul {x['bloc']} nu a fost acceptat in sesiunea {x['sesiune']}")
+        mt_sesiune = ((porniri[x["sesiune"]].get("mediu") or {}).get("max_tokens"))
+        if x["max_tokens"] != mt_sesiune:
+            probleme.append(f"linia {k}: max_tokens {x['max_tokens']} difera de cel al sesiunii ({mt_sesiune})")
+        if faza == "principal" and x["max_tokens"] != lmstudio.MAX_TOKENS:
+            probleme.append(f"linia {k}: max_tokens {x['max_tokens']} difera de cel inghetat ({lmstudio.MAX_TOKENS})")
         vs = porniri[x["sesiune"]].get("versiuni")
         cod_prompt = _acelasi_cod(vs, ("scripts/prompturi.py", C.cale_sarcini(faza).relative_to(C.ROOT).as_posix()),
                                   actual)
@@ -195,16 +211,22 @@ def integritate(faza: str, octeti: bytes | None = None) -> tuple[bool, list[str]
                 continue
             if not isinstance(rez.get("mesaj_utilizator"), str) or sha_prompt(rez["mesaj_utilizator"]) != x["sha256_prompt"]:
                 probleme.append(f"linia {k}: digestul promptului nu corespunde transcrierii")
-            if rez.get("model") != x["model_id"]:
-                probleme.append(f"linia {k}: raspuns de la alt model decat cel din plan")
-            if rez.get("runtime") != C.RUNTIME:
-                probleme.append(f"linia {k}: runtime {rez.get('runtime')!r}, nu cel din protocol")
             cod_oracol = _acelasi_cod(vs, ("scripts/oracol.py",), actual)
-            if (faza == "principal" or cod_oracol) and oracol.evalueaza(s, rez) != ev:
-                probleme.append(f"linia {k}: evaluarea salvata difera de oracol")
-            for camp in ("categorie", "corect", "litera"):
-                if camp not in ev:
-                    probleme.append(f"linia {k}: evaluarea nu are campul {camp}")
+            for eticheta, ra, ea in apeluri(faza, rez, ev):
+                if not isinstance(ra, dict) or not isinstance(ea, dict):
+                    probleme.append(f"linia {k}: apelul {eticheta} lipseste")
+                    continue
+                if ra.get("model") != x["model_id"]:
+                    probleme.append(f"linia {k}{eticheta}: raspuns de la alt model decat cel din plan")
+                if ra.get("runtime") != C.RUNTIME:
+                    probleme.append(f"linia {k}{eticheta}: runtime {ra.get('runtime')!r}, nu cel din protocol")
+                if (ra.get("model_info") or {}).get("quant") != C.CUANTIZARE:
+                    probleme.append(f"linia {k}{eticheta}: cuantizarea nu este {C.CUANTIZARE}")
+                if (faza == "principal" or cod_oracol) and oracol.evalueaza(s, ra) != ea:
+                    probleme.append(f"linia {k}{eticheta}: evaluarea salvata difera de oracol")
+                for camp in ("categorie", "corect", "litera"):
+                    if camp not in ea:
+                        probleme.append(f"linia {k}{eticheta}: evaluarea nu are campul {camp}")
         elif x["stare"] == "INVALIDA":
             if not isinstance(x.get("detalii_eroare"), dict):
                 probleme.append(f"linia {k}: rulare invalida fara diagnostic")

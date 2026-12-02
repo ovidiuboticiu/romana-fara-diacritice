@@ -31,6 +31,7 @@ TIMEOUT_APEL_S = 600
 # Decodare lacoma (temperatura 0), aceeasi pentru toate modelele si conditiile; penalizarea repetitiei oprita.
 ESANTIONARE = {"temperature": 0.0, "top_p": 1.0, "top_k": 1, "min_p": 0.0, "repeat_penalty": 1.0}
 MAX_TOKENS = 300                    # provizoriu pentru pilot; valoarea finala se fixeaza dupa pilot (L22)
+MOTIVE_OPRIRE = ("stop", "length")
 
 
 class EroareInfrastructura(Exception):
@@ -68,7 +69,7 @@ def memorie_sistem() -> dict | None:
 
 def lms_runtime_ls() -> dict:
     """`lms runtime ls` la pornirea sesiunii (L32). Intoarce iesirea bruta si daca runtime-ul din protocol apare
-    in ea (numele si versiunea pe acelasi rand)."""
+    in ea: cod de iesire 0, iar numele si versiunea apar ca elemente separate (potrivire exacta) pe acelasi rand."""
     exe = shutil.which("lms")
     if exe is None:
         return {"comanda_gasita": False, "iesire": None, "eroare": "comanda lms nu a fost gasita in PATH",
@@ -78,9 +79,10 @@ def lms_runtime_ls() -> dict:
         iesire = (p.stdout + p.stderr).decode("utf-8", "replace")
     except (OSError, subprocess.TimeoutExpired) as exc:
         return {"comanda_gasita": True, "iesire": None, "eroare": repr(exc), "runtime_gasit": False}
-    gasit = any(C.RUNTIME["name"] in rand and C.RUNTIME["version"] in rand for rand in iesire.splitlines())
-    return {"comanda_gasita": True, "iesire": iesire, "eroare": None, "cod_iesire": p.returncode,
-            "runtime_gasit": gasit}
+    gasit = p.returncode == 0 and any(C.RUNTIME["name"] in rand.split() and C.RUNTIME["version"] in rand.split()
+                                      for rand in iesire.splitlines())
+    return {"comanda_gasita": True, "iesire": iesire, "eroare": None if p.returncode == 0 else
+            f"cod de iesire {p.returncode}", "cod_iesire": p.returncode, "runtime_gasit": gasit}
 
 
 def get_json(cale: str) -> tuple[dict | None, str | None]:
@@ -152,16 +154,25 @@ def interpreteaza(raspuns, model_id: str, durata: float) -> dict:
     mesaj = choices[0].get("message")
     if not isinstance(mesaj, dict):
         raise rau("choices[0].message lipseste sau nu este un obiect")
-    continut = mesaj.get("content")
-    if continut is not None and not isinstance(continut, str):
-        raise rau("message.content nu este text")
-    continut = continut or ""
+    if "content" not in mesaj or not isinstance(mesaj["content"], str):
+        # un text gol, dar prezent, e un raspuns valid al modelului; lipsa campului e eroare de structura
+        raise rau("message.content lipseste sau nu este text")
+    continut = mesaj["content"]
     if mesaj.get("tool_calls"):
         raise rau("raspuns cu apeluri de unealta, desi nu s-a trimis nicio unealta")
+    finish = choices[0].get("finish_reason")
+    if finish not in MOTIVE_OPRIRE:
+        raise rau(f"finish_reason necunoscut sau lipsa: {finish!r}")
     for nume in ("usage", "stats", "model_info", "runtime"):
         if raspuns.get(nume) is not None and not isinstance(raspuns.get(nume), dict):
             raise rau(f"{nume} nu este un obiect")
-    usage = raspuns.get("usage") or {}
+    usage = raspuns.get("usage")
+    if not isinstance(usage, dict):
+        raise rau("usage lipseste")
+    for camp in ("prompt_tokens", "completion_tokens"):
+        v = usage.get(camp)
+        if not isinstance(v, int) or isinstance(v, bool) or v < 0:
+            raise rau(f"usage.{camp} lipseste sau nu este un intreg nenegativ: {v!r}")
     detalii = usage.get("completion_tokens_details") or {}
     if not isinstance(detalii, dict):
         raise rau("usage.completion_tokens_details nu este un obiect")
@@ -178,15 +189,20 @@ def interpreteaza(raspuns, model_id: str, durata: float) -> dict:
     if info.get("quant") != C.CUANTIZARE:
         raise rau(f"cuantizarea din model_info este {info.get('quant')!r}, nu {C.CUANTIZARE}", "provenienta", True)
     for camp in ("reasoning_content", "reasoning"):                                        # L07
-        if _nevid(mesaj.get(camp)):
+        v = mesaj.get(camp)
+        if v is not None and not isinstance(v, str):
+            raise rau(f"message.{camp} are un tip neasteptat ({type(v).__name__})")
+        if _nevid(v):
             raise rau(f"rationament detectat in message.{camp}", "rationament")
     if "<think>" in continut:
         raise rau("rationament detectat in continut (<think>)", "rationament")
     rt = detalii.get("reasoning_tokens")
-    if isinstance(rt, (int, float)) and not isinstance(rt, bool) and rt > 0:
+    if rt is not None and (not isinstance(rt, (int, float)) or isinstance(rt, bool)):
+        raise rau("usage.completion_tokens_details.reasoning_tokens are un tip neasteptat")
+    if rt is not None and rt > 0:
         raise rau(f"rationament raportat de server ({rt} tokeni)", "rationament")
     return {"raspuns": continut,
-            "finish_reason": choices[0].get("finish_reason"),
+            "finish_reason": finish,
             "model": model_raspuns,
             "system_fingerprint": raspuns.get("system_fingerprint"),
             "runtime": {"name": runtime.get("name"), "version": runtime.get("version")},
@@ -202,7 +218,7 @@ def verifica_model_incarcat(model_id: str, v0: dict | None, eroare: str | None =
     iar niciun alt model nu este incarcat in acelasi timp."""
     if eroare:
         return [eroare]
-    if not v0 or not isinstance(v0.get("data"), list):
+    if not isinstance(v0, dict) or not isinstance(v0.get("data"), list):
         return ["/api/v0/models nu a intors lista de modele"]
     m = next((x for x in v0["data"] if isinstance(x, dict) and x.get("id") == model_id), None)
     if m is None:

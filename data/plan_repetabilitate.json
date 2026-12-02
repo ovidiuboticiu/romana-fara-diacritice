@@ -9,172 +9,76 @@
    "model_id": "ministral-3-3b-instruct-2512",
    "rulari": [
     {
-     "id": "repetabilitate-M3-3B-E14-2-B-r1",
+     "id": "repetabilitate-M3-3B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-M3-3B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-E13-2-B-r1",
+     "id": "repetabilitate-M3-3B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-M3-3B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-I13-1-B-r1",
+     "id": "repetabilitate-M3-3B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-M3-3B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-I13-1-C-r1",
+     "id": "repetabilitate-M3-3B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-M3-3B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-C13-2-A-r1",
+     "id": "repetabilitate-M3-3B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-M3-3B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-E14-2-C-r1",
+     "id": "repetabilitate-M3-3B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-M3-3B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-E14-2-A-r1",
+     "id": "repetabilitate-M3-3B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-M3-3B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-E13-2-C-r1",
+     "id": "repetabilitate-M3-3B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-M3-3B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-C13-2-B-r1",
+     "id": "repetabilitate-M3-3B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-M3-3B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-C13-2-C-r1",
+     "id": "repetabilitate-M3-3B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-M3-3B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-E13-2-A-r1",
+     "id": "repetabilitate-M3-3B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-M3-3B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-3B-I13-1-A-r1",
+     "id": "repetabilitate-M3-3B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-M3-3B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
+     "seed": 1926987000
     }
    ]
   },
@@ -184,172 +88,76 @@
    "model_id": "qwen3.5-4b",
    "rulari": [
     {
-     "id": "repetabilitate-Q3.5-4B-E14-2-C-r1",
+     "id": "repetabilitate-Q3.5-4B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-C13-2-C-r1",
+     "id": "repetabilitate-Q3.5-4B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-E14-2-A-r1",
+     "id": "repetabilitate-Q3.5-4B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-I13-1-A-r1",
+     "id": "repetabilitate-Q3.5-4B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-E13-2-C-r1",
+     "id": "repetabilitate-Q3.5-4B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-E13-2-B-r1",
+     "id": "repetabilitate-Q3.5-4B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-C13-2-A-r1",
+     "id": "repetabilitate-Q3.5-4B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-E13-2-A-r1",
+     "id": "repetabilitate-Q3.5-4B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-E14-2-B-r1",
+     "id": "repetabilitate-Q3.5-4B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-I13-1-B-r1",
+     "id": "repetabilitate-Q3.5-4B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-C13-2-B-r1",
+     "id": "repetabilitate-Q3.5-4B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-Q3.5-4B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-I13-1-C-r1",
+     "id": "repetabilitate-Q3.5-4B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-Q3.5-4B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
+     "seed": 1926987000
     }
    ]
   },
@@ -359,172 +167,76 @@
    "model_id": "gemma-4-e4b-it",
    "rulari": [
     {
-     "id": "repetabilitate-G4-E4B-I13-1-C-r1",
+     "id": "repetabilitate-G4-E4B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-E4B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-I13-1-B-r1",
+     "id": "repetabilitate-G4-E4B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-E4B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-E14-2-C-r1",
+     "id": "repetabilitate-G4-E4B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-E4B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-C13-2-B-r1",
+     "id": "repetabilitate-G4-E4B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-E4B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-E14-2-B-r1",
+     "id": "repetabilitate-G4-E4B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-E4B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-C13-2-A-r1",
+     "id": "repetabilitate-G4-E4B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-E4B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-I13-1-A-r1",
+     "id": "repetabilitate-G4-E4B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-E4B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-E13-2-C-r1",
+     "id": "repetabilitate-G4-E4B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-E4B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-E14-2-A-r1",
+     "id": "repetabilitate-G4-E4B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-E4B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-E13-2-A-r1",
+     "id": "repetabilitate-G4-E4B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-E4B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-E13-2-B-r1",
+     "id": "repetabilitate-G4-E4B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-E4B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-E4B-C13-2-C-r1",
+     "id": "repetabilitate-G4-E4B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-G4-E4B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
+     "seed": 670067000
     }
    ]
   },
@@ -534,172 +246,76 @@
    "model_id": "ministral-3-8b-instruct-2512",
    "rulari": [
     {
-     "id": "repetabilitate-M3-8B-I13-1-C-r1",
+     "id": "repetabilitate-M3-8B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-M3-8B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-E13-2-A-r1",
+     "id": "repetabilitate-M3-8B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-M3-8B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-E13-2-C-r1",
+     "id": "repetabilitate-M3-8B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-M3-8B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-E14-2-B-r1",
+     "id": "repetabilitate-M3-8B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-M3-8B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-C13-2-C-r1",
+     "id": "repetabilitate-M3-8B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-M3-8B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-C13-2-A-r1",
+     "id": "repetabilitate-M3-8B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-M3-8B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-I13-1-B-r1",
+     "id": "repetabilitate-M3-8B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-M3-8B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-E14-2-C-r1",
+     "id": "repetabilitate-M3-8B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-M3-8B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-I13-1-A-r1",
+     "id": "repetabilitate-M3-8B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-M3-8B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-E13-2-B-r1",
+     "id": "repetabilitate-M3-8B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-M3-8B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-C13-2-B-r1",
+     "id": "repetabilitate-M3-8B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-M3-8B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-M3-8B-E14-2-A-r1",
+     "id": "repetabilitate-M3-8B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-M3-8B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
+     "seed": 726627000
     }
    ]
   },
@@ -709,172 +325,76 @@
    "model_id": "qwen3.5-9b",
    "rulari": [
     {
-     "id": "repetabilitate-Q3.5-9B-E14-2-B-r1",
+     "id": "repetabilitate-Q3.5-9B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-C13-2-C-r1",
+     "id": "repetabilitate-Q3.5-9B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-E14-2-A-r1",
+     "id": "repetabilitate-Q3.5-9B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-I13-1-A-r1",
+     "id": "repetabilitate-Q3.5-9B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-C13-2-A-r1",
+     "id": "repetabilitate-Q3.5-9B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-C13-2-B-r1",
+     "id": "repetabilitate-Q3.5-9B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-E13-2-B-r1",
+     "id": "repetabilitate-Q3.5-9B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-I13-1-B-r1",
+     "id": "repetabilitate-Q3.5-9B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-E13-2-C-r1",
+     "id": "repetabilitate-Q3.5-9B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-E13-2-A-r1",
+     "id": "repetabilitate-Q3.5-9B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-I13-1-C-r1",
+     "id": "repetabilitate-Q3.5-9B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-Q3.5-9B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-E14-2-C-r1",
+     "id": "repetabilitate-Q3.5-9B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-Q3.5-9B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
+     "seed": 726627000
     }
    ]
   },
@@ -884,172 +404,76 @@
    "model_id": "gemma-4-12b-it",
    "rulari": [
     {
-     "id": "repetabilitate-G4-12B-E14-2-B-r1",
+     "id": "repetabilitate-G4-12B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-12B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-I13-1-B-r1",
+     "id": "repetabilitate-G4-12B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-12B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-E13-2-A-r1",
+     "id": "repetabilitate-G4-12B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-12B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-C13-2-B-r1",
+     "id": "repetabilitate-G4-12B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-12B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-C13-2-A-r1",
+     "id": "repetabilitate-G4-12B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-12B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-E13-2-C-r1",
+     "id": "repetabilitate-G4-12B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-12B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-I13-1-C-r1",
+     "id": "repetabilitate-G4-12B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-12B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-I13-1-A-r1",
+     "id": "repetabilitate-G4-12B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-12B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-C13-2-C-r1",
+     "id": "repetabilitate-G4-12B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-12B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-E14-2-C-r1",
+     "id": "repetabilitate-G4-12B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-12B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-E14-2-A-r1",
+     "id": "repetabilitate-G4-12B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-12B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-12B-E13-2-B-r1",
+     "id": "repetabilitate-G4-12B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-G4-12B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
+     "seed": 896897000
     }
    ]
   },
@@ -1059,172 +483,76 @@
    "model_id": "gemma-4-26b-a4b-it",
    "rulari": [
     {
-     "id": "repetabilitate-G4-26B-A4B-I13-1-A-r1",
+     "id": "repetabilitate-G4-26B-A4B-I13-1-A",
      "sarcina": "I13-1",
      "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-I13-1-A-r2",
-     "sarcina": "I13-1",
-     "conditie": "A",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E13-2-B-r1",
+     "id": "repetabilitate-G4-26B-A4B-E13-2-B",
      "sarcina": "E13-2",
      "conditie": "B",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-E13-2-B-r2",
-     "sarcina": "E13-2",
-     "conditie": "B",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-C13-2-C-r1",
+     "id": "repetabilitate-G4-26B-A4B-C13-2-C",
      "sarcina": "C13-2",
      "conditie": "C",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-C13-2-C-r2",
-     "sarcina": "C13-2",
-     "conditie": "C",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-I13-1-B-r1",
+     "id": "repetabilitate-G4-26B-A4B-I13-1-B",
      "sarcina": "I13-1",
      "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-I13-1-B-r2",
-     "sarcina": "I13-1",
-     "conditie": "B",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-I13-1-C-r1",
+     "id": "repetabilitate-G4-26B-A4B-I13-1-C",
      "sarcina": "I13-1",
      "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 1
+     "seed": 1926987000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-I13-1-C-r2",
-     "sarcina": "I13-1",
-     "conditie": "C",
-     "seed": 1926987000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-C13-2-A-r1",
+     "id": "repetabilitate-G4-26B-A4B-C13-2-A",
      "sarcina": "C13-2",
      "conditie": "A",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-C13-2-A-r2",
-     "sarcina": "C13-2",
-     "conditie": "A",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-C13-2-B-r1",
+     "id": "repetabilitate-G4-26B-A4B-C13-2-B",
      "sarcina": "C13-2",
      "conditie": "B",
-     "seed": 670067000,
-     "trecere": 1
+     "seed": 670067000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-C13-2-B-r2",
-     "sarcina": "C13-2",
-     "conditie": "B",
-     "seed": 670067000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E13-2-A-r1",
+     "id": "repetabilitate-G4-26B-A4B-E13-2-A",
      "sarcina": "E13-2",
      "conditie": "A",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-E13-2-A-r2",
-     "sarcina": "E13-2",
-     "conditie": "A",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E13-2-C-r1",
+     "id": "repetabilitate-G4-26B-A4B-E13-2-C",
      "sarcina": "E13-2",
      "conditie": "C",
-     "seed": 896897000,
-     "trecere": 1
+     "seed": 896897000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-E13-2-C-r2",
-     "sarcina": "E13-2",
-     "conditie": "C",
-     "seed": 896897000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E14-2-B-r1",
+     "id": "repetabilitate-G4-26B-A4B-E14-2-B",
      "sarcina": "E14-2",
      "conditie": "B",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-E14-2-B-r2",
-     "sarcina": "E14-2",
-     "conditie": "B",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E14-2-A-r1",
+     "id": "repetabilitate-G4-26B-A4B-E14-2-A",
      "sarcina": "E14-2",
      "conditie": "A",
-     "seed": 726627000,
-     "trecere": 1
+     "seed": 726627000
     },
     {
-     "id": "repetabilitate-G4-26B-A4B-E14-2-A-r2",
-     "sarcina": "E14-2",
-     "conditie": "A",
-     "seed": 726627000,
-     "trecere": 2
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E14-2-C-r1",
+     "id": "repetabilitate-G4-26B-A4B-E14-2-C",
      "sarcina": "E14-2",
      "conditie": "C",
-     "seed": 726627000,
-     "trecere": 1
-    },
-    {
-     "id": "repetabilitate-G4-26B-A4B-E14-2-C-r2",
-     "sarcina": "E14-2",
-     "conditie": "C",
-     "seed": 726627000,
-     "trecere": 2
+     "seed": 726627000
     }
    ]
   }

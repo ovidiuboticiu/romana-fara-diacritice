@@ -34,9 +34,16 @@ MODELE = {
     "G4-12B": "gemma-4-12b-it",
     "G4-26B-A4B": "gemma-4-26b-a4b-it",
 }
+# Modelele scoase din rularea principala dupa pilot (PROTOCOL 7.4), de exemplu ("G4-26B-A4B",). Planurile deja
+# executate (pilot, repetabilitate, mini-pilot) raman neschimbate: decizia atinge doar planul principal.
+EXCLUSE_PRINCIPAL: tuple[str, ...] = ()
 CUANTIZARE = "Q4_K_M"
 CONTEXT = 8192
 RUNTIME = {"name": "llama.cpp-win-x86_64-avx2", "version": "2.84.0"}      # L32: citit, nu declarat
+
+
+def modele_principal() -> dict[str, str]:
+    return {m: i for m, i in MODELE.items() if m not in EXCLUSE_PRINCIPAL}
 
 
 def seteaza_radacina(p: Path) -> None:
@@ -96,14 +103,16 @@ def citeste_json(p: Path):
 
 
 def scrie_json(p: Path, obiect) -> None:
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(obiect, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    scrie_atomic(p, json.dumps(obiect, ensure_ascii=False, indent=1) + "\n")
 
 
 def scrie_atomic(p: Path, text: str) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
     tmp = p.with_suffix(p.suffix + ".tmp")
-    tmp.write_text(text, encoding="utf-8", newline="\n")
+    with tmp.open("w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+        f.flush()
+        os.fsync(f.fileno())
     os.replace(tmp, p)
 
 
