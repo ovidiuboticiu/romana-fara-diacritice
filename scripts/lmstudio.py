@@ -45,7 +45,7 @@ def esantionare(model_id: str) -> dict:
         if model_id.startswith(prefix):
             return dict(setari)
     raise ValueError(f"model fara setari de esantionare declarate: {model_id!r}")
-MAX_TOKENS = 300                    # provizoriu pentru pilot; valoarea finala se fixeaza dupa pilot (L22)
+MAX_TOKENS = 600                    # fixat dupa pilot: 2 x 300 (cel mai lung raspuns), rotunjit la 50 (L22)
 MOTIVE_OPRIRE = ("stop", "length")
 
 
@@ -82,9 +82,13 @@ def memorie_sistem() -> dict | None:
         return None
 
 
+SELECTAT = "\u2713"                 # bifa din coloana SELECTED a `lms runtime ls`
+
+
 def lms_runtime_ls() -> dict:
     """`lms runtime ls` la pornirea sesiunii (L32). Intoarce iesirea bruta si daca runtime-ul din protocol apare
-    in ea: cod de iesire 0, iar numele si versiunea apar ca elemente separate (potrivire exacta) pe acelasi rand."""
+    in ea, selectat: cod de iesire 0, iar un rand contine elementul exact `nume@versiune` si bifa de selectie.
+    Formatul real (LM Studio 0.4.29, observat in pilot): `llama.cpp-win-x86_64-avx2@2.84.0   ✓   GGUF`."""
     exe = shutil.which("lms")
     if exe is None:
         return {"comanda_gasita": False, "iesire": None, "eroare": "comanda lms nu a fost gasita in PATH",
@@ -94,7 +98,8 @@ def lms_runtime_ls() -> dict:
         iesire = (p.stdout + p.stderr).decode("utf-8", "replace")
     except (OSError, subprocess.TimeoutExpired) as exc:
         return {"comanda_gasita": True, "iesire": None, "eroare": repr(exc), "runtime_gasit": False}
-    gasit = p.returncode == 0 and any(C.RUNTIME["name"] in rand.split() and C.RUNTIME["version"] in rand.split()
+    tinta = f'{C.RUNTIME["name"]}@{C.RUNTIME["version"]}'
+    gasit = p.returncode == 0 and any(tinta in rand.split() and SELECTAT in rand.split()
                                       for rand in iesire.splitlines())
     return {"comanda_gasita": True, "iesire": iesire, "eroare": None if p.returncode == 0 else
             f"cod de iesire {p.returncode}", "cod_iesire": p.returncode, "runtime_gasit": gasit}

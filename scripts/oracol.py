@@ -62,8 +62,13 @@ def _fara_diacritice(text: str) -> str:
 
 
 def text_fara_marcaj(text: str) -> str:
-    """Raspunsul fara randul (randurile) cu marcajul final, pentru masurile de limba."""
-    return "\n".join(r for r in _nfc(text).splitlines() if not _MARCAJ.search(r))
+    """Raspunsul fara marcajul final, pentru masurile de limba: pe fiecare rand cu marcaj se taie de la marcaj
+    pana la capatul randului; textul dinaintea marcajului de pe acelasi rand ramane (corectura dupa pilot)."""
+    randuri = []
+    for r in _nfc(text).splitlines():
+        m = _MARCAJ.search(r)
+        randuri.append(r[:m.start()] if m else r)
+    return "\n".join(randuri)
 
 
 def limba(text: str) -> dict:

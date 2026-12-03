@@ -93,6 +93,13 @@ class TestMasuriDescriptive(unittest.TestCase):
                                       "client. The answer is that she has the card.")["clasa"], "amestec")
         self.assertEqual(oracol.limba("RĂSPUNS: A")["clasa"], "nedeterminat")
 
+    def test_marcaj_pe_acelasi_rand_cu_explicatia(self):                          # corectura dupa pilot
+        t = "Laura se retrage, deci Daniela devine reprezentanta clasei. RĂSPUNS: B"
+        self.assertEqual(oracol.text_fara_marcaj(t), "Laura se retrage, deci Daniela devine reprezentanta clasei. ")
+        self.assertEqual(oracol.limba("Ana are card și cumpără peste prag, deci primește reducerea. RĂSPUNS: A")
+                         ["clasa"], "romana")
+        self.assertEqual(oracol.text_fara_marcaj("Explicație.\nRĂSPUNS: A — ș, ț"), "Explicație.\n")
+
     def test_marcajul_nu_conteaza_la_limba(self):
         self.assertEqual(oracol.limba("ANSWER: A")["clasa"], "nedeterminat")
 
@@ -188,10 +195,13 @@ class TestInterpretare(unittest.TestCase):
             p = subprocess.CompletedProcess([], cod, iesire.encode(), b"")
             with mock.patch("shutil.which", return_value="lms"), mock.patch("subprocess.run", return_value=p):
                 return lmstudio.lms_runtime_ls()["runtime_gasit"]
-        self.assertTrue(ruleaza(f"  {nume}   {ver}   (selected)\n"))
-        self.assertFalse(ruleaza(f"  {nume}   {ver}1\n"))
-        self.assertFalse(ruleaza(f"  {nume}-x   {ver}\n"))
-        self.assertFalse(ruleaza(f"  {nume}   {ver}\n", cod=1))
+        antet = "LLM ENGINE      SELECTED    MODEL FORMAT\n"
+        self.assertTrue(ruleaza(antet + f"{nume}@2.83.0          GGUF\n{nume}@{ver}     \u2713      GGUF\n"))
+        self.assertFalse(ruleaza(antet + f"{nume}@{ver}            GGUF\n"))            # instalat, dar neselectat
+        self.assertFalse(ruleaza(antet + f"{nume}@{ver}1    \u2713      GGUF\n"))
+        self.assertFalse(ruleaza(antet + f"{nume}-x@{ver}   \u2713      GGUF\n"))
+        self.assertFalse(ruleaza(antet + f"{nume}   {ver}   \u2713\n"))
+        self.assertFalse(ruleaza(antet + f"{nume}@{ver}     \u2713      GGUF\n", cod=1))
 
     def test_model_incarcat(self):
         v0 = {"data": [{"id": "m", "state": "loaded", "quantization": "Q4_K_M", "loaded_context_length": C.CONTEXT}]}

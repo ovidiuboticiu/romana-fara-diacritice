@@ -1,6 +1,6 @@
 # Protocol — Româna fără diacritice (E1)
 
-**Stare:** proiect; auditul pre-execuție (Codex și ChatGPT, commit `d93dd1a`) a fost făcut, iar corecturile aprobate sunt aplicate. Urmează pilotul.
+**Stare:** proiect; auditul pre-execuție (Codex și ChatGPT, commit `d93dd1a`), pilotul și testul de repetabilitate au fost făcute, iar corectura unică după pilot e aplicată (secțiunea 12). Urmează completarea secțiunii 12 de către autor și înghețarea.
 
 Experimentul E1 din `triere-cercetare` (Q01 + Q02, cu măsurile secundare Q20, Q24 și Q25). Protocolul urmează `standarde/protocol_model.md`. Regulile tehnice pentru cod sunt în `standarde/cerinte_cod.md` și se verifică prin teste (`scripts/test_*.py`), deci nu se repetă aici. Până la înghețare, acest document este un proiect de preînregistrare. Trierea auditului e în secțiunea 12.
 
@@ -107,7 +107,7 @@ Regula de superioritate nu demonstrează că efectul real depășește 5 pp. Ara
 
 **Volumul.**
 
-- **Setul principal:** 36 de șabloane × 6 instanțe = **216 sarcini**, adică 216 × 3 condiții × 7 modele = **4.536 de rulări**.
+- **Setul principal:** 36 de șabloane × 6 instanțe = **216 sarcini**, adică 216 × 3 condiții × 7 modele = **4.536 de rulări**; după ieșirea lui Gemma 4 26B-A4B (secțiunea 12), 6 modele și **3.888 de rulări**.
 - **Setul pilotului:** 6 șabloane separate × 2 instanțe = 12 sarcini (252 de rulări).
 
 **Corecturile de material după audit**, înainte ca vreun model să vadă sarcinile (C10, C03):
@@ -523,7 +523,7 @@ Nu poate atinge condițiile, măsura, regulile de decizie sau volumul (cu excep�
 
 ## 9. După rulare
 
-**9.1 Validarea umană.** `analiza.py` scrie `rezultate/principal/esantion_validare.csv`: 5 răspunsuri pe model și condiție (105 la 7 modele), cu seed fix (20261204). Pentru fiecare răspuns, autorul notează (C01, C04):
+**9.1 Validarea umană.** `analiza.py` scrie `rezultate/principal/esantion_validare.csv`: 5 răspunsuri pe model și condiție (105 la 7 modele, 90 la 6), cu seed fix (20261204). Pentru fiecare răspuns, autorul notează (C01, C04):
 
 - acordul cu oracolul;
 - dacă explicația concordă cu litera;
@@ -547,7 +547,7 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 3. **A − C compară versiuni complete ale acelorași cereri.** Realizarea traducerii (termeni, ordinea zi–lună, marcajul) poate schimba dificultatea fără a schimba cheia.
 4. **Setările de eșantionare diferă între familii** (cele recomandate de producători). Comparațiile sunt în interiorul fiecărui model, dar comparațiile descriptive între modele amestecă și efectul setărilor. Alte setări ar putea schimba și diferența dintre condiții, nu doar acuratețea absolută.
 5. **Explicația cerută înaintea literei** e aceeași cerință în toate condițiile, dar efectul ei asupra performanței poate diferi între condiții (C04).
-6. **Fără prompt de sistem explicit,** dar cu șablonul de chat al fiecărui model, aplicat de LM Studio.
+6. **Fără prompt de sistem explicit,** dar cu șablonul de chat al fiecărui model, aplicat de LM Studio. La Ministral 3, șablonul adaugă singur un prompt de sistem implicit, în engleză, când cererea nu are unul (observat în pilot: ~700 de tokeni de prompt la Ministral, față de ~170 la celelalte modele). E același în toate condițiile, deci nu atinge A − B în interiorul modelului; e însă ceea ce primește oricine folosește Ministral în LM Studio fără prompt de sistem, iar la A − C cererea în română vine după un text de sistem în engleză.
 7. **Măsurile de limbă și de litere sunt aproximative** și nu intră în verdicte.
 8. **Un singur laptop, un singur runtime, o singură cuantizare.** Timpii sunt specifici laptopului autorului.
 9. **Șabloanele și verificarea lor** au fost scrise cu asistență AI și verificate de doi auditori. O eroare de conținut rămasă poate afecta condițiile diferit, dacă interacționează cu limba, cu oracolul sau cu variantele (C12).
@@ -611,16 +611,17 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 
 | Decizie | Valoare |
 |---|---|
-| ID-urile modelelor (din `/v1/models`) | |
+| ID-urile modelelor (din `/v1/models`) | Cele 7 din 4.1, confirmate în pilot la fiecare apel (model, runtime 2.84.0, Q4_K_M) |
 | Calea, publisher-ul și SHA-256 ale fiecărui fișier GGUF | |
 | Șablonul de chat al fiecărui model (captură) | |
-| Limita finală de tokeni | |
-| Concluzia repetabilității și numărul de rulări pe sarcină | |
-| Gemma 4 26B-A4B: memorie, disc (observat), viteză → rămâne / iese | |
+| Limita finală de tokeni | **600**: cel mai lung răspuns din pilot a avut 300 de tokeni (Q3.5-4B, C14-2-A, tăiat la limită), deci 2 × 300 |
+| Concluzia repetabilității și numărul de rulări pe sarcină | **„o rulare”**: 84/84 poziții valide și potrivite cu pilotul; textul diferă la 39 de poziții, litera la 1 (M3-3B, I13-1-A: B în P și r1, D în r2), sub pragul de 2. Qwen3.5 dă același text la toate cele 24 de poziții; la Gemma 4 textele diferă des, dar litera nu. Seed-ul fix nu garantează textul identic pe acest laptop |
+| Gemma 4 26B-A4B: memorie, disc (observat), viteză → rămâne / iese | Memorie 99% (> 92%); disc 0–1%, fără activitate intensă (capturile autorului din Task Manager); viteză 11,4 tokeni/s. **Iese** după regula din 7.4 (ajunge un criteriu): `EXCLUSE_PRINCIPAL = ("G4-26B-A4B",)`, planul principal are 6 blocuri și 3888 de rulări. Simularea din secțiunea 5 a presupus 7 modele; cu 6, la aceleași presupuneri, intervalul e cu aproximativ √(7/6) ≈ 8% mai lat |
 | Ministral 3 14B: intră / nu intră | |
 | Numărul de instanțe pe șablon (6, dacă nu se decide altfel) | |
 | Materialul B citit de autor (secțiunea 3.1): observații | |
-| Corectura unică: ce s-a schimbat; mini-pilot da/nu | |
+| Corectura unică: ce s-a schimbat; mini-pilot da/nu | (1) `lms runtime ls`: potrivire pe elementul `nume@versiune` și bifa ✓ de pe același rând (formatul real din pilot; vechea potrivire ar fi oprit rularea principală); (2) măsurile de limbă și de litere (Q24, Q25): se taie doar marcajul, nu tot rândul, când „RĂSPUNS:” stă pe același rând cu explicația; scorarea nu se schimbă; (3) limita de tokeni 600; (4) Gemma 4 26B-A4B scos din planul principal. **Fără mini-pilot:** niciun text văzut de model nu s-a schimbat (7.5) |
+| Promptul de sistem implicit al Ministral 3 | Păstrat și declarat ca limită (11.6) |
 
 ## 13. Verificări din lecții
 

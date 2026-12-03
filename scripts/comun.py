@@ -36,7 +36,7 @@ MODELE = {
 }
 # Modelele scoase din rularea principala dupa pilot (PROTOCOL 7.4), de exemplu ("G4-26B-A4B",). Planurile deja
 # executate (pilot, repetabilitate, mini-pilot) raman neschimbate: decizia atinge doar planul principal.
-EXCLUSE_PRINCIPAL: tuple[str, ...] = ()
+EXCLUSE_PRINCIPAL: tuple[str, ...] = ("G4-26B-A4B",)   # PROTOCOL 7.4: memorie 99% > 92% in pilot
 CUANTIZARE = "Q4_K_M"
 CONTEXT = 8192
 RUNTIME = {"name": "llama.cpp-win-x86_64-avx2", "version": "2.84.0"}      # L32: citit, nu declarat
