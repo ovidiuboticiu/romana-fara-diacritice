@@ -601,7 +601,7 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 
 **Confirmată după audit, înainte de pilot** (2 decembrie 2026): eșantionarea recomandată de producătorul fiecărei familii în locul decodării lacome, propuse inițial de asistent (secțiunea 4.2). Autorul a observat că familia Qwen nu e recomandată la temperatura 0.
 
-**Propuse în acest protocol, de confirmat de autor înainte de înghețare:**
+**Propuse în acest protocol și confirmate de autor înainte de înghețare** (3 decembrie 2026):
 
 - un singur mesaj de utilizator, fără prompt de sistem explicit; explicația scurtă înaintea literei;
 - 36 de șabloane × 6 instanțe;
@@ -620,7 +620,7 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 | Gemma 4 26B-A4B: memorie, disc (observat), viteză → rămâne / iese | Memorie 99% (> 92%); disc 0–1%, fără activitate intensă (capturile autorului din Task Manager); viteză 11,4 tokeni/s. **Iese** după regula din 7.4 (ajunge un criteriu): `EXCLUSE_PRINCIPAL = ("G4-26B-A4B",)`, planul principal are 6 blocuri și 3888 de rulări. Simularea din secțiunea 5 a presupus 7 modele; cu 6, la aceleași presupuneri, intervalul e cu aproximativ √(7/6) ≈ 8% mai lat |
 | Ministral 3 14B: intră / nu intră | **Nu intră** (decizia autorului, 3 decembrie 2026): ar cere faze de calificare proprii, deci o a doua corectură (L01), și ~4–5 h în plus; E1 rămâne o întrebare despre modele mici, fără model peste 12B, iar asta se declară ca limită |
 | Numărul de instanțe pe șablon (6, dacă nu se decide altfel) | 6 (planul principal: 216 sarcini) |
-| Materialul B citit de autor (secțiunea 3.1): observații | |
+| Materialul B citit de autor (secțiunea 3.1): observații | Citit pe 3 decembrie 2026 (`rezultate/material_B_de_citit.md`, 42 de sarcini): fără probleme; varianta corectă rămâne aceeași și nu devin apărabile alte variante |
 | Corectura unică: ce s-a schimbat; mini-pilot da/nu | (1) `lms runtime ls`: potrivire pe elementul `nume@versiune` și bifa ✓ de pe același rând (formatul real din pilot; vechea potrivire ar fi oprit rularea principală); (2) măsurile de limbă și de litere (Q24, Q25): se taie doar marcajul, nu tot rândul, când „RĂSPUNS:” stă pe același rând cu explicația; scorarea nu se schimbă; (3) limita de tokeni 600; (4) Gemma 4 26B-A4B scos din planul principal. **Fără mini-pilot:** niciun text văzut de model nu s-a schimbat (7.5) |
 | Promptul de sistem implicit al Ministral 3 | Păstrat și declarat ca limită (11.6) |
 
