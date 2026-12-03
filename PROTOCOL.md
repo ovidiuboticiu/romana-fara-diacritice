@@ -291,6 +291,7 @@ Calculate pe materialul actual (`rezultate/repere_naive.md`), pe A, B și C sepa
 - În bloc, toate perechile (sarcină, condiție) rulează în ordine amestecată, fixată în plan.
 - Modelul se încarcă la prima cerere (JIT, cu setările salvate).
 - Rularea se poate opri oricând și se reia automat, cu aceleași seed-uri (L18). Atenție la QuickEdit în PowerShell.
+- Rularea principală se poate face pe etape, câte un model pe sesiune (`--un-model`), în ordinea blocurilor; pauzele dintre etape nu schimbă planul, iar fiecare model se reîncarcă oricum la începutul blocului lui. LM Studio, runtime-ul și setările rămân neschimbate până la final (codul verifică runtime-ul la fiecare sesiune).
 - **Planurile executate nu se schimbă** (Codex 8). Pilotul, repetabilitatea și mini-pilotul folosesc mereu toate cele 7 modele. O excludere decisă după pilot (secțiunea 7.4) se trece în `comun.EXCLUSE_PRINCIPAL` și atinge doar planul principal.
 - Un model adăugat după pilot (Ministral 3 14B) ar avea nevoie de faze proprii de calificare, implementate în corectura unică.
 

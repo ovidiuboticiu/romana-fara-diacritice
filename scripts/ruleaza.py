@@ -2,7 +2,10 @@
 
 python scripts/ruleaza.py --faza pilot
 python scripts/ruleaza.py --faza repetabilitate
-python scripts/ruleaza.py --faza principal [--max-rulari 500]
+python scripts/ruleaza.py --faza principal [--max-rulari 500] [--un-model]
+
+Cu --un-model, sesiunea termina modelul (blocul) inceput si se opreste; la pornirea urmatoare continua cu
+urmatorul model din plan. Ordinea blocurilor si seed-urile raman cele din plan.
 
 Sesiunea poate fi oprita oricand cu Ctrl+C; rularea in curs se pierde si se reface la sesiunea urmatoare, cu
 acelasi seed. Coduri de iesire: 0 = sesiune normala, 1 = probleme de integritate, 2 = oprit inainte de pornire,
@@ -48,7 +51,7 @@ MEDIU_PROTOCOL = [
 ]
 
 
-def ruleaza_sesiune(faza: str, max_rulari: int | None,
+def ruleaza_sesiune(faza: str, max_rulari: int | None, un_model: bool = False,
                     apel: Callable = lmstudio.apel,
                     get_json: Callable[[str], tuple] = lmstudio.get_json,
                     intrare: Callable[[str], str] = input,
@@ -58,10 +61,10 @@ def ruleaza_sesiune(faza: str, max_rulari: int | None,
         if r is None:
             print(C.MESAJ_REZERVAT)
             return 2
-        return _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls)
+        return _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls, un_model)
 
 
-def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
+def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls, un_model=False) -> int:
     sesiune = datetime.now(timezone.utc).strftime("S%Y%m%d_%H%M%S_%f")
     plan = C.citeste_json(C.cale_plan(faza))
     fisier = C.cale_rulari(faza)
@@ -232,6 +235,11 @@ def _sesiune(faza, max_rulari, apel, get_json, intrare, runtime_ls) -> int:
                     oprire, cod_oprire = ("runtime/cuantizare diferite sau doua rulari invalide la rand: "
                                           "verifica LM Studio"), 3
                     raise StopIteration
+            if un_model and pregatit:                       # blocul inceput in aceasta sesiune e terminat
+                ramase = [b["model"] for b in plan["blocuri"][plan["blocuri"].index(bloc) + 1:]]
+                oprire = (f"un model incheiat (--un-model): {bloc['model']}; urmeaza: "
+                          f"{', '.join(ramase) if ramase else 'niciunul'}")
+                raise StopIteration
     except StopIteration:
         pass
     except KeyboardInterrupt:
@@ -269,8 +277,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--faza", choices=C.FAZE, required=True)
     ap.add_argument("--max-rulari", type=int, default=None)
+    ap.add_argument("--un-model", action="store_true",
+                    help="termina modelul inceput si opreste sesiunea; urmatoarea pornire continua cu modelul urmator")
     a = ap.parse_args()
-    return ruleaza_sesiune(a.faza, a.max_rulari)
+    return ruleaza_sesiune(a.faza, a.max_rulari, un_model=a.un_model)
 
 
 if __name__ == "__main__":

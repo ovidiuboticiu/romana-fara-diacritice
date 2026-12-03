@@ -70,13 +70,15 @@ python scripts\ruleaza.py --faza minipilot
 python scripts\raport_pilot.py --faza minipilot
 ```
 
-Înghețarea (refuză dacă deciziile din pilot nu sunt complete), rularea principală (se poate opri cu Ctrl+C și se reia automat) și analiza (din clona Git, după tagul `v1.0-inghetat`):
+Înghețarea (refuză dacă deciziile din pilot nu sunt complete), rularea principală și analiza (din clona Git, după tagul `v1.0-inghetat`):
 
 ```powershell
 python scripts\ingheata.py
-python scripts\ruleaza.py --faza principal --max-rulari 500
+python scripts\ruleaza.py --faza principal --un-model
 python scripts\analiza.py
 ```
+
+Rularea principală se face pe etape: fiecare comandă `--un-model` termină un model și se oprește, iar următoarea continuă cu modelul următor din plan (6 etape, ~1–3,5 ore fiecare). Se poate opri oricând și cu Ctrl+C; rularea în curs se reface la pornirea următoare, cu același seed. Analiza se rulează o singură dată, după ultimul model. Între etape nu se actualizează LM Studio sau runtime-ul și nu se schimbă nimic în repo.
 
 La fiecare sesiune, programul întreabă setările LM Studio (Enter = valoarea din protocol). Runtime-ul nu se declară: programul îl citește singur. Atenție la QuickEdit din PowerShell: un clic în fereastră pune rularea pe pauză până apeși o tastă.
 

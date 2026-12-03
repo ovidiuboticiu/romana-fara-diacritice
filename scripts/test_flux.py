@@ -111,11 +111,11 @@ def runtime_lipsa():
     return {"comanda_gasita": False, "iesire": None, "eroare": "comanda lms nu a fost gasita", "runtime_gasit": False}
 
 
-def sesiune(faza, model=None, max_rulari=None, intrare=lambda _: "", runtime_ls=runtime_ok):
+def sesiune(faza, model=None, max_rulari=None, intrare=lambda _: "", runtime_ls=runtime_ok, un_model=False):
     model = model or ModelSimulat()
     with contextlib.redirect_stdout(io.StringIO()):
-        return ruleaza.ruleaza_sesiune(faza, max_rulari, apel=model, get_json=fabrica_get_json(model),
-                                       intrare=intrare, runtime_ls=runtime_ls)
+        return ruleaza.ruleaza_sesiune(faza, max_rulari, un_model=un_model, apel=model,
+                                       get_json=fabrica_get_json(model), intrare=intrare, runtime_ls=runtime_ls)
 
 
 def tacut(f, *a, **k):
@@ -267,7 +267,15 @@ class TestFlux(unittest.TestCase):
         self.assertEqual(rulari[-1]["stare"], "INVALIDA")
         self.assertEqual(rulari[-1]["detalii_eroare"]["etapa"], "runtime")
         self.assertEqual(sesiune("principal", max_rulari=50), 0)
-        self.assertEqual(sesiune("principal"), 0)
+        # Rularea pe etape (--un-model): fiecare sesiune termina un singur model, in ordinea din plan.
+        plan_p = C.citeste_json(C.cale_plan("principal"))
+        for k, bloc in enumerate(plan_p["blocuri"]):
+            self.assertEqual(sesiune("principal", un_model=True), 0)
+            st = verifica.stare_plan("principal")
+            for j, b in enumerate(plan_p["blocuri"]):
+                facute = [st[x["id"]] == "valida" for x in b["rulari"]]
+                self.assertTrue(all(facute) if j <= k else not any(facute), (k, j))
+        self.assertEqual(sesiune("principal", un_model=True), 0)          # nimic de facut: sesiune goala
         self.assertTrue(verifica.plan_incheiat(verifica.stare_plan("principal")))
 
         # 9. Manifest regenerat dupa rulare (alt cod statistic): analiza refuza (Codex 3).
