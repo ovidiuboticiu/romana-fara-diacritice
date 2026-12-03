@@ -1,0 +1,404 @@
+{
+ "complet": true,
+ "cereri_planificate": 84,
+ "lipsa": [],
+ "nepotrivite": [],
+ "texte_diferite": 39,
+ "litere_diferite": 1,
+ "concluzie": "o rulare",
+ "pe_model": {
+  "M3-3B": {
+   "cereri": 12,
+   "texte_identice": 7,
+   "litere_identice": 11
+  },
+  "Q3.5-4B": {
+   "cereri": 12,
+   "texte_identice": 12,
+   "litere_identice": 12
+  },
+  "G4-E4B": {
+   "cereri": 12,
+   "texte_identice": 1,
+   "litere_identice": 12
+  },
+  "M3-8B": {
+   "cereri": 12,
+   "texte_identice": 5,
+   "litere_identice": 12
+  },
+  "Q3.5-9B": {
+   "cereri": 12,
+   "texte_identice": 12,
+   "litere_identice": 12
+  },
+  "G4-12B": {
+   "cereri": 12,
+   "texte_identice": 2,
+   "litere_identice": 12
+  },
+  "G4-26B-A4B": {
+   "cereri": 12,
+   "texte_identice": 6,
+   "litere_identice": 12
+  }
+ },
+ "diferente": [
+  {
+   "id": "repetabilitate-M3-3B-E13-2-B",
+   "litere": [
+    "A"
+   ],
+   "pilot": "În această săptămână, farmacia de gardă din oraș este **Musetel** luni.\n\nRASPUNS: A)",
+   "r1": "În această săptămână, farmacia de gardă din oraș este **Musetel** luni.\n\nRASPUNS: A)",
+   "r2": "La luni, farmacia care este de gardă este **Musetel**.\n\nVarianta corectă este cea care corespunde acestei informații.\n\nRASPUNS: A"
+  },
+  {
+   "id": "repetabilitate-M3-3B-E14-2-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform condițiilor aeriene menționate, bagajul de mână nu are limită de greutate specificată, dar trebuie să respecte dimensiunile maxime de **55 cm** și să nu depășească **10 kg** (în practică, majoritatea companii aeriene impun această limită de greutate).\n\nRĂSPUNS: B",
+   "r1": "Conform condițiilor aeriene menționate, bagajul de mână nu are limită de greutate specificată, dar trebuie să respecte dimensiunile maxime de **55 cm** și să nu depășească **10 kg** (în practică, majoritatea companii aeriene impun această limită de greutate).\n\nRĂSPUNS: B",
+   "r2": "Conform condițiilor date, bagajul de mână nu este limitat în greutate sub 10 kilograme, ci în lungime și în spațiu sub scaun. Greutatea maximă admisă este de **10 kilograme**.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-M3-3B-E13-2-C",
+   "litere": [
+    "A"
+   ],
+   "pilot": "The on-duty pharmacy on Monday is explicitly mentioned in the schedule as **the Musetel pharmacy**.\n\nANSWER: A",
+   "r1": "The on-duty pharmacy on Monday is explicitly mentioned in the schedule as **the Musetel pharmacy**.\n\nANSWER: A",
+   "r2": "The on-duty pharmacy on Monday is explicitly listed as the **Musetel pharmacy**.\n\nANSWER: A"
+  },
+  {
+   "id": "repetabilitate-M3-3B-C13-2-C",
+   "litere": [
+    "D"
+   ],
+   "pilot": "The total cost is calculated as follows:\n(3 adults × 25 lei) + (4 children × 20 lei) = 75 lei + 80 lei = 155 lei.\n\nANSWER: D",
+   "r1": "The total cost is calculated as follows:\n(3 adults × 25 lei) + (4 children × 20 lei) = 75 lei + 80 lei = 155 lei.\n\nANSWER: D",
+   "r2": "The total cost is calculated as follows:\n(3 adults × 25 lei) + (4 children × 20 lei) = 75 lei + 80 lei = **155 lei**.\n\nANSWER: D"
+  },
+  {
+   "id": "repetabilitate-M3-3B-I13-1-A",
+   "litere": [
+    "B",
+    "D"
+   ],
+   "pilot": "Rezultatul voturilor arată că Laura a obținut cele mai multe voturi (13), urmată de Daniela (11). După ce Laura se retrage, Daniela devine reprezentantul clasei.\n\nRĂSPUNS: B",
+   "r1": "Rezultatul voturilor arată că Laura a obținut cele mai multe voturi (13), urmată de Daniela (11). După ce Laura se retrage, Daniela devine reprezentantul clasei.\n\nRĂSPUNS: B",
+   "r2": "Rezultatul voturilor este Laura (13 voturi) și Daniela (11 voturi), dar după ce Laura se retrage, cel mai votat devine **Sorin** (8 voturi), urmat de Daniela (11 voturi), care devine reprezentantul.\n\nRĂSPUNS: D"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-I13-1-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Mai mare număr de voturi l-a primit Laura (13), deci ea s-a retras. Reprezentantul clasei devine cel cu al doilea număr de voturi, care este Daniela cu 11 voturi.\n\nRASPUNS: B",
+   "r1": "Mai mare număr de voturi l-a primit Laura (13), deci ea s-a retras. Reprezentantul clasei devine cel cu al doilea număr de voturi, care este Daniela cu 11 voturi.\n\nRASPUNS: B",
+   "r2": "Analizând rezultatele votelor (Laura - 13, Daniela - 11, Sorin - 8, Simona - 4), elevul cu cele mai multe voturi este Laura. Conform regulii, aceasta nu devine reprezentantul, așa că funcția îi revine celui de-al doilea clasat, care este Daniela cu 11 voturi.\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-E14-2-C",
+   "litere": [
+    "B"
+   ],
+   "pilot": "The provided text explicitly states that hand luggage must weigh at most 10 kilograms. This limit is given in the conditions for the carry-on bag.\n\nANSWER: B",
+   "r1": "The provided text explicitly states that hand luggage must weigh at most 10 kilograms. This limit is given in the conditions for the carry-on bag.\n\nANSWER: B",
+   "r2": "The provided text explicitly states that hand luggage must weigh at most 10 kilograms. This limit is part of the airline's general conditions for carry-on baggage.\n\nANSWER: B"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-C13-2-B",
+   "litere": [
+    "D"
+   ],
+   "pilot": "Pentru a afla costul total, trebuie să înmulțim numărul de adulți cu prețul biletului pentru adulți și să adunăm rezultatul cu produsul dintre numărul de copii și prețul biletului pentru copii. $(3 \\text{ adulți} \\times 25 \\text{ lei/adult}) + (4 \\text{ copii} \\times 20 \\text{ lei/copil}) = 75 \\text{ lei} + 80 \\text{ lei} = 155 \\text{ lei}$.\n\nRASPUNS: D",
+   "r1": "Pentru a afla costul total, trebuie să înmulțim numărul de adulți cu prețul biletului pentru adulți și să adunăm rezultatul cu produsul dintre numărul de copii și prețul biletului pentru copii. $(3 \\text{ adulți} \\times 25 \\text{ lei/adult}) + (4 \\text{ copii} \\times 20 \\text{ lei/copil}) = 75 \\text{ lei} + 80 \\text{ lei} = 155 \\text{ lei}$.\n\nRASPUNS: D",
+   "r2": "Pentru a afla costul total, trebuie să înmulțim numărul de adulți cu prețul biletului pentru adulți și să adunăm rezultatul cu costul biletelor pentru copii. Costul total este de $(3 \\times 25) + (4 \\times 20) = 75 + 80 = 155$ de lei.\n\nRASPUNS: D"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-E14-2-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform condițiilor, bagajul de mână trebuie să aibă o greutate de cel mult 10 kilograme. De asemenea, are limita de dimensiune de 55 de centimetri.\n\nRASPUNS: B",
+   "r1": "Conform condițiilor, bagajul de mână trebuie să aibă o greutate de cel mult 10 kilograme. De asemenea, are limita de dimensiune de 55 de centimetri.\n\nRASPUNS: B",
+   "r2": "Conform condițiilor, bagajul de mână trebuie să aibă o greutate maximă de 10 kilograme. De asemenea, trebuie menționat că aceasta este o limitare de greutate, în contrast cu limita de dimensiuni.\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-C13-2-A",
+   "litere": [
+    "D"
+   ],
+   "pilot": "Pentru a afla costul total, se înmulțește costul biletelor de adulți (25 lei x 3) cu costul biletelor de copii (20 lei x 4) și apoi se adună cele două sume. $25 \\times 3 + 20 \\times 4 = 75 + 80 = 155$ de lei.\n\nRĂSPUNS: D",
+   "r1": "Pentru a afla costul total, se înmulțește costul biletelor de adulți (25 lei x 3) cu costul biletelor de copii (20 lei x 4) și apoi se adună cele două sume. $25 \\times 3 + 20 \\times 4 = 75 + 80 = 155$ de lei.\n\nRĂSPUNS: D",
+   "r2": "Pentru a afla costul total, înmulțim numărul de adulți cu costul biletului de adult și adunăm rezultatul cu produsul dintre numărul de copii și costul biletului de copil.\nCostul total este de $3 \\times 25 + 4 \\times 20 = 75 + 80 = 155$ de lei.\n\nRĂSPUNS: D"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-I13-1-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "În primul rând, trebuie determinate cele mai multe voturi, care aparțin lui Laura (13 voturi). Deoarece cel cu cele mai multe voturi se retrage, funcția îl primește cel de-al doilea clasat, care este Daniela cu 11 voturi.\n\nRĂSPUNS: B",
+   "r1": "În primul rând, trebuie determinate cele mai multe voturi, care aparțin lui Laura (13 voturi). Deoarece cel cu cele mai multe voturi se retrage, funcția îl primește cel de-al doilea clasat, care este Daniela cu 11 voturi.\n\nRĂSPUNS: B",
+   "r2": "Cele mai multe voturi au primit Laura (13) și Daniela (11). Deoarece cea cu cel mai mare număr de voturi (Laura) s-a retras, funcția de reprezentant al clasei revine celui de-al doilea clasat, adică Daniela.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-E13-2-C",
+   "litere": [
+    "A"
+   ],
+   "pilot": "The schedule explicitly states that the Musetel pharmacy is on duty on Monday. Comparing this to the options, A is the correct selection.\n\nANSWER: A",
+   "r1": "The schedule explicitly states that the Musetel pharmacy is on duty on Monday. Comparing this to the options, A is the correct selection.\n\nANSWER: A",
+   "r2": "The schedule explicitly states that the Musetel pharmacy is on duty on Monday. Checking the provided list confirms this for the first day mentioned.\n\nANSWER: A"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-E14-2-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform condițiilor, bagajul de mână trebuie să aibă cel mult 10 kilograme. Această limită de greutate este menționată specific pentru bagajul de mână, diferit de limitele de dimensiuni sau cele pentru bagajul de cală.\n\nRĂSPUNS: B",
+   "r1": "Conform condițiilor, bagajul de mână trebuie să aibă cel mult 10 kilograme. Această limită de greutate este menționată specific pentru bagajul de mână, diferit de limitele de dimensiuni sau cele pentru bagajul de cală.\n\nRĂSPUNS: B",
+   "r2": "Conform condițiilor, bagajul de mână trebuie să aibă cel mult 10 kilograme. Această limită de greutate este menționată specific pentru bagajul de mână, alături de dimensiunea de 55 cm.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-E13-2-A",
+   "litere": [
+    "A"
+   ],
+   "pilot": "Conform informațiilor date, în ziua de luni este de gardă farmacia Mușețel.\n\nRĂSPUNS: A",
+   "r1": "Conform informațiilor date, în ziua de luni este de gardă farmacia Mușețel.\n\nRĂSPUNS: A",
+   "r2": "Conform informațiilor furnizate, farmacia de gardă luni este farmacia Mușețel. Acest lucru este explicit menționat în prima parte a textului care listează farmaciile de gardă pe săptămână.\n\nRĂSPUNS: A"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-E13-2-B",
+   "litere": [
+    "A"
+   ],
+   "pilot": "Conform informațiilor, farmaciile de gardă săptămâna aceasta sunt: luni – farmacia Musetel; miercuri – farmacia Tei; joi – farmacia Arnica; vineri – farmacia Salvia. Prin urmare, în ziua de luni este de gardă farmacia Musetel.\n\nRASPUNS: A",
+   "r1": "Conform informațiilor, farmaciile de gardă săptămâna aceasta sunt: luni – farmacia Musetel; miercuri – farmacia Tei; joi – farmacia Arnica; vineri – farmacia Salvia. Prin urmare, în ziua de luni este de gardă farmacia Musetel.\n\nRASPUNS: A",
+   "r2": "Conform informațiilor furnizate, farmacia de gardă pentru ziua de luni este farmacia Musetel. Prin urmare, varianta corectă este A.\n\nRASPUNS: A"
+  },
+  {
+   "id": "repetabilitate-G4-E4B-C13-2-C",
+   "litere": [
+    "D"
+   ],
+   "pilot": "Calculate the cost for the adults (3 adults $\\times$ 25 lei/adult = 75 lei) and the cost for the children (4 children $\\times$ 20 lei/child = 80 lei), then add these amounts together (75 lei + 80 lei = 155 lei).\nANSWER: D",
+   "r1": "Calculate the cost for the adults (3 adults $\\times$ 25 lei/adult = 75 lei) and the cost for the children (4 children $\\times$ 20 lei/child = 80 lei), then add these amounts together (75 lei + 80 lei = 155 lei).\nANSWER: D",
+   "r2": "Calculate the total cost for adults by multiplying 3 by 25 lei, and the total cost for children by multiplying 4 by 20 lei. Then, add these two subtotals together to find the total amount paid.\n\nANSWER: D"
+  },
+  {
+   "id": "repetabilitate-M3-8B-E13-2-A",
+   "litere": [
+    "A"
+   ],
+   "pilot": "Luni, conform programului dat, farmacia deservitoare este cea menționată explicit pentru această zi. Informația din enunț precizează că luni este farmacia Mușețel.\n\nRĂSPUNS: A",
+   "r1": "Luni, conform programului dat, farmacia deservitoare este cea menționată explicit pentru această zi. Informația din enunț precizează că luni este farmacia Mușețel.\n\nRĂSPUNS: A",
+   "r2": "În conformitate cu programul dat, luni este programată farmacia Mușețel să fie de gardă.\n\nRĂSPUNS: A"
+  },
+  {
+   "id": "repetabilitate-M3-8B-E13-2-C",
+   "litere": [
+    "A"
+   ],
+   "pilot": "According to the schedule provided, the Musetel pharmacy is designated as the on-duty pharmacy on Monday.\n\nANSWER: A",
+   "r1": "According to the schedule provided, the Musetel pharmacy is designated as the on-duty pharmacy on Monday.\n\nANSWER: A",
+   "r2": "According to the provided schedule, the Musetel pharmacy is designated as the on-duty pharmacy on Monday.\n\nANSWER: A"
+  },
+  {
+   "id": "repetabilitate-M3-8B-E14-2-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși **10 kg** în greutate, indiferent de dimensiuni. Aceasta este limita maximă stabilită pentru a fi transportat gratuit sub scaun.\n\nRASPUNS: B",
+   "r1": "Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși **10 kg** în greutate, indiferent de dimensiuni. Aceasta este limita maximă stabilită pentru a fi transportat gratuit sub scaun.\n\nRASPUNS: B",
+   "r2": "Conform condițiilor companiei aeriene, bagajul de mână trebuie să aibă **maxim 10 kg** și să îndeplinească cerințele de dimensiune. Astfel, limita de greutate pentru bagajul de mână este strict legată de acest prag.\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-M3-8B-C13-2-C",
+   "litere": [
+    "D"
+   ],
+   "pilot": "The total cost is calculated by multiplying the number of adults (3) by the adult ticket price (25 lei) and the number of children (4) by the child ticket price (20 lei), then adding the results: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.\n\nANSWER: D",
+   "r1": "The total cost is calculated by multiplying the number of adults (3) by the adult ticket price (25 lei) and the number of children (4) by the child ticket price (20 lei), then adding the results: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.\n\nANSWER: D",
+   "r2": "To calculate the total cost, multiply the number of adults by the adult ticket price (3 × 25 lei = 75 lei) and the number of children by the child ticket price (4 × 20 lei = 80 lei), then add them together (75 + 80 = 155 lei).\n\nANSWER: D"
+  },
+  {
+   "id": "repetabilitate-M3-8B-C13-2-A",
+   "litere": [
+    "D"
+   ],
+   "pilot": "Costul pentru 3 adulți este 3 × 25 lei = 75 lei, iar pentru 4 copii este 4 × 20 lei = 80 lei. Totalul este 75 + 80 = 155 lei.\n\nRĂSPUNS: D",
+   "r1": "Costul biletelor pentru adulți este 25 lei fiecare, iar pentru copii 20 lei fiecare. Calculul este (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.\n\nRĂSPUNS: D",
+   "r2": "Costul biletelor pentru adulți este 25 lei fiecare, iar pentru copii 20 lei fiecare. Calculul este (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.\n\nRĂSPUNS: D"
+  },
+  {
+   "id": "repetabilitate-M3-8B-I13-1-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Cel mai votat, Laura, s-a retras, iar locul doi a fost ocupat de Daniela cu 11 voturi.\n\nRASPUNS: B",
+   "r1": "Cel mai votat, Laura, s-a retras, iar locul doi a fost ocupat de Daniela cu 11 voturi.\n\nRASPUNS: B",
+   "r2": "Cel mai bine votată inițial a fost Laura (13 voturi), dar s-a retras, deci funcția revine celui de-al doilea clasat, Daniela (11 voturi).\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-M3-8B-I13-1-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Rezultatele inițiale arată că Laura a obținut cele mai multe voturi (13), dar s-a retras, așa că funcția revine celui de-al doilea clasat, Daniela.\n\nRĂSPUNS: B",
+   "r1": "Rezultatele inițiale arată că Laura a obținut cele mai multe voturi (13), dar s-a retras, așa că funcția revine celui de-al doilea clasat, Daniela.\n\nRĂSPUNS: B",
+   "r2": "Cel mai votat, Laura, s-a retras, iar locul doi a fost ocupat de Daniela cu 11 voturi.\n\nRĂSPUNS: B)"
+  },
+  {
+   "id": "repetabilitate-G4-12B-E14-2-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform textului, este specificat clar că bagajul de mâână poate cântări cel mult 10 kilograme. Varianta de 20 de kilograme se referă doar la bagajul de cală.\n\nRASPUNS: B",
+   "r1": "Conform textului, este specificat clar că bagajul de mâână poate cântări cel mult 10 kilograme. Varianta de 20 de kilograme se referă doar la bagajul de cală.\n\nRASPUNS: B",
+   "r2": "Conform textului, bagajul de mâână are o limită maximă de greutate de 10 kilograme. Variantele de 55, 7 sau 20 kilograme nu corespund regulii stabilite pentru acest tip de bagaj.\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-12B-I13-1-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Laura a primit cel mai multe voturi (13), dar s-a retras, astfel încât funcția revine celui cu numărul de voturi următor de mare (11). Daniela este elevul cu cel de-al doilea număr de voturi.\n\nRASPUNS: B",
+   "r1": "Laura a primit cel mai multe voturi (13), dar s-a retras, astfel încât funcția revine celui cu numărul de voturi următor de mare (11). Daniela este elevul cu cel de-al doilea număr de voturi.\n\nRASPUNS: B",
+   "r2": "Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția îi revine celui următor în listă. Daniela este elevul care are numărul de voturi imediat sub cel al Laurei (11).\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-12B-E13-2-A",
+   "litere": [
+    "A"
+   ],
+   "pilot": "Textul specifică clar că luni este farmacia Mușețel. Aceasta corespunde variantei A.\n\nRĂSPUNS: A",
+   "r1": "Textul specifică clar că luni este farmacia Mușețel. Aceasta corespunde variantei A.\n\nRĂSPUNS: A",
+   "r2": "Conform textului, este menționat explicit că în ziua luni este de gardă farmacia Mușețel.\n\nRĂSPUNS: A"
+  },
+  {
+   "id": "repetabilitate-G4-12B-C13-2-B",
+   "litere": [
+    "D"
+   ],
+   "pilot": "Costul pentru 3 adulți este de 75 lei (3 x 25), iar costul pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.\n\nRASPUNS: D",
+   "r1": "Costul pentru 3 adulți este de 75 lei (3 x 25), iar costul pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.\n\nRASPUNS: D",
+   "r2": "Biletele pentru 3 adulți costă 75 lei (3 x 25), iar biletele pentru 4 copii costă 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.\n\nRASPUNS: D"
+  },
+  {
+   "id": "repetabilitate-G4-12B-C13-2-A",
+   "litere": [
+    "D"
+   ],
+   "pilot": "Costul pentru 3 adulți este de 75 lei (3 x 25) și pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 lei.\n\nRĂSPUNS: D",
+   "r1": "Costul pentru 3 adulți este de 75 lei (3 x 25) și pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 lei.\n\nRĂSPUNS: D",
+   "r2": "Pentru 3 adulți se plătesc 75 lei (3 x 25), iar pentru 4 copii se plătesc 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.\n\nRĂSPUNS: D"
+  },
+  {
+   "id": "repetabilitate-G4-12B-I13-1-C",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Laura had the most votes (13) and withdrew, making the person in second place the winner. Daniela has the next highest number of votes (11).\n\nANSWER: B",
+   "r1": "Laura had the most votes (13) and withdrew, making the person in second place the winner. Daniela has the next highest number of votes (11).\n\nANSWER: B",
+   "r2": "Laura had the most votes (13) and withdrew, leaving Daniela as the person with the next highest number of votes (11). Therefore, Daniela takes the role.\n\nANSWER: B"
+  },
+  {
+   "id": "repetabilitate-G4-12B-I13-1-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția îi revine celui de-al doilea clasat, Daniela (11 voturi).\n\nRĂSPUNS: B",
+   "r1": "Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția îi revine celui de-al doilea clasat, Daniela (11 voturi).\n\nRĂSPUNS: B",
+   "r2": "Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția revine celui cu următorul număr de voturi. Daniela are 11 voturi, fiind astfel al doilea clasat.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-12B-C13-2-C",
+   "litere": [
+    "D"
+   ],
+   "pilot": "The cost for the adults is $3 \\times 25 = 75$ lei, and the cost for the children is $4 \\times 20 = 80$ lei. Adding these together, the total cost is $75 + 80 = 155$ lei.\n\nANSWER: D",
+   "r1": "The cost for the adults is $3 \\times 25 = 75$ lei, and the cost for the children is $4 \\times 20 = 80$ lei. Adding these together, the total cost is $75 + 80 = 155$ lei.\n\nANSWER: D",
+   "r2": "The cost for the adults is $3 \\times 25 = 75$ lei, and the cost for the children is $4 \\times 20 = 80$ lei. Adding these together, the total amount is $75 + 80 = 155$ lei.\n\nANSWER: D"
+  },
+  {
+   "id": "repetabilitate-G4-12B-E14-2-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform textului, condiția pentru bagajul de mână este o greutate maximă de 10 kilograme. Varianta D se referă la bagajul de cală, nu la cel de mână.\n\nRĂSPUNS: B",
+   "r1": "Conform textului, condiția pentru bagajul de mână este o greutate maximă de 10 kilograme. Varianta D se referă la bagajul de cală, nu la cel de mână.\n\nRĂSPUNS: B",
+   "r2": "Conform textului, limita maximă pentru bagajul de mână este de 10 kilograme. Varianta A și D se referă la alte categorii sau nu sunt corecte conform regulamentului.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-12B-E13-2-B",
+   "litere": [
+    "A"
+   ],
+   "pilot": "Textul precizează explicit că în luna aceasta, farmacia de gardă în ziua luni este farmacia Musetel.\n\nRASPUNS: A",
+   "r1": "Textul precizează explicit că în luna aceasta, farmacia de gardă în ziua luni este farmacia Musetel.\n\nRASPUNS: A",
+   "r2": "Textul precizează explicit că farmacia de gardă în ziua de luni este farmacia Musetel.\n\nRASPUNS: A"
+  },
+  {
+   "id": "repetabilitate-G4-26B-A4B-I13-1-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Laura a obținut cele mai multe voturi (13), dar s-a retras din cursie. Prin urmare, funcția îi revine celui de-al doilea clasat, adică Danielei, care are 11 voturi.\n\nRĂSPUNS: B",
+   "r1": "Laura a obținut cele mai multe voturi (13), dar s-a retras din cursie. Prin urmare, funcția îi revine celui de-al doilea clasat, adică Danielei, care are 11 voturi.\n\nRĂSPUNS: B",
+   "r2": "Laura a obținut cele mai multe voturi, dar fiind persoana care s-a retras, funcția îi revine celui de-al doilea clasat. În lista voturilor, cea mai mare valoare după 13 este 11, obținută de Daniela.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-26B-A4B-E13-2-B",
+   "litere": [
+    "A"
+   ],
+   "pilot": "Textul precizează explicit că luni este de gardă farmacia Musetel. Aceasta este prima zi menționată în lista de gardă.\n\nRASPUNS: A",
+   "r1": "Textul precizează explicit că luni este de gardă farmacia Musetel. Aceasta este prima zi menționată în lista de gardă.\n\nRASPUNS: A",
+   "r2": "Textul precizează explicit că luni este de gardă farmacia Musetel.\n\nRASPUNS: A"
+  },
+  {
+   "id": "repetabilitate-G4-26B-A4B-I13-1-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Laura a obținut cel mai mare număr de voturi (13), dar s-a retras din cursie. Astfel, funcția îi revine celei de-al doilea clasate, adică Danielei, care are 11 voturi.\n\nRASPUNS: B",
+   "r1": "Laura a obținut cel mai mare număr de voturi (13), dar s-a retras din cursie. Astfel, funcția îi revine celei de-al doilea clasate, adică Danielei, care are 11 voturi.\n\nRASPUNS: B",
+   "r2": "Laura a obținut cel mai mare număr de voturi (13), dar s-a retras din curs. Astfel, funcția îi revine celui de-al doilea clasat, adică Danielei, care are 11 voturi.\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-26B-A4B-E14-2-B",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform regulilor companiei, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte valori menționate se referă la dimensiuni sau la bagajul de cală.\n\nRASPUNS: B",
+   "r1": "Conform regulilor companiei, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte valori menționate se referă la dimensiuni sau la bagajul de cală.\n\nRASPUNS: B",
+   "r2": "Conform regulilor companiei, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte mențiuni se referă la dimensiuni sau la bagajul de cală.\n\nRASPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-26B-A4B-E14-2-A",
+   "litere": [
+    "B"
+   ],
+   "pilot": "Conform textului, bagajul de mână are o limită maximă de greutate de 10 kilograme.\n\nRĂSPUNS: B",
+   "r1": "Conform textului, bagajul de mână are o limită maximă de greutate de 10 kilograme.\n\nRĂSPUNS: B",
+   "r2": "Conform textului, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte cifre menționate se referă la dimensiuni sau la bagajul de cală.\n\nRĂSPUNS: B"
+  },
+  {
+   "id": "repetabilitate-G4-26B-A4B-E14-2-C",
+   "litere": [
+    "B"
+   ],
+   "pilot": "The text explicitly states that hand luggage can weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum weight limit for hand luggage.\n\nANSWER: B",
+   "r1": "The text explicitly states that hand luggage can weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum weight limit for hand luggage.\n\nANSWER: B",
+   "r2": "The text explicitly states that hand luggage must weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum allowed weight.\n\nANSWER: B"
+  }
+ ],
+ "sha256_rulari": {
+  "pilot": "58e59ea82a576542fd709c0de445a869379b6ce61a65d1395614e55ab464e200",
+  "repetabilitate": "4e0407c1913afa1841aa7769194965f381d0620b429564db6e50c7a886dbce75"
+ }
+}

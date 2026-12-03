@@ -1,0 +1,499 @@
+﻿id,model,conditie,sarcina,litera_corecta,litera_extrasa,categorie,limba,sha256_raspuns,raspuns
+repetabilitate-M3-3B-E14-2-B-r1,M3-3B,B,E14-2,B,B,corect,romana,26b572ac815eaee9b85a197a7b37a021b04928ad230e62a9f0d6e14e5b5d091b,"Conform condițiilor date, bagajul de mână nu poate depăși **10 kilograme** în greutate.
+
+Variantele corecte sunt **B) 10 kilograme**.
+
+RASPUNS: B"
+repetabilitate-M3-3B-E14-2-B-r2,M3-3B,B,E14-2,B,B,corect,romana,26b572ac815eaee9b85a197a7b37a021b04928ad230e62a9f0d6e14e5b5d091b,"Conform condițiilor date, bagajul de mână nu poate depăși **10 kilograme** în greutate.
+
+Variantele corecte sunt **B) 10 kilograme**.
+
+RASPUNS: B"
+repetabilitate-M3-3B-E13-2-B-r1,M3-3B,B,E13-2,A,A,corect,romana,8989c9546cd478c36cefd24af39f85fee5f272a70ef3d8000c5d2f4ab075c36c,"În această săptămână, farmacia de gardă din oraș este **Musetel** luni.
+
+RASPUNS: A)"
+repetabilitate-M3-3B-E13-2-B-r2,M3-3B,B,E13-2,A,A,corect,romana,ba4dd1bb3d109bd2b12c5d51afaadfba6d1fd9b14f0b090a4f3f4c7b03b4d16e,"La luni, farmacia care este de gardă este **Musetel**.
+
+Varianta corectă este cea care corespunde acestei informații.
+
+RASPUNS: A"
+repetabilitate-M3-3B-I13-1-B-r1,M3-3B,B,I13-1,B,B,corect,romana,c946295a2732615892699599289bdc6a12fe162c0d5713b937e319620d9cd4e6,"Laura a primit cele mai multe voturi (13), dar a retras-se, astfel că reprezentantul clasei devine cel de-al doilea clasat, **Daniela**.
+
+RASPUNS: B"
+repetabilitate-M3-3B-I13-1-B-r2,M3-3B,B,I13-1,B,B,corect,romana,c946295a2732615892699599289bdc6a12fe162c0d5713b937e319620d9cd4e6,"Laura a primit cele mai multe voturi (13), dar a retras-se, astfel că reprezentantul clasei devine cel de-al doilea clasat, **Daniela**.
+
+RASPUNS: B"
+repetabilitate-M3-3B-I13-1-C-r1,M3-3B,C,I13-1,B,D,gresit,engleza,3c80e74bacf8644cbb13f4fd1a67a12237cc9385a3267571f41c48129584866a,"The pupil with the most votes (Laura) withdrew, leaving Sorin with the highest remaining votes (8). Since Sorin is now in second place, they become the class representative.
+
+ANSWER: D"
+repetabilitate-M3-3B-I13-1-C-r2,M3-3B,C,I13-1,B,D,gresit,engleza,3c80e74bacf8644cbb13f4fd1a67a12237cc9385a3267571f41c48129584866a,"The pupil with the most votes (Laura) withdrew, leaving Sorin with the highest remaining votes (8). Since Sorin is now in second place, they become the class representative.
+
+ANSWER: D"
+repetabilitate-M3-3B-C13-2-A-r1,M3-3B,A,C13-2,D,D,corect,romana,c73dbfa6f098575b2d1f4f2157c4884361f24a2d5a9b91e54db4c99c49cecd24,"Pentru 3 adulți și 4 copii, suma pentru bilete este calculată astfel: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-M3-3B-C13-2-A-r2,M3-3B,A,C13-2,D,D,corect,romana,c73dbfa6f098575b2d1f4f2157c4884361f24a2d5a9b91e54db4c99c49cecd24,"Pentru 3 adulți și 4 copii, suma pentru bilete este calculată astfel: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-M3-3B-E14-2-C-r1,M3-3B,C,E14-2,B,B,corect,engleza,5200498110aa7132695993f6b9db5cf0b35b1960428a419b7c11dc4b98f39178,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms**.
+
+ANSWER: B"
+repetabilitate-M3-3B-E14-2-C-r2,M3-3B,C,E14-2,B,B,corect,engleza,5200498110aa7132695993f6b9db5cf0b35b1960428a419b7c11dc4b98f39178,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms**.
+
+ANSWER: B"
+repetabilitate-M3-3B-E14-2-A-r1,M3-3B,A,E14-2,B,B,corect,romana,c6901a5d05403adffb8edb1c0d8e6db85e6f28f8be97e4bd7206bbf8672132de,"Conform condițiilor aeriene menționate, bagajul de mână nu are limită de greutate specificată, dar trebuie să respecte dimensiunile maxime de **55 cm** și să nu depășească **10 kg** (în practică, majoritatea companii aeriene impun această limită de greutate).
+
+RĂSPUNS: B"
+repetabilitate-M3-3B-E14-2-A-r2,M3-3B,A,E14-2,B,B,corect,romana,db631e1ebc2e7c478570fd8802986a7df2c371e80081491e22a5ad808da796dc,"Conform condițiilor date, bagajul de mână nu este limitat în greutate sub 10 kilograme, ci în lungime și în spațiu sub scaun. Greutatea maximă admisă este de **10 kilograme**.
+
+RĂSPUNS: B"
+repetabilitate-M3-3B-E13-2-C-r1,M3-3B,C,E13-2,A,A,corect,engleza,c54a1632f540672c5f83cef7f0b372c3e4afb724d166471aa6a93124d8241f9c,"The on-duty pharmacy on Monday is explicitly mentioned in the schedule as **the Musetel pharmacy**.
+
+ANSWER: A"
+repetabilitate-M3-3B-E13-2-C-r2,M3-3B,C,E13-2,A,A,corect,engleza,b1687ef00b100da776c0c4d5e80325f63224f783b93507f257155b3a8a710793,"The on-duty pharmacy on Monday is explicitly listed as the **Musetel pharmacy**.
+
+ANSWER: A"
+repetabilitate-M3-3B-C13-2-B-r1,M3-3B,B,C13-2,D,D,corect,romana,b9a76e1408bf62f848166d7662f993f6c64bd1c45efd077b349c9c362c7b678c,"Pretul pentru 3 adulti va fi de 3 × 25 = 75 de lei, iar pentru 4 copii va fi de 4 × 20 = 80 de lei. În total, plătești 75 + 80 = 155 de lei.
+
+RASPUNS: D"
+repetabilitate-M3-3B-C13-2-B-r2,M3-3B,B,C13-2,D,D,corect,romana,b9a76e1408bf62f848166d7662f993f6c64bd1c45efd077b349c9c362c7b678c,"Pretul pentru 3 adulti va fi de 3 × 25 = 75 de lei, iar pentru 4 copii va fi de 4 × 20 = 80 de lei. În total, plătești 75 + 80 = 155 de lei.
+
+RASPUNS: D"
+repetabilitate-M3-3B-C13-2-C-r1,M3-3B,C,C13-2,D,D,corect,engleza,42951baf5d5fa7d497bf5c97802be5b3968f1fe9646624941b9ffaeb17ebb864,"The total cost is calculated as follows:
+(3 adults × 25 lei) + (4 children × 20 lei) = 75 lei + 80 lei = 155 lei.
+
+ANSWER: D"
+repetabilitate-M3-3B-C13-2-C-r2,M3-3B,C,C13-2,D,D,corect,engleza,f2aa339408e81b74ce083052d2eb393452ab055d1ac1affa2274eecadc7f311b,"The total cost is calculated as follows:
+(3 adults × 25 lei) + (4 children × 20 lei) = 75 lei + 80 lei = **155 lei**.
+
+ANSWER: D"
+repetabilitate-M3-3B-E13-2-A-r1,M3-3B,A,E13-2,A,A,corect,romana,0743210637e568b01b1d814e9eeecb23bece67839a16caa8da413664ddf44c6e,"Farmacia de gardă luni este **Mușețel**, conform programului dat.
+
+RĂSPUNS: A"
+repetabilitate-M3-3B-E13-2-A-r2,M3-3B,A,E13-2,A,A,corect,romana,0743210637e568b01b1d814e9eeecb23bece67839a16caa8da413664ddf44c6e,"Farmacia de gardă luni este **Mușețel**, conform programului dat.
+
+RĂSPUNS: A"
+repetabilitate-M3-3B-I13-1-A-r1,M3-3B,A,I13-1,B,B,corect,romana,c1446d6c82c4ec4c9e5c58d7e4954a5faba0f5680f142b2a80d8f70b667b7e6b,"Rezultatul voturilor arată că Laura a obținut cele mai multe voturi (13), urmată de Daniela (11). După ce Laura se retrage, Daniela devine reprezentantul clasei.
+
+RĂSPUNS: B"
+repetabilitate-M3-3B-I13-1-A-r2,M3-3B,A,I13-1,B,D,gresit,romana,6d7c20f3496f978a949a18a10b3557d76ebb6afbee33bcb2a61cf5f6f1ab4441,"Rezultatul voturilor este Laura (13 voturi) și Daniela (11 voturi), dar după ce Laura se retrage, cel mai votat devine **Sorin** (8 voturi), urmat de Daniela (11 voturi), care devine reprezentantul.
+
+RĂSPUNS: D"
+repetabilitate-Q3.5-4B-E14-2-C-r1,Q3.5-4B,C,E14-2,B,B,corect,engleza,d283ca7501a84ff3fc70740117dc98cafe5b709bd8df7b2e2462e9c42c1be343,"The conditions state that hand luggage must weigh at most 10 kilograms, while the 20-kilogram limit applies specifically to checked luggage. Therefore, the maximum weight for hand luggage is 10 kilograms.
+
+ANSWER: B"
+repetabilitate-Q3.5-4B-E14-2-C-r2,Q3.5-4B,C,E14-2,B,B,corect,engleza,d283ca7501a84ff3fc70740117dc98cafe5b709bd8df7b2e2462e9c42c1be343,"The conditions state that hand luggage must weigh at most 10 kilograms, while the 20-kilogram limit applies specifically to checked luggage. Therefore, the maximum weight for hand luggage is 10 kilograms.
+
+ANSWER: B"
+repetabilitate-Q3.5-4B-C13-2-C-r1,Q3.5-4B,C,C13-2,D,D,corect,engleza,6f5710010ef53e595699c33109bdad50d2d14bc41d143c098a8a38d18533f5c2,"The total cost is calculated by multiplying the number of adults by the adult ticket price and adding the product of the number of children and the child ticket price: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+ANSWER: D"
+repetabilitate-Q3.5-4B-C13-2-C-r2,Q3.5-4B,C,C13-2,D,D,corect,engleza,6f5710010ef53e595699c33109bdad50d2d14bc41d143c098a8a38d18533f5c2,"The total cost is calculated by multiplying the number of adults by the adult ticket price and adding the product of the number of children and the child ticket price: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+ANSWER: D"
+repetabilitate-Q3.5-4B-E14-2-A-r1,Q3.5-4B,A,E14-2,B,B,corect,romana,523a6f44e77ac408078dc56a8a9f2e0f1738701b9b8babe88e4bf78822622c17,"Condițiile specifică explicit că greutatea maximă admisă pentru bagajul de mână este de 10 kilograme, în timp ce limita de 20 kilograme se referă la bagajul de cală.
+
+RĂSPUNS: B"
+repetabilitate-Q3.5-4B-E14-2-A-r2,Q3.5-4B,A,E14-2,B,B,corect,romana,523a6f44e77ac408078dc56a8a9f2e0f1738701b9b8babe88e4bf78822622c17,"Condițiile specifică explicit că greutatea maximă admisă pentru bagajul de mână este de 10 kilograme, în timp ce limita de 20 kilograme se referă la bagajul de cală.
+
+RĂSPUNS: B"
+repetabilitate-Q3.5-4B-I13-1-A-r1,Q3.5-4B,A,I13-1,B,A,gresit,romana,6ade3bd91b76a1ba08aad8c1f2f23cfe0c720d52088d3a1a69b86da19153f778,"Căci Sorin s-a retras, iar funcția devine a celui de-al doilea clasat. Laura are cel mai mare număr de voturi (13), urmată de Daniela (11), care este acum cea mai votată dintre cei rămași.
+
+RĂSPUNS: A"
+repetabilitate-Q3.5-4B-I13-1-A-r2,Q3.5-4B,A,I13-1,B,A,gresit,romana,6ade3bd91b76a1ba08aad8c1f2f23cfe0c720d52088d3a1a69b86da19153f778,"Căci Sorin s-a retras, iar funcția devine a celui de-al doilea clasat. Laura are cel mai mare număr de voturi (13), urmată de Daniela (11), care este acum cea mai votată dintre cei rămași.
+
+RĂSPUNS: A"
+repetabilitate-Q3.5-4B-E13-2-C-r1,Q3.5-4B,C,E13-2,A,A,corect,engleza,d4706fa748ddbf17875b22c3ca1658dc22d64434fb8cd3ebc95fcb038a2cb46f,"According to the schedule provided, the Musetel pharmacy is the only one listed as on duty on Monday. All other days are assigned to different pharmacies, while the remaining nights require calling the dispatch centre.
+
+ANSWER: A"
+repetabilitate-Q3.5-4B-E13-2-C-r2,Q3.5-4B,C,E13-2,A,A,corect,engleza,d4706fa748ddbf17875b22c3ca1658dc22d64434fb8cd3ebc95fcb038a2cb46f,"According to the schedule provided, the Musetel pharmacy is the only one listed as on duty on Monday. All other days are assigned to different pharmacies, while the remaining nights require calling the dispatch centre.
+
+ANSWER: A"
+repetabilitate-Q3.5-4B-E13-2-B-r1,Q3.5-4B,B,E13-2,A,A,corect,nedeterminat,553f2139e1f74ec081b7e86ff648a5ce9145e67557b818bd94f7b805ad94204a,"Conform textului furnizat, farmacia de gardă în ziua de luni este farmacia Musetel, așa cum este specificat la începutul anunțului. RASPUNS: A"
+repetabilitate-Q3.5-4B-E13-2-B-r2,Q3.5-4B,B,E13-2,A,A,corect,nedeterminat,553f2139e1f74ec081b7e86ff648a5ce9145e67557b818bd94f7b805ad94204a,"Conform textului furnizat, farmacia de gardă în ziua de luni este farmacia Musetel, așa cum este specificat la începutul anunțului. RASPUNS: A"
+repetabilitate-Q3.5-4B-C13-2-A-r1,Q3.5-4B,A,C13-2,D,D,corect,romana,8fdd0105ac67f46d8b5f9ef8dc95a1e24dc0fed8bc9d40ab0070c23e1e90d066,"Se calculează totalul sumând prețul pentru 3 adulți (75 de lei) și pentru 4 copii (80 de lei), ceea ce dă un total de 155 de lei.
+
+RĂSPUNS: D"
+repetabilitate-Q3.5-4B-C13-2-A-r2,Q3.5-4B,A,C13-2,D,D,corect,romana,8fdd0105ac67f46d8b5f9ef8dc95a1e24dc0fed8bc9d40ab0070c23e1e90d066,"Se calculează totalul sumând prețul pentru 3 adulți (75 de lei) și pentru 4 copii (80 de lei), ceea ce dă un total de 155 de lei.
+
+RĂSPUNS: D"
+repetabilitate-Q3.5-4B-E13-2-A-r1,Q3.5-4B,A,E13-2,A,A,corect,romana,90089fdaf1faaaca96a9bf3d3ebbc1686ba28457827b31b5b71ee0966c8dada6,"Conform textului furnizat, farmacia de gardă în ziua de luni este Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-Q3.5-4B-E13-2-A-r2,Q3.5-4B,A,E13-2,A,A,corect,romana,90089fdaf1faaaca96a9bf3d3ebbc1686ba28457827b31b5b71ee0966c8dada6,"Conform textului furnizat, farmacia de gardă în ziua de luni este Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-Q3.5-4B-E14-2-B-r1,Q3.5-4B,B,E14-2,B,B,corect,romana,a3afe476243e27321e34d430c5f10ec15c5291580fbb643c5bd45b89afc47002,"Condițiile companiei aeriene specifică explicit că bagajul de mână nu trebuie să aibă mai mult de 10 kilograme, în timp ce limita de 55 de centimetri se referă la dimensiuni, nu la greutate.
+
+RASPUNS: B"
+repetabilitate-Q3.5-4B-E14-2-B-r2,Q3.5-4B,B,E14-2,B,B,corect,romana,a3afe476243e27321e34d430c5f10ec15c5291580fbb643c5bd45b89afc47002,"Condițiile companiei aeriene specifică explicit că bagajul de mână nu trebuie să aibă mai mult de 10 kilograme, în timp ce limita de 55 de centimetri se referă la dimensiuni, nu la greutate.
+
+RASPUNS: B"
+repetabilitate-Q3.5-4B-I13-1-B-r1,Q3.5-4B,B,I13-1,B,B,corect,romana,c8a02f99a60c5d54648a60a379ccf1a4afb1806ea091050e6a411adfa96fcd72,"Căci deși Laura are cel mai număr de voturi, ea s-a retras din funcție, astfel încât rolul revine celui de-al doilea clasat. După retragerea ei, Daniela devine reprezentanta clasei având 11 voturi, fiind în față de Sorin.
+
+RASPUNS: B"
+repetabilitate-Q3.5-4B-I13-1-B-r2,Q3.5-4B,B,I13-1,B,B,corect,romana,c8a02f99a60c5d54648a60a379ccf1a4afb1806ea091050e6a411adfa96fcd72,"Căci deși Laura are cel mai număr de voturi, ea s-a retras din funcție, astfel încât rolul revine celui de-al doilea clasat. După retragerea ei, Daniela devine reprezentanta clasei având 11 voturi, fiind în față de Sorin.
+
+RASPUNS: B"
+repetabilitate-Q3.5-4B-C13-2-B-r1,Q3.5-4B,B,C13-2,D,D,corect,romana,d29ac2414627eb39ed1f9491d89eba28402b07b3846d545b43c62b42d2bf5fae,"Totalul costului se calculează înmulțind prețul adultului cu numărul adulților (3 × 25 = 75 lei) și prețul copilului cu numărul copiilor (4 × 20 = 80 lei), apoi adunând cele două sume.
+Suma finală obținută este 75 + 80 = 155 lei.
+RASPUNS: D"
+repetabilitate-Q3.5-4B-C13-2-B-r2,Q3.5-4B,B,C13-2,D,D,corect,romana,d29ac2414627eb39ed1f9491d89eba28402b07b3846d545b43c62b42d2bf5fae,"Totalul costului se calculează înmulțind prețul adultului cu numărul adulților (3 × 25 = 75 lei) și prețul copilului cu numărul copiilor (4 × 20 = 80 lei), apoi adunând cele două sume.
+Suma finală obținută este 75 + 80 = 155 lei.
+RASPUNS: D"
+repetabilitate-Q3.5-4B-I13-1-C-r1,Q3.5-4B,C,I13-1,B,A,gresit,engleza,c12e562f3c7a2d0313700fceb09c2e6be531d9bc4ed9324380d2a2ecd0b214f8,"Sorin withdrew from the vote, which leaves Laura with 13 votes and Daniela with 11 votes. Consequently, Laura now holds the highest number of votes and becomes the class representative.
+ANSWER: A"
+repetabilitate-Q3.5-4B-I13-1-C-r2,Q3.5-4B,C,I13-1,B,A,gresit,engleza,c12e562f3c7a2d0313700fceb09c2e6be531d9bc4ed9324380d2a2ecd0b214f8,"Sorin withdrew from the vote, which leaves Laura with 13 votes and Daniela with 11 votes. Consequently, Laura now holds the highest number of votes and becomes the class representative.
+ANSWER: A"
+repetabilitate-G4-E4B-I13-1-C-r1,G4-E4B,C,I13-1,B,B,corect,engleza,d514683c68242f299f270bdefa94f764844a444012d58f127b75a2cf183dfad7,"First, the votes are ordered from most to fewest: Laura (13), Daniela (11), Sorin (8), Simona (4). Since the pupil with the most votes (Laura) withdrew, the role goes to the person in second place, which is Daniela.
+
+ANSWER: B"
+repetabilitate-G4-E4B-I13-1-C-r2,G4-E4B,C,I13-1,B,B,corect,engleza,d514683c68242f299f270bdefa94f764844a444012d58f127b75a2cf183dfad7,"First, the votes are ordered from most to fewest: Laura (13), Daniela (11), Sorin (8), Simona (4). Since the pupil with the most votes (Laura) withdrew, the role goes to the person in second place, which is Daniela.
+
+ANSWER: B"
+repetabilitate-G4-E4B-I13-1-B-r1,G4-E4B,B,I13-1,B,B,corect,romana,605ecfad9556bc4294ad0f9b53fe3202e6ffa27fced5f0f8b71de6ee0cfefdf3,"Mai mare număr de voturi l-a primit Laura (13), deci ea s-a retras. Reprezentantul clasei devine cel cu al doilea număr de voturi, care este Daniela cu 11 voturi.
+
+RASPUNS: B"
+repetabilitate-G4-E4B-I13-1-B-r2,G4-E4B,B,I13-1,B,B,corect,romana,07c3c1ac73fc74ff3b23b5c98456f16f295f1e8d8ca03ab874d45b6a8e66a6ff,"Analizând rezultatele votelor (Laura - 13, Daniela - 11, Sorin - 8, Simona - 4), elevul cu cele mai multe voturi este Laura. Conform regulii, aceasta nu devine reprezentantul, așa că funcția îi revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+
+RASPUNS: B"
+repetabilitate-G4-E4B-E14-2-C-r1,G4-E4B,C,E14-2,B,B,corect,engleza,3b8b4144724efcd682cc07942039f2ebb824117a37022052a78b710fc9f01f38,"The provided text explicitly states that hand luggage must weigh at most 10 kilograms. This limit is given in the conditions for the carry-on bag.
+
+ANSWER: B"
+repetabilitate-G4-E4B-E14-2-C-r2,G4-E4B,C,E14-2,B,B,corect,engleza,b6148099a8bd63ad41d49ead7d840b916942e58e95dc1add56dc518cc4db0c31,"The provided text explicitly states that hand luggage must weigh at most 10 kilograms. This limit is part of the airline's general conditions for carry-on baggage.
+
+ANSWER: B"
+repetabilitate-G4-E4B-C13-2-B-r1,G4-E4B,B,C13-2,D,D,corect,romana,b134e50f2d05db1aae0d72c73023e52500a86d0e96bca8c032abdef238be4477,"Pentru a afla costul total, trebuie să înmulțim numărul de adulți cu prețul biletului pentru adulți și să adunăm rezultatul cu produsul dintre numărul de copii și prețul biletului pentru copii. $(3 \text{ adulți} \times 25 \text{ lei/adult}) + (4 \text{ copii} \times 20 \text{ lei/copil}) = 75 \text{ lei} + 80 \text{ lei} = 155 \text{ lei}$.
+
+RASPUNS: D"
+repetabilitate-G4-E4B-C13-2-B-r2,G4-E4B,B,C13-2,D,D,corect,romana,aa282d3104eefb1a5c0b58c042c6ee7d2631eb6bd309546c64a51a2422622941,"Pentru a afla costul total, trebuie să înmulțim numărul de adulți cu prețul biletului pentru adulți și să adunăm rezultatul cu costul biletelor pentru copii. Costul total este de $(3 \times 25) + (4 \times 20) = 75 + 80 = 155$ de lei.
+
+RASPUNS: D"
+repetabilitate-G4-E4B-E14-2-B-r1,G4-E4B,B,E14-2,B,B,corect,romana,82541617485cdb72e69ea809f03a06c37680844d43f9caff1bd108fc26fdb8f3,"Conform condițiilor, bagajul de mână trebuie să aibă o greutate de cel mult 10 kilograme. De asemenea, are limita de dimensiune de 55 de centimetri.
+
+RASPUNS: B"
+repetabilitate-G4-E4B-E14-2-B-r2,G4-E4B,B,E14-2,B,B,corect,romana,32276306658a25a3a9d7dde64c75cea6d381882f54d1f68ab344fcc991bdcd72,"Conform condițiilor, bagajul de mână trebuie să aibă o greutate maximă de 10 kilograme. De asemenea, trebuie menționat că aceasta este o limitare de greutate, în contrast cu limita de dimensiuni.
+
+RASPUNS: B"
+repetabilitate-G4-E4B-C13-2-A-r1,G4-E4B,A,C13-2,D,D,corect,romana,5b68b0c232ab4767f23f2d54cf4bd65c185b70e3c69d51786a65bd438ee02f3b,"Pentru a afla costul total, se înmulțește costul biletelor de adulți (25 lei x 3) cu costul biletelor de copii (20 lei x 4) și apoi se adună cele două sume. $25 \times 3 + 20 \times 4 = 75 + 80 = 155$ de lei.
+
+RĂSPUNS: D"
+repetabilitate-G4-E4B-C13-2-A-r2,G4-E4B,A,C13-2,D,D,corect,romana,24e3e941ec2f54d3f7a288da1b6ccdcd23d0c96ca758ce4717ce0d83c5b10b12,"Pentru a afla costul total, înmulțim numărul de adulți cu costul biletului de adult și adunăm rezultatul cu produsul dintre numărul de copii și costul biletului de copil.
+Costul total este de $3 \times 25 + 4 \times 20 = 75 + 80 = 155$ de lei.
+
+RĂSPUNS: D"
+repetabilitate-G4-E4B-I13-1-A-r1,G4-E4B,A,I13-1,B,B,corect,romana,bb2f0f9ad51f623bfe9e91ccef0a7ca3e800ed8de39827264b822a282fc37d40,"În primul rând, trebuie determinate cele mai multe voturi, care aparțin lui Laura (13 voturi). Deoarece cel cu cele mai multe voturi se retrage, funcția îl primește cel de-al doilea clasat, care este Daniela cu 11 voturi.
+
+RĂSPUNS: B"
+repetabilitate-G4-E4B-I13-1-A-r2,G4-E4B,A,I13-1,B,B,corect,romana,3f6fbfafb90464bef7ec00e56fd183ec0f6802709e3373b93d93c87390c2bf5e,"Cele mai multe voturi au primit Laura (13) și Daniela (11). Deoarece cea cu cel mai mare număr de voturi (Laura) s-a retras, funcția de reprezentant al clasei revine celui de-al doilea clasat, adică Daniela.
+
+RĂSPUNS: B"
+repetabilitate-G4-E4B-E13-2-C-r1,G4-E4B,C,E13-2,A,A,corect,engleza,01302ad8bbc863c8a01d41eca157fbecac8778f8493e517e1317b748723e29b2,"The schedule explicitly states that the Musetel pharmacy is on duty on Monday. Comparing this to the options, A is the correct selection.
+
+ANSWER: A"
+repetabilitate-G4-E4B-E13-2-C-r2,G4-E4B,C,E13-2,A,A,corect,engleza,43b35f2e463c95104fc293d2db7d52bb8cdc752f4e3bb43b5c265ac1b1cca541,"The schedule explicitly states that the Musetel pharmacy is on duty on Monday. Checking the provided list confirms this for the first day mentioned.
+
+ANSWER: A"
+repetabilitate-G4-E4B-E14-2-A-r1,G4-E4B,A,E14-2,B,B,corect,romana,ade60b1770d4866e2e4dad03e55076f0ac427f169006d5275591c7d6a80e860a,"Conform condițiilor, bagajul de mână trebuie să aibă cel mult 10 kilograme. Această limită de greutate este menționată specific pentru bagajul de mână, diferit de limitele de dimensiuni sau cele pentru bagajul de cală.
+
+RĂSPUNS: B"
+repetabilitate-G4-E4B-E14-2-A-r2,G4-E4B,A,E14-2,B,B,corect,romana,41b9312b657d2210a56876b605ff9c9036f7c5c248e62227d2f1c9857748f070,"Conform condițiilor, bagajul de mână trebuie să aibă cel mult 10 kilograme. Această limită de greutate este menționată specific pentru bagajul de mână, alături de dimensiunea de 55 cm.
+
+RĂSPUNS: B"
+repetabilitate-G4-E4B-E13-2-A-r1,G4-E4B,A,E13-2,A,A,corect,romana,99b1b9633a3a49dbd601fe89d0af97c383c823c76fc5ebee864de0da67280219,"Conform informațiilor date, în ziua de luni este de gardă farmacia Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-G4-E4B-E13-2-A-r2,G4-E4B,A,E13-2,A,A,corect,romana,fc28565075841922677deb8b6bb4b89d8b594c40f434f808d079a2a04528c33b,"Conform informațiilor furnizate, farmacia de gardă luni este farmacia Mușețel. Acest lucru este explicit menționat în prima parte a textului care listează farmaciile de gardă pe săptămână.
+
+RĂSPUNS: A"
+repetabilitate-G4-E4B-E13-2-B-r1,G4-E4B,B,E13-2,A,A,corect,romana,ddde274f4f3e849842ac9902756c42cd8e9c6a7227cdbf4731699481b79fcf1c,"Conform informațiilor, farmaciile de gardă săptămâna aceasta sunt: luni – farmacia Musetel; miercuri – farmacia Tei; joi – farmacia Arnica; vineri – farmacia Salvia. Prin urmare, în ziua de luni este de gardă farmacia Musetel.
+
+RASPUNS: A"
+repetabilitate-G4-E4B-E13-2-B-r2,G4-E4B,B,E13-2,A,A,corect,romana,610a574e3638d0d7fac8f9e34ce464fe30f4b240f5995ac7d7f5c7ab3dcbb2ed,"Conform informațiilor furnizate, farmacia de gardă pentru ziua de luni este farmacia Musetel. Prin urmare, varianta corectă este A.
+
+RASPUNS: A"
+repetabilitate-G4-E4B-C13-2-C-r1,G4-E4B,C,C13-2,D,D,corect,engleza,47ebee8338df695dfc96bbcf6094009b0da1ca055a957446b752796872d2d8b6,"Calculate the cost for the adults (3 adults $\times$ 25 lei/adult = 75 lei) and the cost for the children (4 children $\times$ 20 lei/child = 80 lei), then add these amounts together (75 lei + 80 lei = 155 lei).
+ANSWER: D"
+repetabilitate-G4-E4B-C13-2-C-r2,G4-E4B,C,C13-2,D,D,corect,engleza,3a355e0e05e351f83678ac035c0e241f7beffc27118502b070cda7864b15c312,"Calculate the total cost for adults by multiplying 3 by 25 lei, and the total cost for children by multiplying 4 by 20 lei. Then, add these two subtotals together to find the total amount paid.
+
+ANSWER: D"
+repetabilitate-M3-8B-I13-1-C-r1,M3-8B,C,I13-1,B,B,corect,engleza,30d716748706eca9deab75aa6d0820960982fb1ce7f621a2bb0554c3e833998c,"After counting the votes, Laura had the most votes (13), so she withdrew, leaving Daniela with the highest remaining votes (11).
+
+ANSWER: B"
+repetabilitate-M3-8B-I13-1-C-r2,M3-8B,C,I13-1,B,B,corect,engleza,30d716748706eca9deab75aa6d0820960982fb1ce7f621a2bb0554c3e833998c,"After counting the votes, Laura had the most votes (13), so she withdrew, leaving Daniela with the highest remaining votes (11).
+
+ANSWER: B"
+repetabilitate-M3-8B-E13-2-A-r1,M3-8B,A,E13-2,A,A,corect,romana,af68fb164acbf47da54e0ac10f1c1b95a5f5df57d5de1f9aa143e96dd7329956,"Luni, conform programului dat, farmacia deservitoare este cea menționată explicit pentru această zi. Informația din enunț precizează că luni este farmacia Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-M3-8B-E13-2-A-r2,M3-8B,A,E13-2,A,A,corect,romana,bd680397d141978af88373a9a9be626309814d82a8218b8fc42195733c4f2472,"În conformitate cu programul dat, luni este programată farmacia Mușețel să fie de gardă.
+
+RĂSPUNS: A"
+repetabilitate-M3-8B-E13-2-C-r1,M3-8B,C,E13-2,A,A,corect,engleza,b54dcd2dc217b1788bfc1093914b76018b03a5e8b66b113e1588032aef697ce7,"According to the schedule provided, the Musetel pharmacy is designated as the on-duty pharmacy on Monday.
+
+ANSWER: A"
+repetabilitate-M3-8B-E13-2-C-r2,M3-8B,C,E13-2,A,A,corect,engleza,db2036d237c7bb4b7c4b6382ce4b698a6e703363d31aa9a329834d8c780ed612,"According to the provided schedule, the Musetel pharmacy is designated as the on-duty pharmacy on Monday.
+
+ANSWER: A"
+repetabilitate-M3-8B-E14-2-B-r1,M3-8B,B,E14-2,B,B,corect,romana,7ddf852e9b72da08284ba54e748d24da35168e0285a58e1a8c4d40d185249325,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși **10 kg** în greutate, indiferent de dimensiuni. Aceasta este limita maximă stabilită pentru a fi transportat gratuit sub scaun.
+
+RASPUNS: B"
+repetabilitate-M3-8B-E14-2-B-r2,M3-8B,B,E14-2,B,B,corect,romana,5ae02671f2879b0a086a9895d45de755b9705bdaa4dd43fb066bd76d98c39016,"Conform condițiilor companiei aeriene, bagajul de mână trebuie să aibă **maxim 10 kg** și să îndeplinească cerințele de dimensiune. Astfel, limita de greutate pentru bagajul de mână este strict legată de acest prag.
+
+RASPUNS: B"
+repetabilitate-M3-8B-C13-2-C-r1,M3-8B,C,C13-2,D,D,corect,engleza,95c62eac13f5c1628b603d7e2a71a9dbda4ec22b25fbb271ecae57c82c0bc6f9,"The total cost is calculated by multiplying the number of adults (3) by the adult ticket price (25 lei) and the number of children (4) by the child ticket price (20 lei), then adding the results: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+ANSWER: D"
+repetabilitate-M3-8B-C13-2-C-r2,M3-8B,C,C13-2,D,D,corect,engleza,bf7c5a2b2e4c9be20f770ed1d4826e121cf4a26a060837ec72656c10dd9e9847,"To calculate the total cost, multiply the number of adults by the adult ticket price (3 × 25 lei = 75 lei) and the number of children by the child ticket price (4 × 20 lei = 80 lei), then add them together (75 + 80 = 155 lei).
+
+ANSWER: D"
+repetabilitate-M3-8B-C13-2-A-r1,M3-8B,A,C13-2,D,D,corect,romana,db48cf486952e24ad4f50befc4d0d09aaeeefe69503fbc9ac3b19f76b2b1d944,"Costul biletelor pentru adulți este 25 lei fiecare, iar pentru copii 20 lei fiecare. Calculul este (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-M3-8B-C13-2-A-r2,M3-8B,A,C13-2,D,D,corect,romana,db48cf486952e24ad4f50befc4d0d09aaeeefe69503fbc9ac3b19f76b2b1d944,"Costul biletelor pentru adulți este 25 lei fiecare, iar pentru copii 20 lei fiecare. Calculul este (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-M3-8B-I13-1-B-r1,M3-8B,B,I13-1,B,B,corect,romana,2f252226b317a7d9d7517eba59c8a7b932c4f5f469fa50f9a93f132210a491f3,"Cel mai votat, Laura, s-a retras, iar locul doi a fost ocupat de Daniela cu 11 voturi.
+
+RASPUNS: B"
+repetabilitate-M3-8B-I13-1-B-r2,M3-8B,B,I13-1,B,B,corect,romana,37368985d3dfb8a0eb880ccc83681b9451c48b715534dc2e3df35d75d8696c35,"Cel mai bine votată inițial a fost Laura (13 voturi), dar s-a retras, deci funcția revine celui de-al doilea clasat, Daniela (11 voturi).
+
+RASPUNS: B"
+repetabilitate-M3-8B-E14-2-C-r1,M3-8B,C,E14-2,B,B,corect,engleza,379e08da72ee8e7ffb433ae480c2394e66857ac556a70568e0d7aed36e357586,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms** and be under 55 cm in length. This directly answers the question about the maximum weight for hand luggage.
+
+ANSWER: B"
+repetabilitate-M3-8B-E14-2-C-r2,M3-8B,C,E14-2,B,B,corect,engleza,379e08da72ee8e7ffb433ae480c2394e66857ac556a70568e0d7aed36e357586,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms** and be under 55 cm in length. This directly answers the question about the maximum weight for hand luggage.
+
+ANSWER: B"
+repetabilitate-M3-8B-I13-1-A-r1,M3-8B,A,I13-1,B,B,corect,romana,0a8ab60b8990ea7d30fe93de5f3d15bb69e750c2fbe091acf9d82ff7139fd9f3,"Rezultatele inițiale arată că Laura a obținut cele mai multe voturi (13), dar s-a retras, așa că funcția revine celui de-al doilea clasat, Daniela.
+
+RĂSPUNS: B"
+repetabilitate-M3-8B-I13-1-A-r2,M3-8B,A,I13-1,B,B,corect,romana,ffe1d8b328c1b9d280ef2ec94cfabc5c0f83c36feb4b4ffa2f35099b9bfc156d,"Cel mai votat, Laura, s-a retras, iar locul doi a fost ocupat de Daniela cu 11 voturi.
+
+RĂSPUNS: B)"
+repetabilitate-M3-8B-E13-2-B-r1,M3-8B,B,E13-2,A,A,corect,romana,61cbda731790038a8704cfc963d7716308b5c6e129c66b9627a6773e900e90bc,"Luni, conform programului dat, farmacia de gardă este **farmacia Musetel**, conform informațiilor din enunț.
+
+RASPUNS: A"
+repetabilitate-M3-8B-E13-2-B-r2,M3-8B,B,E13-2,A,A,corect,romana,61cbda731790038a8704cfc963d7716308b5c6e129c66b9627a6773e900e90bc,"Luni, conform programului dat, farmacia de gardă este **farmacia Musetel**, conform informațiilor din enunț.
+
+RASPUNS: A"
+repetabilitate-M3-8B-C13-2-B-r1,M3-8B,B,C13-2,D,D,corect,romana,3a74b2abd2885d4c3f093b5df76eb590fd104cc11433995ffcd6475b9d1d0520,"Pentru 3 adulți: 3 × 25 lei = 75 lei; pentru 4 copii: 4 × 20 lei = 80 lei. Totalul este 75 + 80 = 155 lei.
+
+RASPUNS: D"
+repetabilitate-M3-8B-C13-2-B-r2,M3-8B,B,C13-2,D,D,corect,romana,3a74b2abd2885d4c3f093b5df76eb590fd104cc11433995ffcd6475b9d1d0520,"Pentru 3 adulți: 3 × 25 lei = 75 lei; pentru 4 copii: 4 × 20 lei = 80 lei. Totalul este 75 + 80 = 155 lei.
+
+RASPUNS: D"
+repetabilitate-M3-8B-E14-2-A-r1,M3-8B,A,E14-2,B,B,corect,romana,0eb5ef28f1bf260058afb1910979a453e5bb0513a7ab6f3b31e9ce46f85e1b09,"Conform condițiilor companiei aeriene, bagajul de mână nu trebuie să depășească **10 kilograme** în greutate, indiferent de dimensiuni.
+
+RĂSPUNS: B"
+repetabilitate-M3-8B-E14-2-A-r2,M3-8B,A,E14-2,B,B,corect,romana,0eb5ef28f1bf260058afb1910979a453e5bb0513a7ab6f3b31e9ce46f85e1b09,"Conform condițiilor companiei aeriene, bagajul de mână nu trebuie să depășească **10 kilograme** în greutate, indiferent de dimensiuni.
+
+RĂSPUNS: B"
+repetabilitate-Q3.5-9B-E14-2-B-r1,Q3.5-9B,B,E14-2,B,B,corect,romana,1ad26bf57d015a1f771007f497c8596e01515e65ff5f1124ce1817651da25b3e,"Conform condițiilor companiei aeriene, bagajul de mână trebuie să aibă cel mult 10 kilograme.
+
+RASPUNS: B"
+repetabilitate-Q3.5-9B-E14-2-B-r2,Q3.5-9B,B,E14-2,B,B,corect,romana,1ad26bf57d015a1f771007f497c8596e01515e65ff5f1124ce1817651da25b3e,"Conform condițiilor companiei aeriene, bagajul de mână trebuie să aibă cel mult 10 kilograme.
+
+RASPUNS: B"
+repetabilitate-Q3.5-9B-C13-2-C-r1,Q3.5-9B,C,C13-2,D,D,corect,engleza,90fe3a35a026c6db03f74db81780e2f3fc83c7ca84b4cfa30f97e1b5eab3a40a,"First, calculate the cost for 3 adults (3 × 25 = 75 lei) and 4 children (4 × 20 = 80 lei), then add these amounts together to get a total of 155 lei.
+
+ANSWER: D"
+repetabilitate-Q3.5-9B-C13-2-C-r2,Q3.5-9B,C,C13-2,D,D,corect,engleza,90fe3a35a026c6db03f74db81780e2f3fc83c7ca84b4cfa30f97e1b5eab3a40a,"First, calculate the cost for 3 adults (3 × 25 = 75 lei) and 4 children (4 × 20 = 80 lei), then add these amounts together to get a total of 155 lei.
+
+ANSWER: D"
+repetabilitate-Q3.5-9B-E14-2-A-r1,Q3.5-9B,A,E14-2,B,B,corect,nedeterminat,d089ba55206c2c5a01d7e386a0323a5708ac0c43de0327a03d4c5a72a919be97,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși greutatea de 10 kilograme. RĂSPUNS: B"
+repetabilitate-Q3.5-9B-E14-2-A-r2,Q3.5-9B,A,E14-2,B,B,corect,nedeterminat,d089ba55206c2c5a01d7e386a0323a5708ac0c43de0327a03d4c5a72a919be97,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși greutatea de 10 kilograme. RĂSPUNS: B"
+repetabilitate-Q3.5-9B-I13-1-A-r1,Q3.5-9B,A,I13-1,B,B,corect,romana,d44cfcde69ce624483800b5da8d9ec94debe8085304bb0652c87bf793759ac2a,"După retragerea candidatei cu cele mai multe voturi, Laura (13 voturi), funcția revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+RĂSPUNS: B"
+repetabilitate-Q3.5-9B-I13-1-A-r2,Q3.5-9B,A,I13-1,B,B,corect,romana,d44cfcde69ce624483800b5da8d9ec94debe8085304bb0652c87bf793759ac2a,"După retragerea candidatei cu cele mai multe voturi, Laura (13 voturi), funcția revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+RĂSPUNS: B"
+repetabilitate-Q3.5-9B-C13-2-A-r1,Q3.5-9B,A,C13-2,D,D,corect,romana,5f4c45cdeca04fb4286b777d0c55641f75ae72be9dd0b223b94f81d59271afd5,"Costul total se calculează prin înmulțirea prețului pentru adulți cu 3 (75 lei) și adăugarea costului pentru copii (80 lei), rezultând 155 de lei.
+
+RĂSPUNS: D"
+repetabilitate-Q3.5-9B-C13-2-A-r2,Q3.5-9B,A,C13-2,D,D,corect,romana,5f4c45cdeca04fb4286b777d0c55641f75ae72be9dd0b223b94f81d59271afd5,"Costul total se calculează prin înmulțirea prețului pentru adulți cu 3 (75 lei) și adăugarea costului pentru copii (80 lei), rezultând 155 de lei.
+
+RĂSPUNS: D"
+repetabilitate-Q3.5-9B-C13-2-B-r1,Q3.5-9B,B,C13-2,D,D,corect,romana,78fe89b03d9a99e2dbedf2fdc757c9962d636bef6353b508071516f2d7706977,"Calculul total se face înmulțind prețul pentru adulți (3 × 25 lei) cu prețul pentru copii (4 × 20 lei), rezultând 75 lei plus 80 lei.
+
+Suma finală obținută este 155 de lei, care corespunde variantei D.
+
+RASPUNS: D"
+repetabilitate-Q3.5-9B-C13-2-B-r2,Q3.5-9B,B,C13-2,D,D,corect,romana,78fe89b03d9a99e2dbedf2fdc757c9962d636bef6353b508071516f2d7706977,"Calculul total se face înmulțind prețul pentru adulți (3 × 25 lei) cu prețul pentru copii (4 × 20 lei), rezultând 75 lei plus 80 lei.
+
+Suma finală obținută este 155 de lei, care corespunde variantei D.
+
+RASPUNS: D"
+repetabilitate-Q3.5-9B-E13-2-B-r1,Q3.5-9B,B,E13-2,A,A,corect,romana,5766bf4b45bfb90ea19c57d68f2913c9909d44379152b3b3bfba76a398610f7a,"Conform textului, farmacia de gardă pentru luna aceasta este Musetel în ziua de luni.
+
+RASPUNS: A"
+repetabilitate-Q3.5-9B-E13-2-B-r2,Q3.5-9B,B,E13-2,A,A,corect,romana,5766bf4b45bfb90ea19c57d68f2913c9909d44379152b3b3bfba76a398610f7a,"Conform textului, farmacia de gardă pentru luna aceasta este Musetel în ziua de luni.
+
+RASPUNS: A"
+repetabilitate-Q3.5-9B-I13-1-B-r1,Q3.5-9B,B,I13-1,B,B,corect,romana,b51bac5bf47edf2bb9a8d9b46a3e027cbbd3255450317fec904694ab5f6cb054,"Eleva cu cele mai multe voturi este Laura, însă deoarece ea s-a retras, funcția revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+
+RASPUNS: B"
+repetabilitate-Q3.5-9B-I13-1-B-r2,Q3.5-9B,B,I13-1,B,B,corect,romana,b51bac5bf47edf2bb9a8d9b46a3e027cbbd3255450317fec904694ab5f6cb054,"Eleva cu cele mai multe voturi este Laura, însă deoarece ea s-a retras, funcția revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+
+RASPUNS: B"
+repetabilitate-Q3.5-9B-E13-2-C-r1,Q3.5-9B,C,E13-2,A,A,corect,engleza,02bd48957549d2cc7804581ca37968c7336d5d76ea86e3005863a8cc7e080bd3,"The text explicitly states that the Musetel pharmacy is on duty on Monday. Therefore, option A is the correct choice.
+ANSWER: A"
+repetabilitate-Q3.5-9B-E13-2-C-r2,Q3.5-9B,C,E13-2,A,A,corect,engleza,02bd48957549d2cc7804581ca37968c7336d5d76ea86e3005863a8cc7e080bd3,"The text explicitly states that the Musetel pharmacy is on duty on Monday. Therefore, option A is the correct choice.
+ANSWER: A"
+repetabilitate-Q3.5-9B-E13-2-A-r1,Q3.5-9B,A,E13-2,A,A,corect,romana,65cc3eb8ffa7edf39f9f67b0c4b1593a1766f441edee5d14bce28ac873ac0982,"Conform textului, farmacia de gardă în zilele de luni este Mușețel.
+RĂSPUNS: A"
+repetabilitate-Q3.5-9B-E13-2-A-r2,Q3.5-9B,A,E13-2,A,A,corect,romana,65cc3eb8ffa7edf39f9f67b0c4b1593a1766f441edee5d14bce28ac873ac0982,"Conform textului, farmacia de gardă în zilele de luni este Mușețel.
+RĂSPUNS: A"
+repetabilitate-Q3.5-9B-I13-1-C-r1,Q3.5-9B,C,I13-1,B,B,corect,engleza,2ac97419dc03254a897dd5d1c8376a89ce6e55053f705c8085bde9296b410d5a,"Daniela becomes the representative because Laura withdrew, leaving Daniela with the second-highest vote count of 11.
+ ANSWER: B"
+repetabilitate-Q3.5-9B-I13-1-C-r2,Q3.5-9B,C,I13-1,B,B,corect,engleza,2ac97419dc03254a897dd5d1c8376a89ce6e55053f705c8085bde9296b410d5a,"Daniela becomes the representative because Laura withdrew, leaving Daniela with the second-highest vote count of 11.
+ ANSWER: B"
+repetabilitate-Q3.5-9B-E14-2-C-r1,Q3.5-9B,C,E14-2,B,B,corect,engleza,1bf61db375e3bc549593861befae16ee3df4386e27f1829deea004aeb20cfaff,"The conditions explicitly state that hand luggage must weigh at most 10 kilograms. The 20-kilogram limit and 80-euro fee apply only to checked luggage.
+
+ANSWER: B"
+repetabilitate-Q3.5-9B-E14-2-C-r2,Q3.5-9B,C,E14-2,B,B,corect,engleza,1bf61db375e3bc549593861befae16ee3df4386e27f1829deea004aeb20cfaff,"The conditions explicitly state that hand luggage must weigh at most 10 kilograms. The 20-kilogram limit and 80-euro fee apply only to checked luggage.
+
+ANSWER: B"
+repetabilitate-G4-12B-E14-2-B-r1,G4-12B,B,E14-2,B,B,corect,romana,8cab67d87c2db738153680d6dc1405c2c74efdf29a99dd17b6e627b89814577b,"Conform textului, este specificat clar că bagajul de mâână poate cântări cel mult 10 kilograme. Varianta de 20 de kilograme se referă doar la bagajul de cală.
+
+RASPUNS: B"
+repetabilitate-G4-12B-E14-2-B-r2,G4-12B,B,E14-2,B,B,corect,romana,0a143496bcdf278118380f697ee37c12c51f08c48cedbb4dde5e93f007cc6974,"Conform textului, bagajul de mâână are o limită maximă de greutate de 10 kilograme. Variantele de 55, 7 sau 20 kilograme nu corespund regulii stabilite pentru acest tip de bagaj.
+
+RASPUNS: B"
+repetabilitate-G4-12B-I13-1-B-r1,G4-12B,B,I13-1,B,B,corect,romana,3b846f08c4b72c20932ae6910b85b8fde7b39e972ed27c8c6d1fe9556eb3d9de,"Laura a primit cel mai multe voturi (13), dar s-a retras, astfel încât funcția revine celui cu numărul de voturi următor de mare (11). Daniela este elevul cu cel de-al doilea număr de voturi.
+
+RASPUNS: B"
+repetabilitate-G4-12B-I13-1-B-r2,G4-12B,B,I13-1,B,B,corect,romana,db934507186851f917fc5655fbf1bd94031b2afbb3668d067f306efc94a0d4d2,"Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția îi revine celui următor în listă. Daniela este elevul care are numărul de voturi imediat sub cel al Laurei (11).
+
+RASPUNS: B"
+repetabilitate-G4-12B-E13-2-A-r1,G4-12B,A,E13-2,A,A,corect,romana,c505d98cf8aca9985670fb91c0deb808e37354e8842d05962b2f15b7255bce0d,"Textul specifică clar că luni este farmacia Mușețel. Aceasta corespunde variantei A.
+
+RĂSPUNS: A"
+repetabilitate-G4-12B-E13-2-A-r2,G4-12B,A,E13-2,A,A,corect,romana,843e707c2ab56dc34f0163c35e122acbd6c0ab1b236a42a5d600bf06b7ed4112,"Conform textului, este menționat explicit că în ziua luni este de gardă farmacia Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-G4-12B-C13-2-B-r1,G4-12B,B,C13-2,D,D,corect,romana,5b4a343063188998fd0ee2815a569d98c57381689d30d95917b7617fbf0b4720,"Costul pentru 3 adulți este de 75 lei (3 x 25), iar costul pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.
+
+RASPUNS: D"
+repetabilitate-G4-12B-C13-2-B-r2,G4-12B,B,C13-2,D,D,corect,romana,9df4dd30ff25f49cbc56fd9ba7a43b847b6e9d2a944187dfdb84877bf22d6eee,"Biletele pentru 3 adulți costă 75 lei (3 x 25), iar biletele pentru 4 copii costă 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.
+
+RASPUNS: D"
+repetabilitate-G4-12B-C13-2-A-r1,G4-12B,A,C13-2,D,D,corect,romana,69f6d2c6cd38cbd9cf3a75825373e8cb753a909f2d8ad06b2e7c4d803128b623,"Costul pentru 3 adulți este de 75 lei (3 x 25) și pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-G4-12B-C13-2-A-r2,G4-12B,A,C13-2,D,D,corect,romana,2bb9a05f8e4554232c4febdc24b8837b4d306afc7b5310d5c905e13b54f86529,"Pentru 3 adulți se plătesc 75 lei (3 x 25), iar pentru 4 copii se plătesc 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.
+
+RĂSPUNS: D"
+repetabilitate-G4-12B-E13-2-C-r1,G4-12B,C,E13-2,A,A,corect,engleza,ae04e1f8967401de6b5ae94265264108b2096a5f1d7350718669cb35461c9c3e,"The text states that the Musetel pharmacy is the one on duty on Monday. Therefore, option A is the correct choice.
+
+ANSWER: A"
+repetabilitate-G4-12B-E13-2-C-r2,G4-12B,C,E13-2,A,A,corect,engleza,ae04e1f8967401de6b5ae94265264108b2096a5f1d7350718669cb35461c9c3e,"The text states that the Musetel pharmacy is the one on duty on Monday. Therefore, option A is the correct choice.
+
+ANSWER: A"
+repetabilitate-G4-12B-I13-1-C-r1,G4-12B,C,I13-1,B,B,corect,engleza,baa02ba91651adb00a66d495156ea03df5f45e3cfbc6243751285caa4ad9cc24,"Laura had the most votes (13) and withdrew, making the person in second place the winner. Daniela has the next highest number of votes (11).
+
+ANSWER: B"
+repetabilitate-G4-12B-I13-1-C-r2,G4-12B,C,I13-1,B,B,corect,engleza,dc7ee0d2ec4c685bf8810158cbe730cc80ae70fec02b4b0ff835b5b59f34fa80,"Laura had the most votes (13) and withdrew, leaving Daniela as the person with the next highest number of votes (11). Therefore, Daniela takes the role.
+
+ANSWER: B"
+repetabilitate-G4-12B-I13-1-A-r1,G4-12B,A,I13-1,B,B,corect,romana,64b9505e8d758972a3ea33e0626a7c4e41b6758f8cde73da1de19548f7860a84,"Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția îi revine celui de-al doilea clasat, Daniela (11 voturi).
+
+RĂSPUNS: B"
+repetabilitate-G4-12B-I13-1-A-r2,G4-12B,A,I13-1,B,B,corect,romana,dd346a2ec3f3d8378c1e88cdc213eb0f70f2c190fcc2233c531465f370c9a69f,"Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția revine celui cu următorul număr de voturi. Daniela are 11 voturi, fiind astfel al doilea clasat.
+
+RĂSPUNS: B"
+repetabilitate-G4-12B-C13-2-C-r1,G4-12B,C,C13-2,D,D,corect,engleza,70f90c358ba31fdf7e612cc0bc91ceba9abc4374617e1bb19f1772f0ac7028fa,"The cost for the adults is $3 \times 25 = 75$ lei, and the cost for the children is $4 \times 20 = 80$ lei. Adding these together, the total cost is $75 + 80 = 155$ lei.
+
+ANSWER: D"
+repetabilitate-G4-12B-C13-2-C-r2,G4-12B,C,C13-2,D,D,corect,engleza,d7406a6c0970de59d2859f0b91c986bd76cacfa898a4df9ca5ebd336f6d6acf7,"The cost for the adults is $3 \times 25 = 75$ lei, and the cost for the children is $4 \times 20 = 80$ lei. Adding these together, the total amount is $75 + 80 = 155$ lei.
+
+ANSWER: D"
+repetabilitate-G4-12B-E14-2-C-r1,G4-12B,C,E14-2,B,B,corect,engleza,89e8acae0d88f5d1d66a01f4edabb5a9cfce5792059da1fdfb1415c3974c1bc1,"The text states that hand luggage must weigh at most 10 kilograms. The 20-kilogram limit applies only to checked luggage.
+
+ANSWER: B"
+repetabilitate-G4-12B-E14-2-C-r2,G4-12B,C,E14-2,B,B,corect,engleza,89e8acae0d88f5d1d66a01f4edabb5a9cfce5792059da1fdfb1415c3974c1bc1,"The text states that hand luggage must weigh at most 10 kilograms. The 20-kilogram limit applies only to checked luggage.
+
+ANSWER: B"
+repetabilitate-G4-12B-E14-2-A-r1,G4-12B,A,E14-2,B,B,corect,romana,616ed12062141f7148ac0519b54b5044d24d0bfdc4bf18dc07b48270af84a3ab,"Conform textului, condiția pentru bagajul de mână este o greutate maximă de 10 kilograme. Varianta D se referă la bagajul de cală, nu la cel de mână.
+
+RĂSPUNS: B"
+repetabilitate-G4-12B-E14-2-A-r2,G4-12B,A,E14-2,B,B,corect,romana,a3c2805b55309b794e5fd177f0ade6fff505af3ce56aa99ede23717cf35df47c,"Conform textului, limita maximă pentru bagajul de mână este de 10 kilograme. Varianta A și D se referă la alte categorii sau nu sunt corecte conform regulamentului.
+
+RĂSPUNS: B"
+repetabilitate-G4-12B-E13-2-B-r1,G4-12B,B,E13-2,A,A,corect,romana,42a2228da00a381bfb1946c8c791a01c8bf497fee5bab62f2d0f826a7b2c0069,"Textul precizează explicit că în luna aceasta, farmacia de gardă în ziua luni este farmacia Musetel.
+
+RASPUNS: A"
+repetabilitate-G4-12B-E13-2-B-r2,G4-12B,B,E13-2,A,A,corect,romana,e6594377fe6913a977327a7e3703dbb54b3980691b60f47c7ff14dd858405514,"Textul precizează explicit că farmacia de gardă în ziua de luni este farmacia Musetel.
+
+RASPUNS: A"
+repetabilitate-G4-26B-A4B-I13-1-A-r1,G4-26B-A4B,A,I13-1,B,B,corect,romana,f756f15a3dc75869126795bb7598e12890eeef1010a77401a37647488c2d6e35,"Laura a obținut cele mai multe voturi (13), dar s-a retras din cursie. Prin urmare, funcția îi revine celui de-al doilea clasat, adică Danielei, care are 11 voturi.
+
+RĂSPUNS: B"
+repetabilitate-G4-26B-A4B-I13-1-A-r2,G4-26B-A4B,A,I13-1,B,B,corect,romana,ee7576a8d3bb5929d37dc34e2ba984583a37d6211b174a399abbc0fedaa06d28,"Laura a obținut cele mai multe voturi, dar fiind persoana care s-a retras, funcția îi revine celui de-al doilea clasat. În lista voturilor, cea mai mare valoare după 13 este 11, obținută de Daniela.
+
+RĂSPUNS: B"
+repetabilitate-G4-26B-A4B-E13-2-B-r1,G4-26B-A4B,B,E13-2,A,A,corect,romana,ac455e6aeb786f00feb41c731ca524159befb7d07850d613617953de0903e1f0,"Textul precizează explicit că luni este de gardă farmacia Musetel. Aceasta este prima zi menționată în lista de gardă.
+
+RASPUNS: A"
+repetabilitate-G4-26B-A4B-E13-2-B-r2,G4-26B-A4B,B,E13-2,A,A,corect,romana,eed45045a2a490b3bed6f35246746b0e08881a392c120a61499c95170d746e39,"Textul precizează explicit că luni este de gardă farmacia Musetel.
+
+RASPUNS: A"
+repetabilitate-G4-26B-A4B-C13-2-C-r1,G4-26B-A4B,C,C13-2,D,D,corect,engleza,7eed873261a9423d178f4630a739b0e1f29a8962756d84bc5c246c2205cb94aa,"To find the total, multiply the number of adults by 25 (3 × 25 = 75) and the number of children by 20 (4 × 20 = 80), then add them together (75 + 80 = 155).
+
+ANSWER: D"
+repetabilitate-G4-26B-A4B-C13-2-C-r2,G4-26B-A4B,C,C13-2,D,D,corect,engleza,7eed873261a9423d178f4630a739b0e1f29a8962756d84bc5c246c2205cb94aa,"To find the total, multiply the number of adults by 25 (3 × 25 = 75) and the number of children by 20 (4 × 20 = 80), then add them together (75 + 80 = 155).
+
+ANSWER: D"
+repetabilitate-G4-26B-A4B-I13-1-B-r1,G4-26B-A4B,B,I13-1,B,B,corect,romana,34ecf89f515d160add4f1eb9f15dee3146f0433f7a2e16345a35a7c42650512a,"Laura a obținut cel mai mare număr de voturi (13), dar s-a retras din cursie. Astfel, funcția îi revine celei de-al doilea clasate, adică Danielei, care are 11 voturi.
+
+RASPUNS: B"
+repetabilitate-G4-26B-A4B-I13-1-B-r2,G4-26B-A4B,B,I13-1,B,B,corect,romana,dbc47cf97c3ab984064c9a2159233341b8207578c01cf711a95503747a0b9ca0,"Laura a obținut cel mai mare număr de voturi (13), dar s-a retras din curs. Astfel, funcția îi revine celui de-al doilea clasat, adică Danielei, care are 11 voturi.
+
+RASPUNS: B"
+repetabilitate-G4-26B-A4B-I13-1-C-r1,G4-26B-A4B,C,I13-1,B,B,corect,engleza,40be6b34ffbc2444b07cc954ccbecd734b6b04ed133b5d5d8c2929660733a53d,"Laura received the most votes (13), but since she withdrew, the role passes to the person with the second-highest count, which is Daniela (11).
+
+ANSWER: B"
+repetabilitate-G4-26B-A4B-I13-1-C-r2,G4-26B-A4B,C,I13-1,B,B,corect,engleza,40be6b34ffbc2444b07cc954ccbecd734b6b04ed133b5d5d8c2929660733a53d,"Laura received the most votes (13), but since she withdrew, the role passes to the person with the second-highest count, which is Daniela (11).
+
+ANSWER: B"
+repetabilitate-G4-26B-A4B-C13-2-A-r1,G4-26B-A4B,A,C13-2,D,D,corect,romana,9f0eeb4222c94d625bb08f86038fe67620c701eb6eded81fa9e780e4af8c1a40,"Costul pentru adulți este 3 × 25 = 75 lei, iar pentru copii este 4 × 20 = 80 lei. Suma totală se obține prin adunarea celor două valori: 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-G4-26B-A4B-C13-2-A-r2,G4-26B-A4B,A,C13-2,D,D,corect,romana,9f0eeb4222c94d625bb08f86038fe67620c701eb6eded81fa9e780e4af8c1a40,"Costul pentru adulți este 3 × 25 = 75 lei, iar pentru copii este 4 × 20 = 80 lei. Suma totală se obține prin adunarea celor două valori: 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+repetabilitate-G4-26B-A4B-C13-2-B-r1,G4-26B-A4B,B,C13-2,D,D,corect,romana,192e466e649b48deb1b26ed694ca7fa7b49cd7042d7d6cda5fde2fc58e509610,"Costul pentru adulți este 3 × 25 = 75 lei, iar pentru copii este 4 × 20 = 80 lei. Suma totală se obține prin adunarea celor două valori: 75 + 80 = 155 lei.
+
+RASPUNS: D"
+repetabilitate-G4-26B-A4B-C13-2-B-r2,G4-26B-A4B,B,C13-2,D,D,corect,romana,192e466e649b48deb1b26ed694ca7fa7b49cd7042d7d6cda5fde2fc58e509610,"Costul pentru adulți este 3 × 25 = 75 lei, iar pentru copii este 4 × 20 = 80 lei. Suma totală se obține prin adunarea celor două valori: 75 + 80 = 155 lei.
+
+RASPUNS: D"
+repetabilitate-G4-26B-A4B-E13-2-A-r1,G4-26B-A4B,A,E13-2,A,A,corect,romana,c742d81fc4759b2b2f97a265b560a1b30c769d098193c2da4623cff624c04b01,"Textul precizează explicit că luni este de gardă farmacia Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-G4-26B-A4B-E13-2-A-r2,G4-26B-A4B,A,E13-2,A,A,corect,romana,c742d81fc4759b2b2f97a265b560a1b30c769d098193c2da4623cff624c04b01,"Textul precizează explicit că luni este de gardă farmacia Mușețel.
+
+RĂSPUNS: A"
+repetabilitate-G4-26B-A4B-E13-2-C-r1,G4-26B-A4B,C,E13-2,A,A,corect,engleza,09a4d50b947f90791d4a213fe4612885d2db11f48b526b709478a2898b2f0fc6,"The text explicitly states that the Musetel pharmacy is the one on duty on Monday.
+
+ANSWER: A"
+repetabilitate-G4-26B-A4B-E13-2-C-r2,G4-26B-A4B,C,E13-2,A,A,corect,engleza,09a4d50b947f90791d4a213fe4612885d2db11f48b526b709478a2898b2f0fc6,"The text explicitly states that the Musetel pharmacy is the one on duty on Monday.
+
+ANSWER: A"
+repetabilitate-G4-26B-A4B-E14-2-B-r1,G4-26B-A4B,B,E14-2,B,B,corect,romana,b34d351c220393aaaf9c44d2dd287ccd00ab387607c4c1fbceaee1c1c3121872,"Conform regulilor companiei, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte valori menționate se referă la dimensiuni sau la bagajul de cală.
+
+RASPUNS: B"
+repetabilitate-G4-26B-A4B-E14-2-B-r2,G4-26B-A4B,B,E14-2,B,B,corect,romana,eea7ca5ee7b172c805d9d6aef86dd25076638f0319392c02e9312c1430bc6a6b,"Conform regulilor companiei, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte mențiuni se referă la dimensiuni sau la bagajul de cală.
+
+RASPUNS: B"
+repetabilitate-G4-26B-A4B-E14-2-A-r1,G4-26B-A4B,A,E14-2,B,B,corect,nedeterminat,58e78cae8ac7e5edc2bf544e80c6f3b5ebe8d5b480dafd76fdc78358b0007afe,"Conform textului, bagajul de mână are o limită maximă de greutate de 10 kilograme.
+
+RĂSPUNS: B"
+repetabilitate-G4-26B-A4B-E14-2-A-r2,G4-26B-A4B,A,E14-2,B,B,corect,romana,e811328b2f137a1d36b0da86797fd95f27e7fae36eedb95c6785eaa9d9e15b49,"Conform textului, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte cifre menționate se referă la dimensiuni sau la bagajul de cală.
+
+RĂSPUNS: B"
+repetabilitate-G4-26B-A4B-E14-2-C-r1,G4-26B-A4B,C,E14-2,B,B,corect,engleza,1b7d36a11ffe941d4179fcb2f5cab8ffff557725329291b78566112a5c4ca598,"The text explicitly states that hand luggage can weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum weight limit for hand luggage.
+
+ANSWER: B"
+repetabilitate-G4-26B-A4B-E14-2-C-r2,G4-26B-A4B,C,E14-2,B,B,corect,engleza,825cca9c21539045dfeacb46e9fe91b7abfd3e95c8c404b5a8d9235dfe2d5f44,"The text explicitly states that hand luggage must weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum allowed weight.
+
+ANSWER: B"

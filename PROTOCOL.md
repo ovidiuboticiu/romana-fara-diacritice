@@ -1,6 +1,6 @@
 # Protocol — Româna fără diacritice (E1)
 
-**Stare:** proiect; auditul pre-execuție (Codex și ChatGPT, commit `d93dd1a`), pilotul și testul de repetabilitate au fost făcute, iar corectura unică după pilot e aplicată (secțiunea 12). Urmează completarea secțiunii 12 de către autor și înghețarea.
+**Stare:** înghețat, tag `v1.0-inghetat` (manifestul în `scripts/SHA256SUMS`).
 
 Experimentul E1 din `triere-cercetare` (Q01 + Q02, cu măsurile secundare Q20, Q24 și Q25). Protocolul urmează `standarde/protocol_model.md`. Regulile tehnice pentru cod sunt în `standarde/cerinte_cod.md` și se verifică prin teste (`scripts/test_*.py`), deci nu se repetă aici. Până la înghețare, acest document este un proiect de preînregistrare. Trierea auditului e în secțiunea 12.
 

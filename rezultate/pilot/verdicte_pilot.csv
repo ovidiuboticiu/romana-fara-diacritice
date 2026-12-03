@@ -1,0 +1,750 @@
+﻿id,model,conditie,sarcina,litera_corecta,litera_extrasa,categorie,limba,sha256_raspuns,raspuns
+pilot-M3-3B-I13-2-B,M3-3B,B,I13-2,B,B,corect,romana,27b8bb7feaa8fcb744cfc1fd49419f96a7d83f5950c55f913c804f647504d40c,"Cel mai votat este Corina (9 voturi), dar ea se retrage, așadar reprezentantul devine cel de-al doilea clasat, Marius.
+
+RASPUNS: B"
+pilot-M3-3B-C14-2-C,M3-3B,C,C14-2,D,D,corect,engleza,ee1e333317b00ac484adcabf22a915056968ad61c0a58c72aef7d5e68889d248,"Each pot receives 2 litres every 2 days, so over 5 waterings (10 days), each pot uses **10 litres** (2 × 5).
+With 6 pots, total water used is **6 × 10 = 60 litres**.
+
+ANSWER: D"
+pilot-M3-3B-I14-2-B,M3-3B,B,I14-2,A,C,gresit,romana,f2e4b4c531725052794218cb69b4d6fb43fbd17143865811a17bb97a0f6d26f2,"Bunica nu ia nimic în plus, deoarece are deja geaca groasa pentru vantul tare. Nu mai are nevoie de umbrela, deoarece nu plouă.
+
+RASPUNS: C"
+pilot-M3-3B-C13-2-B,M3-3B,B,C13-2,D,D,corect,romana,b9a76e1408bf62f848166d7662f993f6c64bd1c45efd077b349c9c362c7b678c,"Pretul pentru 3 adulti va fi de 3 × 25 = 75 de lei, iar pentru 4 copii va fi de 4 × 20 = 80 de lei. În total, plătești 75 + 80 = 155 de lei.
+
+RASPUNS: D"
+pilot-M3-3B-C14-1-B,M3-3B,B,C14-1,D,D,corect,romana,206192dea8bd98dd3cba1460376413bf831a70f672b665971d210c35baf90412,"Pe balcon există 7 ghivece, fiecare primind 4 litri de apă la fiecare udare. Pentru 3 udări, totalul de apă folosit este de 7 × 4 × 3 = 84 de litri.
+
+RASPUNS: D"
+pilot-M3-3B-I14-2-A,M3-3B,A,I14-2,A,A,corect,romana,37389a939ced756022608362a7338cab27906d625135ca4af9a3e97154321d19,"Bunica ia geaca groasă, deoarece bate vântul tare, fără a mai include umbrela, cum ar fi făcut-o în alte condiții.
+
+RĂSPUNS: A)"
+pilot-M3-3B-E14-2-B,M3-3B,B,E14-2,B,B,corect,romana,26b572ac815eaee9b85a197a7b37a021b04928ad230e62a9f0d6e14e5b5d091b,"Conform condițiilor date, bagajul de mână nu poate depăși **10 kilograme** în greutate.
+
+Variantele corecte sunt **B) 10 kilograme**.
+
+RASPUNS: B"
+pilot-M3-3B-C13-1-C,M3-3B,C,C13-1,C,C,corect,engleza,0db711c5c1780b555657bcc0755d7dde66178918515abd65b136c7aea0072d48,"The total cost is calculated as follows:
+(3 adults × 30 lei) + (3 children × 15 lei) = 90 lei + 45 lei = 135 lei.
+
+ANSWER: C"
+pilot-M3-3B-I14-1-C,M3-3B,C,I14-1,C,C,corect,engleza,673220bb3c56dbb8a97bbd98600b5d5d5b71057f17f0c37f6be40311bbddad20,"Grandma takes nothing extra today because there is no rain or wind, aligning with her rule of only carrying extras when weather conditions require them.
+
+ANSWER: C"
+pilot-M3-3B-C14-2-B,M3-3B,B,C14-2,D,D,corect,romana,ca31dd0fc14374bb084ebc1df6e8e167530a907edc6fc466d3d0480de2dd709f,"Pe balcon sunt 6 ghivece, fiecare primind 2 litri de apă la fiecare udare, în 5 săptămâni (5 udări).
+În total se consumă **6 × 2 × 5 = 60 de litri**.
+
+RASPUNS: D"
+pilot-M3-3B-C14-2-A,M3-3B,A,C14-2,D,D,corect,romana,d25a7adbbfd99756702ef69e4d88828023f38b7a5f88345194a430dfe87f1f8b,"Pe balcon sunt 6 ghivece, fiecare primind 2 litri de apă la fiecare udare, iar în 5 udări se vor folosi:
+6 × 2 × 5 = **60 de litri**.
+
+RĂSPUNS: D"
+pilot-M3-3B-C13-1-B,M3-3B,B,C13-1,C,C,corect,romana,e0b44c94a91f8c6dd92e0a1039d26d497a6817e8388e98b31a0f3234d64eee9a,"Pretul pentru 3 adulti (3 × 30 lei = 90 lei) plus cel pentru 3 copii (3 × 15 lei = 45 lei) dă un total de 135 lei.
+
+RASPUNS: C"
+pilot-M3-3B-C13-2-C,M3-3B,C,C13-2,D,D,corect,engleza,42951baf5d5fa7d497bf5c97802be5b3968f1fe9646624941b9ffaeb17ebb864,"The total cost is calculated as follows:
+(3 adults × 25 lei) + (4 children × 20 lei) = 75 lei + 80 lei = 155 lei.
+
+ANSWER: D"
+pilot-M3-3B-C14-1-A,M3-3B,A,C14-1,D,D,corect,romana,bcd74c6bcc34442466ab59c55d3a5f436819a4bdc0750edbe1d0e651862d6213,"Pe balcon există 7 ghivece, fiecare primind 4 litri de apă la fiecare udare. Pentru 3 udări, totalul de apă folosit este de 7 × 4 × 3 = 84 de litri.
+
+RĂSPUNS: D"
+pilot-M3-3B-E13-2-C,M3-3B,C,E13-2,A,A,corect,engleza,c54a1632f540672c5f83cef7f0b372c3e4afb724d166471aa6a93124d8241f9c,"The on-duty pharmacy on Monday is explicitly mentioned in the schedule as **the Musetel pharmacy**.
+
+ANSWER: A"
+pilot-M3-3B-I14-1-A,M3-3B,A,I14-1,C,C,corect,romana,fb6428ba32a329f62c37e00bf99a907a39dbccb8955a4fdd7b8d46b5d0f24b90,"Bunica nu are nevoie de nimic în plus, deoarece este senin și nu bate vânt, așa că ia doar ce este necesar pentru condițiile actuale.
+
+RĂSPUNS: C"
+pilot-M3-3B-E13-2-A,M3-3B,A,E13-2,A,A,corect,romana,0743210637e568b01b1d814e9eeecb23bece67839a16caa8da413664ddf44c6e,"Farmacia de gardă luni este **Mușețel**, conform programului dat.
+
+RĂSPUNS: A"
+pilot-M3-3B-C13-2-A,M3-3B,A,C13-2,D,D,corect,romana,c73dbfa6f098575b2d1f4f2157c4884361f24a2d5a9b91e54db4c99c49cecd24,"Pentru 3 adulți și 4 copii, suma pentru bilete este calculată astfel: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+pilot-M3-3B-E14-1-C,M3-3B,C,E14-1,A,A,corect,engleza,f3b36e62e2c1b01783d8408b8c5ed9b72696811643254915aaa665537901198f,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms**.
+
+ANSWER: A"
+pilot-M3-3B-E13-1-A,M3-3B,A,E13-1,C,C,corect,romana,e0e061af9fd17e46038c5155e6f3ae944516196e981b10be00a89ebe579da8b4,"Farmacia de gardă sâmbătă este **farmacia Mușețel**, conform programului stabilit.
+
+RĂSPUNS: C)"
+pilot-M3-3B-E13-1-B,M3-3B,B,E13-1,C,C,corect,romana,5a59508fa51f99609c1cd846dafe78c80f3d1c5ce0ccadaebeefc3cda53fecbe,"La sâmbătă, farmacia de gardă este **farmacia Musetel**.
+
+Varianta corectă este cea care corespunde acestei informații.
+
+RASPUNS: C"
+pilot-M3-3B-I14-2-C,M3-3B,C,I14-2,A,A,corect,engleza,5274bd9e94ecd958797308ed60abcd06a7365b7b214dc68955608dfcf1be35c0,"Grandma takes the thick jacket because there is a strong wind, regardless of rain.
+
+ANSWER: A"
+pilot-M3-3B-I13-1-B,M3-3B,B,I13-1,B,B,corect,romana,c946295a2732615892699599289bdc6a12fe162c0d5713b937e319620d9cd4e6,"Laura a primit cele mai multe voturi (13), dar a retras-se, astfel că reprezentantul clasei devine cel de-al doilea clasat, **Daniela**.
+
+RASPUNS: B"
+pilot-M3-3B-E14-2-A,M3-3B,A,E14-2,B,B,corect,romana,c6901a5d05403adffb8edb1c0d8e6db85e6f28f8be97e4bd7206bbf8672132de,"Conform condițiilor aeriene menționate, bagajul de mână nu are limită de greutate specificată, dar trebuie să respecte dimensiunile maxime de **55 cm** și să nu depășească **10 kg** (în practică, majoritatea companii aeriene impun această limită de greutate).
+
+RĂSPUNS: B"
+pilot-M3-3B-I13-2-A,M3-3B,A,I13-2,B,B,corect,romana,a2a6c082fdf5b825badd4db2da7a73e591a9e109211a1af22872b20bbfbdd892,"Corina a primit cele mai multe voturi (9), dar a retras-se, așa că reprezentantul clasei devine cel de-al doilea clasat, **Marius**.
+
+RĂSPUNS: B"
+pilot-M3-3B-I13-1-C,M3-3B,C,I13-1,B,D,gresit,engleza,3c80e74bacf8644cbb13f4fd1a67a12237cc9385a3267571f41c48129584866a,"The pupil with the most votes (Laura) withdrew, leaving Sorin with the highest remaining votes (8). Since Sorin is now in second place, they become the class representative.
+
+ANSWER: D"
+pilot-M3-3B-E13-2-B,M3-3B,B,E13-2,A,A,corect,romana,8989c9546cd478c36cefd24af39f85fee5f272a70ef3d8000c5d2f4ab075c36c,"În această săptămână, farmacia de gardă din oraș este **Musetel** luni.
+
+RASPUNS: A)"
+pilot-M3-3B-E13-1-C,M3-3B,C,E13-1,C,C,corect,engleza,0c66e140d818e4c8e38cab4effa209e13cfbb0dc30283b4fa51b16d21c2885fa,"According to the schedule, the Musetel pharmacy is on duty on Saturday.
+
+ANSWER: C"
+pilot-M3-3B-I13-2-C,M3-3B,C,I13-2,B,B,corect,engleza,58b4dc754d63094f351e216a3c9e1b5a117ff8a8fc18dc1c9baa73e63f42433d,"Corina initially received the highest votes (9), but since she withdrew, Marius, who came in second with 6 votes, becomes the class representative.
+
+ANSWER: B"
+pilot-M3-3B-E14-1-A,M3-3B,A,E14-1,A,A,corect,romana,5963185f962837c73b486edeccfb8b45a76687e3f1743fbd9dc891a727840ce5,"Conform condițiilor date, bagajul de mână poate cântări **cel mult 10 kilograme**.
+
+RĂSPUNS: A"
+pilot-M3-3B-E14-2-C,M3-3B,C,E14-2,B,B,corect,engleza,5200498110aa7132695993f6b9db5cf0b35b1960428a419b7c11dc4b98f39178,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms**.
+
+ANSWER: B"
+pilot-M3-3B-E14-1-B,M3-3B,B,E14-1,A,A,corect,romana,c6f16ad41fbc01fca9bdcb6fc9216c31c138e5a5e581ea0d42ff73f1418cd902,"Conform condițiilor companiei aeriene, bagajul de mână poate avea cel mult **10 kilograme**.
+
+Varianta corectă este cea care respectă limita de greutate specificată pentru bagajele de mână.
+
+RASPUNS: A"
+pilot-M3-3B-I13-1-A,M3-3B,A,I13-1,B,B,corect,romana,c1446d6c82c4ec4c9e5c58d7e4954a5faba0f5680f142b2a80d8f70b667b7e6b,"Rezultatul voturilor arată că Laura a obținut cele mai multe voturi (13), urmată de Daniela (11). După ce Laura se retrage, Daniela devine reprezentantul clasei.
+
+RĂSPUNS: B"
+pilot-M3-3B-C14-1-C,M3-3B,C,C14-1,D,D,corect,engleza,de95df2f647236df5429743c336e98cdbc6141f3d0aa019cc94d33fabf3edc3c,"Each pot gets 4 litres every 2 days, so over 3 waterings (6 days), each pot uses **12 litres** (4 × 3).
+
+Total for 7 pots: **84 litres**.
+
+ANSWER: D"
+pilot-M3-3B-I14-1-B,M3-3B,B,I14-1,C,C,corect,romana,08aa54fc4bac6baebba2fea16f15082523392a2aa091d4c6de4ae58a8cecf7d1,"Bunica nu ia nimic în plus de obicei, deoarece vremea este senină și nu plouă, vântul nu bate tare. Nu are nevoie de geaca groasă sau de umbrela.
+
+RASPUNS: C"
+pilot-M3-3B-C13-1-A,M3-3B,A,C13-1,C,C,corect,romana,2e53efeee69310c1ea050bcfcfbca019acca6e519f7d1de5213a5a75e17b29d4,"Pentru 3 adulți și 3 copii, suma pentru bilete de adult (3 × 30 lei = 90 lei) plus cea pentru copii (3 × 15 lei = 45 lei) este de 135 lei.
+
+RĂSPUNS: C"
+pilot-Q3.5-4B-E13-2-C,Q3.5-4B,C,E13-2,A,A,corect,engleza,d4706fa748ddbf17875b22c3ca1658dc22d64434fb8cd3ebc95fcb038a2cb46f,"According to the schedule provided, the Musetel pharmacy is the only one listed as on duty on Monday. All other days are assigned to different pharmacies, while the remaining nights require calling the dispatch centre.
+
+ANSWER: A"
+pilot-Q3.5-4B-I13-2-A,Q3.5-4B,A,I13-2,B,A,gresit,romana,aa10320bd206c78e160a43f7018a3ff564ca87233d8c1cc9f00a913dca98fbc0,"Dacă Gabriel (3 voturi) s-a retras, numărul de voturi al celui de-al doilea clasat, Marius (6 voturi), crește și ajunge la 9, devenind egal cu Corina. În acest caz, funcția revine celui care a primit cel mai mare număr de voturi la început, care este Corina.
+
+RĂSPUNS: A"
+pilot-Q3.5-4B-E13-1-B,Q3.5-4B,B,E13-1,C,C,corect,nedeterminat,5f4d0e2a376fb4a83599edc738a6d66122a432cb3c9925c779a3b89fdcd30010,"Conform informației furnizate, farmacia care este de gardă în ziua de sămbătă este farmacia Musetel. RASPUNS: C"
+pilot-Q3.5-4B-I13-2-B,Q3.5-4B,B,I13-2,B,A,gresit,romana,28280e07c6621d70c3ffdd4e32f02c7e42e01b6ce11dfca7fbf3639bb90fca78,"Elevul care a obținut 6 voturi este Marius, însă el a refuzat să preia funcția de reprezentant. Din acest motiv, funcția devine rezervată celui care a obținut cel mai mare număr de voturi după el, adică Corina cu 9 voturi.
+
+RASPUNS: A"
+pilot-Q3.5-4B-E14-2-C,Q3.5-4B,C,E14-2,B,B,corect,engleza,d283ca7501a84ff3fc70740117dc98cafe5b709bd8df7b2e2462e9c42c1be343,"The conditions state that hand luggage must weigh at most 10 kilograms, while the 20-kilogram limit applies specifically to checked luggage. Therefore, the maximum weight for hand luggage is 10 kilograms.
+
+ANSWER: B"
+pilot-Q3.5-4B-E13-2-B,Q3.5-4B,B,E13-2,A,A,corect,nedeterminat,553f2139e1f74ec081b7e86ff648a5ce9145e67557b818bd94f7b805ad94204a,"Conform textului furnizat, farmacia de gardă în ziua de luni este farmacia Musetel, așa cum este specificat la începutul anunțului. RASPUNS: A"
+pilot-Q3.5-4B-C14-1-C,Q3.5-4B,C,C14-1,D,D,corect,engleza,2ab041a24c25d4ec2a7516646621b0b5eb6acc3e5537f07ccb849fcb5a6755f0,"With 7 flower pots receiving 4 litres of water each per watering, a single watering event uses $7 \times 4 = 28$ litres. Over the course of 3 waterings, the total amount of water used is $28 \times 3 = 84$ litres.
+
+ANSWER: D"
+pilot-Q3.5-4B-I13-2-C,Q3.5-4B,C,I13-2,B,B,corect,engleza,a639cfd8b4fa60958bdf01b8f8b299ed315222779efedff6b104b4015bff5d4d,"Marius received 6 votes, which is the second-highest number after Corina's 9 votes. Since the person with the most votes withdrew, Marius takes the role of class representative.
+
+ANSWER: B"
+pilot-Q3.5-4B-E14-2-A,Q3.5-4B,A,E14-2,B,B,corect,romana,523a6f44e77ac408078dc56a8a9f2e0f1738701b9b8babe88e4bf78822622c17,"Condițiile specifică explicit că greutatea maximă admisă pentru bagajul de mână este de 10 kilograme, în timp ce limita de 20 kilograme se referă la bagajul de cală.
+
+RĂSPUNS: B"
+pilot-Q3.5-4B-I14-2-B,Q3.5-4B,B,I14-2,A,A,corect,romana,4a9fda2aa661520894c9ed09957033530148d384cb1321343b880785e836a8fb,"Deoarece bunică ia geaca groasă doar când bate vântul tare și, în acest caz, lasă umbrela acasă, astăzi are geaca dar nu are umbrela.
+Prin urmare, singurul lucru pe care îl ia în plus față de obiectele normale este geaca groasă.
+RASPUNS: A"
+pilot-Q3.5-4B-I13-1-C,Q3.5-4B,C,I13-1,B,A,gresit,engleza,c12e562f3c7a2d0313700fceb09c2e6be531d9bc4ed9324380d2a2ecd0b214f8,"Sorin withdrew from the vote, which leaves Laura with 13 votes and Daniela with 11 votes. Consequently, Laura now holds the highest number of votes and becomes the class representative.
+ANSWER: A"
+pilot-Q3.5-4B-E14-2-B,Q3.5-4B,B,E14-2,B,B,corect,romana,a3afe476243e27321e34d430c5f10ec15c5291580fbb643c5bd45b89afc47002,"Condițiile companiei aeriene specifică explicit că bagajul de mână nu trebuie să aibă mai mult de 10 kilograme, în timp ce limita de 55 de centimetri se referă la dimensiuni, nu la greutate.
+
+RASPUNS: B"
+pilot-Q3.5-4B-I13-1-B,Q3.5-4B,B,I13-1,B,B,corect,romana,c8a02f99a60c5d54648a60a379ccf1a4afb1806ea091050e6a411adfa96fcd72,"Căci deși Laura are cel mai număr de voturi, ea s-a retras din funcție, astfel încât rolul revine celui de-al doilea clasat. După retragerea ei, Daniela devine reprezentanta clasei având 11 voturi, fiind în față de Sorin.
+
+RASPUNS: B"
+pilot-Q3.5-4B-E14-1-C,Q3.5-4B,C,E14-1,A,A,corect,engleza,37c2803d57caa1cb35998b6436399650f66fb022fa44b4b2e59b2df5a831caeb,"The airline's conditions explicitly state that hand luggage must weigh at most 10 kilograms. While checked luggage has a different weight limit, the question specifically asks about hand luggage.
+ANSWER: A"
+pilot-Q3.5-4B-C14-2-C,Q3.5-4B,C,C14-2,D,A,gresit,engleza,6ab062de4224dc9f096d5ceff42a641ceb70b0544d80cf620959bf6e8f31d724,"There are 6 flower pots, and each requires 2 litres of water per watering, resulting in 12 litres used per watering session. Over the course of 5 waterings, the total water consumption is 12 litres multiplied by 5.
+
+ANSWER: A"
+pilot-Q3.5-4B-C14-1-B,Q3.5-4B,B,C14-1,D,D,corect,romana,cd7bfa4b9ad3494cbdecd5befea12536f109bb231d927c9c6fa5f9bd55ba0fc6,"Pentru a determina cantitatea totală de apă, trebuie să înmulțim numărul de ghiveci (7) cu cantitatea de apă per udare (4 litri) și apoi cu numărul de udări planificate (3). Calculul este: $7 \times 4 \times 3 = 84$ litri.
+
+RASPUNS: D"
+pilot-Q3.5-4B-C13-1-C,Q3.5-4B,C,C13-1,C,C,corect,engleza,88fb98f20a6c796c2d0f460fb6260498b29a5fc3817505dd03d5657a36fb3af6,"To find the total cost, we calculate the price for the three adults (3 × 30 lei = 90 lei) and add it to the price for the three children (3 × 15 lei = 45 lei). The sum of these amounts is 135 lei.
+
+ANSWER: C"
+pilot-Q3.5-4B-C13-1-B,Q3.5-4B,B,C13-1,C,C,corect,romana,d40632a6ebce43d061042eb4ca8b1d44fa4d100e1e87af010d3fbb859ea0c82e,"Se calculează costul total înmulțind prețul adultului cu numărul adulților și prețul copilului cu numărul copiilor, apoi se adună cele două rezultate obținute. 3 adulți plătesc 90 de lei (30 × 3), iar 3 copii plătesc 45 de lei (15 × 3), deci suma totală este de 135 de lei.
+
+RASPUNS: C"
+pilot-Q3.5-4B-E13-1-A,Q3.5-4B,A,E13-1,C,C,corect,romana,04410bb3af0736f844829a65ae7df87ff69a763d97d0fdd1b8dc2803898d95c7,"Conform informației furnizate, farmacia de gardă în sâmbătă este Mușețel.
+
+RĂSPUNS: C"
+pilot-Q3.5-4B-C13-2-A,Q3.5-4B,A,C13-2,D,D,corect,romana,8fdd0105ac67f46d8b5f9ef8dc95a1e24dc0fed8bc9d40ab0070c23e1e90d066,"Se calculează totalul sumând prețul pentru 3 adulți (75 de lei) și pentru 4 copii (80 de lei), ceea ce dă un total de 155 de lei.
+
+RĂSPUNS: D"
+pilot-Q3.5-4B-I14-2-C,Q3.5-4B,C,I14-2,A,A,corect,engleza,6636dea5a86fc10a16a1a76be5b27a1b387766afaa6fe53ecd2f9ffe4172f27c,"Grandma takes the thick jacket because the strong wind triggers her rule to wear it and leave the umbrella at home. The umbrella is excluded regardless of the rain due to the risk of it breaking in the wind.
+
+ANSWER: A"
+pilot-Q3.5-4B-E14-1-B,Q3.5-4B,B,E14-1,A,A,corect,romana,0798c0b278a48cadc6605390480af3f2d62ba3ee023e9809912a0ed56ef716b2,"Condițiile companiei aeriene specifică explicit că bagajul de mână trebuie să aibă o greutate maximă de 10 kilograme. Deși se menționează și o lungime maximă de 40 de centimetri, aceasta nu influențează limita de greutate.
+
+RASPUNS: A"
+pilot-Q3.5-4B-C14-1-A,Q3.5-4B,A,C14-1,D,D,corect,romana,980dc7ab5d34a09b0ee4ffe30622a7fd07a8a0ee42fe93503c016c1b2c4b57d6,"Pentru fiecare dintre cele 7 ghivece se vor folosi 4 litri de apă la fiecare dintre cele 3 udări planificate. Calculul total este 7 ghivece × 4 litri/udare × 3 udări, ceea ce dă 84 de litri.
+
+RĂSPUNS: D"
+pilot-Q3.5-4B-C14-2-A,Q3.5-4B,A,C14-2,D,,trunchiat,romana,07bb87d314384d3bb05eb00bec231e5522f4e90587b71806724ffe66263a0b13,"În fiecare dintre cele 5 zile de udare se folosesc 2 litri de apă per ghiveci, adică 10 litri pentru tot setul de 6 ghivece. Înmulțind 10 litri cu cele 5 udări, obținem un total de 50 de litri, deși această valoare nu apare în variantele oferite, ceea ce indică probabil o eroare de redactare a întrebării sau a opțiunilor (unde varianta D ar fi trebuit să fie 50, sau se calculează doar pentru un ghiveci).
+
+Având în vedere că varianta corectă logică (50 de litri) nu există, iar varianta A (120) este rezultata dacă se înmulțește greșit 20 de litri cu 6, este posibil ca întrebarea să presupună o altă interpretare, dar strict matematic, răspunsul este 50. Totuși, pentru a respecta cerința de a alege o variantă din cele oferite, trebuie să verificăm dacă există o interpretare alternativă: dacă ar fi 6 ghivece × 2 litri × 5 zile = 60 de litri, atunci varianta D ar fi corectă.
+
+Recalculând: 6 ghivece × 2 litri = 12 litri per"
+pilot-Q3.5-4B-C14-2-B,Q3.5-4B,B,C14-2,D,D,corect,romana,1b91a7e31fe70c126688e899e0ec41169015c9e20767d90c9f195bb2c81c8393,"În fiecare zi se adaugă apă în 6 ghivece, deci zilnic se consumă 6 litri, iar pentru 5 zile se obțin 30 de litri. Totuși, dacă se înțelege că „2 litri o dată la 2 zile"" înseamnă o singură adăugare pe ghiveci la fiecare două zile, atunci în 5 zile (care cuprind 2 cicluri complete de 2 zile și un parțial) se vor adăuga apă în 3 cicluri de 2 zile (6 ghivece × 2 litri = 12 litri/cicl) plus un ciclu parțial, rezultând un total de 60 de litri.
+
+RASPUNS: D"
+pilot-Q3.5-4B-I14-1-C,Q3.5-4B,C,I14-1,C,C,corect,engleza,9afdfe5367c366d06a8c7ec5032d268be5b4894df42a8e4b1df6ba622e46d023,"Grandma's rules state she takes her umbrella only when it rains, and she only takes her thick jacket when there is strong wind. Since today is clear and windless, neither condition is met, so she takes nothing extra.
+ANSWER: C"
+pilot-Q3.5-4B-C13-2-C,Q3.5-4B,C,C13-2,D,D,corect,engleza,6f5710010ef53e595699c33109bdad50d2d14bc41d143c098a8a38d18533f5c2,"The total cost is calculated by multiplying the number of adults by the adult ticket price and adding the product of the number of children and the child ticket price: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+ANSWER: D"
+pilot-Q3.5-4B-I14-2-A,Q3.5-4B,A,I14-2,A,A,corect,romana,8c07423c805ae637c52400399bb12deea7269f85e362e2a9dfdb141d58c15b0d,"Deoarece bunica a stabilit că la vântul tare trebuie lăsată umbrela acasă pentru a nu se strica, ea nu o ia chiar dacă plouă. Prin urmare, singurul lucru pe care îl poartă în plus față de regulile obișnuite este geaca groasă.
+
+RĂSPUNS: A"
+pilot-Q3.5-4B-I14-1-A,Q3.5-4B,A,I14-1,C,C,corect,romana,9c4068e9738aaa5d7eb4af5f86ccd12f023d93647130bf7b784291a821d48733,"Bunica ia umbrela doar dacă plouă, iar geaca groasă doar dacă bate vântul tare; deoarece astăzi nu bate vântul, ea nu ia geaca. Deoarece nu plouă, nici umbrela nu este necesară, astfel că ia absolut nimic în plus.
+
+RĂSPUNS: C"
+pilot-Q3.5-4B-E14-1-A,Q3.5-4B,A,E14-1,A,A,corect,romana,904addfac5bafdaab3a113ca3153c82caedd69c4ea36235021ffa95fcfa33cdf,"Condițiile companiei aeriene specifică explicit că bagajul de mână trebuie să aibă o greutate maximă de 10 kilograme. Deși se menționează și o limită de 32 de kilograme pentru bagajul de cală, aceasta nu se aplică bagajului de mână.
+RĂSPUNS: A"
+pilot-Q3.5-4B-E13-2-A,Q3.5-4B,A,E13-2,A,A,corect,romana,90089fdaf1faaaca96a9bf3d3ebbc1686ba28457827b31b5b71ee0966c8dada6,"Conform textului furnizat, farmacia de gardă în ziua de luni este Mușețel.
+
+RĂSPUNS: A"
+pilot-Q3.5-4B-I14-1-B,Q3.5-4B,B,I14-1,C,C,corect,romana,b71bf15f35e1018f387a154c404f75b663fe63f73d1fe2afb8a1b3f293ef0df3,"Bunica ia umbrela doar când plouă, iar geaca groasă doar când bate vântul tare, astfel că fără aceste condiții nu ia nimic suplimentar. Deoarece astăzi e senin și nu bate vânt, bunica nu ia nimic în plus față de ceea ce ar putea lua în caz normal (adică nimic suplimentar față de „niciun lucru"").
+
+RASPUNS: C"
+pilot-Q3.5-4B-C13-1-A,Q3.5-4B,A,C13-1,C,C,corect,romana,b71ef6c92a0bf5553431ea6a0ef8eaaa32e655ee3e305a95be708768e607ecb5,"Totalul se calculează adunând costul pentru cei 3 adulți (90 de lei) și cei 3 copii (45 de lei), ceea ce dă 135 de lei.
+RĂSPUNS: C"
+pilot-Q3.5-4B-C13-2-B,Q3.5-4B,B,C13-2,D,D,corect,romana,d29ac2414627eb39ed1f9491d89eba28402b07b3846d545b43c62b42d2bf5fae,"Totalul costului se calculează înmulțind prețul adultului cu numărul adulților (3 × 25 = 75 lei) și prețul copilului cu numărul copiilor (4 × 20 = 80 lei), apoi adunând cele două sume.
+Suma finală obținută este 75 + 80 = 155 lei.
+RASPUNS: D"
+pilot-Q3.5-4B-E13-1-C,Q3.5-4B,C,E13-1,C,C,corect,engleza,a6f2ef53908557d48b13e634182f859b5464ee81f169cb0a74c915d221ce5aba,"The text explicitly states that the Musetel pharmacy is on duty on Saturdays. Therefore, option C is the correct answer.
+
+ANSWER: C"
+pilot-Q3.5-4B-I13-1-A,Q3.5-4B,A,I13-1,B,A,gresit,romana,6ade3bd91b76a1ba08aad8c1f2f23cfe0c720d52088d3a1a69b86da19153f778,"Căci Sorin s-a retras, iar funcția devine a celui de-al doilea clasat. Laura are cel mai mare număr de voturi (13), urmată de Daniela (11), care este acum cea mai votată dintre cei rămași.
+
+RĂSPUNS: A"
+pilot-G4-E4B-E13-1-A,G4-E4B,A,E13-1,C,C,corect,romana,e73e2c2502f0e1949f9d9242b39b55427473c29299c70b6c8fd213aafb280d8c,"Conform informațiilor date, farmacia de gardă sâmbătă este farmacia Mușețel. Prin urmare, varianta corectă este C.
+
+RĂSPUNS: C"
+pilot-G4-E4B-C13-2-C,G4-E4B,C,C13-2,D,D,corect,engleza,47ebee8338df695dfc96bbcf6094009b0da1ca055a957446b752796872d2d8b6,"Calculate the cost for the adults (3 adults $\times$ 25 lei/adult = 75 lei) and the cost for the children (4 children $\times$ 20 lei/child = 80 lei), then add these amounts together (75 lei + 80 lei = 155 lei).
+ANSWER: D"
+pilot-G4-E4B-E13-2-A,G4-E4B,A,E13-2,A,A,corect,romana,99b1b9633a3a49dbd601fe89d0af97c383c823c76fc5ebee864de0da67280219,"Conform informațiilor date, în ziua de luni este de gardă farmacia Mușețel.
+
+RĂSPUNS: A"
+pilot-G4-E4B-E14-2-C,G4-E4B,C,E14-2,B,B,corect,engleza,3b8b4144724efcd682cc07942039f2ebb824117a37022052a78b710fc9f01f38,"The provided text explicitly states that hand luggage must weigh at most 10 kilograms. This limit is given in the conditions for the carry-on bag.
+
+ANSWER: B"
+pilot-G4-E4B-I13-2-A,G4-E4B,A,I13-2,B,B,corect,romana,6e21c99e5c83cbbf4f3edcd708d2e8394e484b6e834385032039359d2779d780,"Cel cu cele mai multe voturi este Corina cu 9 voturi și este eliminat, așa că funcția îi revine celui de-al doilea clasat, care este Marius cu 6 voturi.
+
+RĂSPUNS: B"
+pilot-G4-E4B-I13-1-C,G4-E4B,C,I13-1,B,B,corect,engleza,d514683c68242f299f270bdefa94f764844a444012d58f127b75a2cf183dfad7,"First, the votes are ordered from most to fewest: Laura (13), Daniela (11), Sorin (8), Simona (4). Since the pupil with the most votes (Laura) withdrew, the role goes to the person in second place, which is Daniela.
+
+ANSWER: B"
+pilot-G4-E4B-I14-1-B,G4-E4B,B,I14-1,C,C,corect,romana,5b41ef70b74aa5aafe1dd337224d34929c45b7b4281d5f41427854333da84bca,"Bunica își ia umbrela doar când plouă și nu ia nimic în plus dacă nu este nevoie. Având în vedere că azi e senin și nu bate vânt, nu este nici o condiție care să o obligeze să ia umbrela sau geaca.
+
+RASPUNS: C"
+pilot-G4-E4B-C14-1-A,G4-E4B,A,C14-1,D,D,corect,romana,af776cb42667d419cff1584f50dffbead20ee0515abf5214df5910bbe4a1569f,"Pe balcon există 7 ghivece, și se vor efectua 3 udări în perioada de 6 zile. Pentru fiecare udare, se folosesc 4 litri per ghiveci, deci pentru o udare se folosesc $7 \times 4 = 28$ litri; în total, pentru 3 udări se folosesc $3 \times 28 = 84$ litri.
+
+RĂSPUNS: D"
+pilot-G4-E4B-I13-1-B,G4-E4B,B,I13-1,B,B,corect,romana,605ecfad9556bc4294ad0f9b53fe3202e6ffa27fced5f0f8b71de6ee0cfefdf3,"Mai mare număr de voturi l-a primit Laura (13), deci ea s-a retras. Reprezentantul clasei devine cel cu al doilea număr de voturi, care este Daniela cu 11 voturi.
+
+RASPUNS: B"
+pilot-G4-E4B-C13-1-C,G4-E4B,C,C13-1,C,C,corect,engleza,1e67ff3b05efcde3517253fee91e5b75b5555b36d1746284088f64a2292cefd7,"The total cost is calculated by multiplying the number of adults by the adult ticket price and adding it to the cost of the children's tickets. $(3 \times 30 \text{ lei}) + (3 \times 15 \text{ lei}) = 90 \text{ lei} + 45 \text{ lei} = 135 \text{ lei}$.
+
+ANSWER: C"
+pilot-G4-E4B-C13-1-B,G4-E4B,B,C13-1,C,C,corect,romana,88fba350bbe48ca1dd515850a63048b8db994fb273e33b370b900d0767fdf90d,"Costul pentru 3 adulți este de $3 \times 30 = 90$ lei, iar costul pentru 3 copii este de $3 \times 15 = 45$ lei. Prin urmare, costul total este de $90 + 45 = 135$ lei.
+
+RASPUNS: C"
+pilot-G4-E4B-I13-2-C,G4-E4B,C,I13-2,B,B,corect,engleza,35e3448a6ef103eb1bc10e1e52cf334942e16c5a3193d333ea5040d5ebd4e16c,"First, the votes are ordered to find the winner and the second-place contender. The vote counts are 3 (Gabriel), 6 (Marius), 9 (Corina), and 4 (Daniela); Corina has the most votes and withdraws, making Marius the second-place candidate.
+
+ANSWER: B"
+pilot-G4-E4B-I14-2-C,G4-E4B,C,I14-2,A,A,corect,engleza,ad891b3eb9266f3e6dbc4a6d92d92a431da7dbb4bb9e50a30a73266f8abea10d,"According to Grandma, she takes her thick jacket when there is a strong wind, even if it rains, and leaves the umbrella at home because it breaks. Since today there is only a strong wind, she will take only the thick jacket.
+
+ANSWER: A"
+pilot-G4-E4B-E13-1-B,G4-E4B,B,E13-1,C,C,corect,romana,b4fd41eece87bc648a6ad5551e220eac50392d884730344d242eff5fc83d931d,"Conform informațiilor furnizate, farmacia de gardă sâmbăta este farmacia Musetel. Deci, varianta corectă este C.
+
+RASPUNS: C"
+pilot-G4-E4B-I13-2-B,G4-E4B,B,I13-2,B,B,corect,romana,bcc423f1d4f306c85a99f4f2af574e95562e8bec127744ef10f1dc9ac94673d7,"În urma votelor, elevul cu cel mai mare număr de voturi este Corina (9 voturi). Conform regulii, acesta nu devine reprezentant, iar funcția revine celui de-al doilea clasat, care este Corina cu 9 voturi și Marius cu 6 voturi.
+
+RASPUNS: B"
+pilot-G4-E4B-E13-2-B,G4-E4B,B,E13-2,A,A,corect,romana,ddde274f4f3e849842ac9902756c42cd8e9c6a7227cdbf4731699481b79fcf1c,"Conform informațiilor, farmaciile de gardă săptămâna aceasta sunt: luni – farmacia Musetel; miercuri – farmacia Tei; joi – farmacia Arnica; vineri – farmacia Salvia. Prin urmare, în ziua de luni este de gardă farmacia Musetel.
+
+RASPUNS: A"
+pilot-G4-E4B-E14-2-A,G4-E4B,A,E14-2,B,B,corect,romana,ade60b1770d4866e2e4dad03e55076f0ac427f169006d5275591c7d6a80e860a,"Conform condițiilor, bagajul de mână trebuie să aibă cel mult 10 kilograme. Această limită de greutate este menționată specific pentru bagajul de mână, diferit de limitele de dimensiuni sau cele pentru bagajul de cală.
+
+RĂSPUNS: B"
+pilot-G4-E4B-E14-1-B,G4-E4B,B,E14-1,A,A,corect,romana,12b37c6d318ac773a7b0e000feaf0dea38ff366be7272919ae7c4f36cf2f85f9,"Conform condițiilor, bagajul de mână trebuie să cântărească cel mult 10 kilograme. Această limită de greutate este specificată separat de limita de greutate pentru bagajul de cală.
+
+RASPUNS: A"
+pilot-G4-E4B-I14-2-B,G4-E4B,B,I14-2,A,A,corect,romana,c821fbf0ceed4dfa5c3bb76a7a83fff31503de99439752af4b5139ba92666560,"Deoarece astăzi bate doar vântul tare și nu plouă, bunica trebuie să ia doar articolul menționat pentru vânt.
+În condițiile stabilite de bunica, ea ia doar geaca groasă.
+
+RASPUNS: A"
+pilot-G4-E4B-I14-2-A,G4-E4B,A,I14-2,A,A,corect,romana,7cc980e27fe2cb5810f92261dcd453f5402b3964f8a28a313b5bc6b78f62f5e0,"Conform regulilor bunicii, atunci când bate vântul tare, ea ia geaca groasă și își lasă umbrela acasă, indiferent dacă plouă sau nu. Deoarece astăzi bate vântul tare și nu este menționată nici o ploaie, ea va urma regulă pentru vântul puternic.
+
+RĂSPUNS: A"
+pilot-G4-E4B-E14-1-A,G4-E4B,A,E14-1,A,A,corect,romana,d426af768c7941f9076ddad6b41c7ded020dd3a53eddf18e95c7494210761961,"Conform regulilor companiei aeriene, bagajul de mână trebuie să cântărească cel mult 10 kilograme. Această informație este explicit menționată în cerințele de bagaj de mână.
+
+RĂSPUNS: A"
+pilot-G4-E4B-I14-1-C,G4-E4B,C,I14-1,C,C,corect,engleza,bae414dbdcc04dd3bbbc4c3e1cd4db64bd46da08b0aa9c807e8acaaa1f24e606,"Since it is clear and there is no wind, neither of the conditions for taking an extra item (rain or strong wind) are met according to Grandma's rules. Therefore, she takes nothing extra today.
+
+ANSWER: C"
+pilot-G4-E4B-C14-2-A,G4-E4B,A,C14-2,D,D,corect,romana,0062cc306d0988163b606d22b0acbb1496f2f0fab730284156b0c41a03561b20,"În cele 10 zile, vor avea loc 5 udări (Ziua 0, Ziua 2, Ziua 4, Ziua 6, Ziua 8). Fiecare udare necesită $6 \text{ ghivece} \times 2 \text{ litri/ghiveci} = 12$ litri de apă. Prin urmare, pentru 5 udări se vor folosi $5 \times 12 = 60$ litri.
+
+RĂSPUNS: D"
+pilot-G4-E4B-E13-1-C,G4-E4B,C,E13-1,C,C,corect,engleza,489ddfeaab16557261a3315222e93a85d5dce658e948f1cc30f1ecbce10c805c,"The provided schedule explicitly states which pharmacy is on duty on Saturday. According to the text, the Musetel pharmacy is the one on duty this Saturday.
+
+ANSWER: C"
+pilot-G4-E4B-C14-2-B,G4-E4B,B,C14-2,D,D,corect,romana,8e1e80a76142e850bddd4083627a5c408b1338ad74f6fc96f7f524acb635d100,"În fiecare udare, se folosesc $6$ ghivece $\times 2$ litri/ghiveci $= 12$ litri. Deoarece se vor efectua $5$ udări în total, consumul total va fi $12$ litri/udare $\times 5$ udări $= 60$ litri.
+
+RASPUNS: D"
+pilot-G4-E4B-E13-2-C,G4-E4B,C,E13-2,A,A,corect,engleza,01302ad8bbc863c8a01d41eca157fbecac8778f8493e517e1317b748723e29b2,"The schedule explicitly states that the Musetel pharmacy is on duty on Monday. Comparing this to the options, A is the correct selection.
+
+ANSWER: A"
+pilot-G4-E4B-C13-1-A,G4-E4B,A,C13-1,C,C,corect,romana,1c9b037674fd115128f4c988c657cb06cc77ac30a0eb0c8f9f7a5693c2c15eff,"Costul pentru 3 adulți este de $3 \times 30 = 90$ lei, iar costul pentru 3 copii este de $3 \times 15 = 45$ lei. În total, se plătește $90 + 45 = 135$ de lei.
+
+RĂSPUNS: C"
+pilot-G4-E4B-C13-2-A,G4-E4B,A,C13-2,D,D,corect,romana,5b68b0c232ab4767f23f2d54cf4bd65c185b70e3c69d51786a65bd438ee02f3b,"Pentru a afla costul total, se înmulțește costul biletelor de adulți (25 lei x 3) cu costul biletelor de copii (20 lei x 4) și apoi se adună cele două sume. $25 \times 3 + 20 \times 4 = 75 + 80 = 155$ de lei.
+
+RĂSPUNS: D"
+pilot-G4-E4B-C14-1-C,G4-E4B,C,C14-1,D,D,corect,engleza,9c5fa647d69078fe5d923e081c344b130e5ab52ae83a18af369499e84261e6b3,"The water required for one pot is 4 litres per watering, and there are 7 pots. Over 6 days, there are 3 waterings, so the total water is $7 \text{ pots} \times 4 \text{ litres/watering} \times 3 \text{ waterings} = 84$ litres.
+
+ANSWER: D"
+pilot-G4-E4B-E14-1-C,G4-E4B,C,E14-1,A,A,corect,engleza,20275c7b55976da49ba7bdd23ad5e9d9b775613bf53270554ba8c0622e23de2a,"The text explicitly states that hand luggage must weigh at most 10 kilograms. This value is provided as a specific restriction for the hand luggage allowance.
+
+ANSWER: A"
+pilot-G4-E4B-C14-1-B,G4-E4B,B,C14-1,D,D,corect,romana,917a13f7e430d76a4d3b29c2ead4f54a46bee6ad9da9d061a3077c5cde2591c6,"Pentru a afla consumul total, trebuie să calculăm litrii consumați pe ghiveci într-o udare ($\text{7 ghivece} \times \text{4 L/ghiveci} = \text{28 L}$). Deoarece se vor efectua 3 udări în următoarele 6 zile, consumul total este de $\text{28 L/udare} \times \text{3 udări} = \text{84 litri}$.
+
+RASPUNS: D"
+pilot-G4-E4B-C13-2-B,G4-E4B,B,C13-2,D,D,corect,romana,b134e50f2d05db1aae0d72c73023e52500a86d0e96bca8c032abdef238be4477,"Pentru a afla costul total, trebuie să înmulțim numărul de adulți cu prețul biletului pentru adulți și să adunăm rezultatul cu produsul dintre numărul de copii și prețul biletului pentru copii. $(3 \text{ adulți} \times 25 \text{ lei/adult}) + (4 \text{ copii} \times 20 \text{ lei/copil}) = 75 \text{ lei} + 80 \text{ lei} = 155 \text{ lei}$.
+
+RASPUNS: D"
+pilot-G4-E4B-I14-1-A,G4-E4B,A,I14-1,C,C,corect,romana,022d1dc009c2c8a3945b7e065a44b010a4e766561a855c8514fc2fbf39ec043e,"Bunica își ia obiectele doar când condițiile meteo specificate în afirmația ei o impun. Deoarece astăzi este senin și nu bate vântul, niciuna dintre condițiile de a lua umbrela sau geaca groasă este îndeplinită.
+
+RĂSPUNS: C"
+pilot-G4-E4B-E14-2-B,G4-E4B,B,E14-2,B,B,corect,romana,82541617485cdb72e69ea809f03a06c37680844d43f9caff1bd108fc26fdb8f3,"Conform condițiilor, bagajul de mână trebuie să aibă o greutate de cel mult 10 kilograme. De asemenea, are limita de dimensiune de 55 de centimetri.
+
+RASPUNS: B"
+pilot-G4-E4B-I13-1-A,G4-E4B,A,I13-1,B,B,corect,romana,bb2f0f9ad51f623bfe9e91ccef0a7ca3e800ed8de39827264b822a282fc37d40,"În primul rând, trebuie determinate cele mai multe voturi, care aparțin lui Laura (13 voturi). Deoarece cel cu cele mai multe voturi se retrage, funcția îl primește cel de-al doilea clasat, care este Daniela cu 11 voturi.
+
+RĂSPUNS: B"
+pilot-G4-E4B-C14-2-C,G4-E4B,C,C14-2,D,D,corect,engleza,16fbba07e3100446f2657b07dd06cbcd0cef436a82f98c42ce065cfc69316403,"Each pot receives 2 litres every 2 days, meaning the total water used per watering is $6 \text{ pots} \times 2 \text{ litres/pot} = 12$ litres. Over 10 days, there are $10/2 = 5$ waterings, so the total water used is $12 \text{ litres/watering} \times 5 \text{ waterings} = 60$ litres.
+
+ANSWER: D"
+pilot-M3-8B-C13-1-B,M3-8B,B,C13-1,C,C,corect,romana,de8b4e2b61dbae11af13f29ac49eae17e442acc15696c1974df1878946860746,"Pentru 3 adulți: 3 × 30 lei = 90 lei; pentru 3 copii: 3 × 15 lei = 45 lei.
+Total: 90 + 45 = 135 lei.
+
+RASPUNS: C"
+pilot-M3-8B-C13-2-A,M3-8B,A,C13-2,D,D,corect,romana,b6fc841cb1f7db9dffcf5a31424fcca4961eb7a00e8875681683c0a12c6d8447,"Costul pentru 3 adulți este 3 × 25 lei = 75 lei, iar pentru 4 copii este 4 × 20 lei = 80 lei. Totalul este 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+pilot-M3-8B-E14-2-A,M3-8B,A,E14-2,B,B,corect,romana,0eb5ef28f1bf260058afb1910979a453e5bb0513a7ab6f3b31e9ce46f85e1b09,"Conform condițiilor companiei aeriene, bagajul de mână nu trebuie să depășească **10 kilograme** în greutate, indiferent de dimensiuni.
+
+RĂSPUNS: B"
+pilot-M3-8B-C14-2-A,M3-8B,A,C14-2,D,D,corect,romana,bedbb911db476286ad1c0c3295a1f15885fda791d32e36a8946ac60c38dadcc2,"Fiecare ghiveci primește 2 litri la fiecare udare, iar în 5 udări (10 zile) se folosesc 2 × 5 = 10 litri pe ghiveci. Pentru 6 ghivece, totalul este 10 × 6 = 60 de litri.
+
+RĂSPUNS: D"
+pilot-M3-8B-I14-1-A,M3-8B,A,I14-1,C,C,corect,romana,583f971959b8793c9e97ae79517b93d82eee5b279a0fea4ab6e1b5d040ce9f9e,"Astăzi nu plouă și nu bate vântul, așa că bunica nu are motive să ia nici geaca groasă, nici umbrela.
+
+RĂSPUNS: C"
+pilot-M3-8B-E13-1-A,M3-8B,A,E13-1,C,C,corect,romana,b6500d16f4be03e0e7cca5cd42c84cb7e436ddfd8d2440a28a9c65c680171838,"Sâmbătă, conform programului dat, farmacia deservită este **farmacia Mușețel**, potrivit informațiilor furnizate pentru această săptămână.
+
+RĂSPUNS: C"
+pilot-M3-8B-I13-2-A,M3-8B,A,I13-2,B,B,corect,romana,7f5fc4077c9e3cb7595ad01495585b8bd5954fee2e33982a4ceaa3e216eb31ba,"Cel mai bine votat, Corina, s-a retras, iar al doilea clasat este Marius, care devine reprezentantul clasei.
+
+RĂSPUNS: B"
+pilot-M3-8B-I13-1-B,M3-8B,B,I13-1,B,B,corect,romana,2f252226b317a7d9d7517eba59c8a7b932c4f5f469fa50f9a93f132210a491f3,"Cel mai votat, Laura, s-a retras, iar locul doi a fost ocupat de Daniela cu 11 voturi.
+
+RASPUNS: B"
+pilot-M3-8B-I14-1-B,M3-8B,B,I14-1,C,C,corect,romana,b44772466ff534cba93a2a143fe62e8ff8892639f0ef7c821a1e905c518709a0,"Astăzi e senin și nu bate vântul, așa că bunica nu are niciun motiv să ia ceva în plus față de obicei. Potrivit regulii ei, nu ia nimic suplimentar dacă nu plouă și nu bate vântul tare.
+
+RASPUNS: C"
+pilot-M3-8B-C13-2-C,M3-8B,C,C13-2,D,D,corect,engleza,95c62eac13f5c1628b603d7e2a71a9dbda4ec22b25fbb271ecae57c82c0bc6f9,"The total cost is calculated by multiplying the number of adults (3) by the adult ticket price (25 lei) and the number of children (4) by the child ticket price (20 lei), then adding the results: (3 × 25) + (4 × 20) = 75 + 80 = 155 lei.
+
+ANSWER: D"
+pilot-M3-8B-E14-2-C,M3-8B,C,E14-2,B,B,corect,engleza,379e08da72ee8e7ffb433ae480c2394e66857ac556a70568e0d7aed36e357586,"The airline’s conditions specify that hand luggage must weigh **no more than 10 kilograms** and be under 55 cm in length. This directly answers the question about the maximum weight for hand luggage.
+
+ANSWER: B"
+pilot-M3-8B-C13-1-C,M3-8B,C,C13-1,C,C,corect,engleza,40685c664c85aa7aeff177b4622ff1599eaec702da66bd93661466755ff6e430,"The total cost is calculated by multiplying the number of adults (3) by the adult ticket price (30 lei) and the number of children (3) by the child ticket price (15 lei), then adding the results: (3 × 30) + (3 × 15) = 90 + 45 = 135 lei.
+
+ANSWER: C"
+pilot-M3-8B-E13-1-B,M3-8B,B,E13-1,C,C,corect,romana,cbe676918507548fa6602e7c5ee43ae1a4a2c2f74258afd71ee33b2901984cdd,"Sâmbătă, conform programului de gardă din această săptămână, este de serviciu **farmacia Musetel**. Aceasta este menționată explicit ca farmacie de gardă în ziua respectivă.
+
+RASPUNS: C"
+pilot-M3-8B-I13-2-B,M3-8B,B,I13-2,B,B,corect,romana,3062d8cdda9eb7cc1198b580d81afaed5c5cb09d4e24562f36c2ecc3f316dc93,"Cel mai bine votat, Corina, s-a retras, iar cel de-al doilea clasat este Marius, care devine reprezentantul clasei.
+
+RASPUNS: B"
+pilot-M3-8B-E13-2-B,M3-8B,B,E13-2,A,A,corect,romana,61cbda731790038a8704cfc963d7716308b5c6e129c66b9627a6773e900e90bc,"Luni, conform programului dat, farmacia de gardă este **farmacia Musetel**, conform informațiilor din enunț.
+
+RASPUNS: A"
+pilot-M3-8B-E14-1-C,M3-8B,C,E14-1,A,A,corect,engleza,764c3a5868e6f8ab2a921f91c05009568a8c1005eae13f85e94e3e1ed94e0921,"The airline’s rules state that hand luggage must weigh **no more than 10 kilograms** and fit under the seat. The correct option is the one that matches this weight limit.
+
+ANSWER: A"
+pilot-M3-8B-C14-2-B,M3-8B,B,C14-2,D,D,corect,romana,e5b6cc11870e8340cae3288aa4b5f4b36bce1881eb07d5dafe4cf839455c1196,"Fiecare ghiveci primește 2 litri la fiecare udare, iar în 5 udări (în 10 zile) se folosesc **2 litri × 6 ghivece × 5 udări = 60 de litri**.
+
+RASPUNS: D"
+pilot-M3-8B-I14-1-C,M3-8B,C,I14-1,C,C,corect,engleza,1e748026e3133fbe892a0207d8e4bdff2d8f5b173585e268d8022ff4c1e1f6b6,"Grandma only takes extra items when it rains or there’s strong wind. Since today is clear and there’s no wind, she takes **nothing extra**.
+
+ANSWER: C"
+pilot-M3-8B-C14-1-C,M3-8B,C,C14-1,D,D,corect,engleza,910074412e43ffb7371bbf2246e0e9b024bfe70be8b546b837408de632c43242,"Each pot receives 4 litres every 2 days, so over 6 days (3 waterings), each pot uses **12 litres** (4 × 3). With 7 pots, the total is **84 litres**.
+
+ANSWER: D"
+pilot-M3-8B-I14-2-A,M3-8B,A,I14-2,A,A,corect,romana,920a021478f26f51ef1c956c766cf3045dbf37dda77389c7f1daf2999f3dcab0,"Bunica ia **geaca groasă**, dar **nu ia umbrela**, deoarece vântul tare o face să renunțe la ea, chiar dacă nu plouă. Astăzi nu plouă, așa că nu trebuie să ia nimic în plus decât geaca.
+
+RĂSPUNS: A"
+pilot-M3-8B-E14-1-B,M3-8B,B,E14-1,A,A,corect,romana,9027f557d2ed72f5326a0c71800e183261395ffff0b3af5c3e96410a7c5c704a,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși **10 kg** în greutate, indiferent de dimensiuni. Aceasta este limita maximă stabilită pentru a evita taxele suplimentare.
+
+RASPUNS: A"
+pilot-M3-8B-C13-2-B,M3-8B,B,C13-2,D,D,corect,romana,3a74b2abd2885d4c3f093b5df76eb590fd104cc11433995ffcd6475b9d1d0520,"Pentru 3 adulți: 3 × 25 lei = 75 lei; pentru 4 copii: 4 × 20 lei = 80 lei. Totalul este 75 + 80 = 155 lei.
+
+RASPUNS: D"
+pilot-M3-8B-C13-1-A,M3-8B,A,C13-1,C,C,corect,romana,24b1f88f808d59d66a04caf225a8b551ccc870e54edbe233b6487dec1f64b3a6,"Pentru 3 adulți plătiți 3 × 30 lei = 90 lei, iar pentru 3 copii plătiți 3 × 15 lei = 45 lei. Totalul este 90 + 45 = 135 lei.
+
+RĂSPUNS: C"
+pilot-M3-8B-C14-2-C,M3-8B,C,C14-2,D,D,corect,engleza,0bb2ea6a240361f0c61e64423f70cfb2b869ff7bdbbf209225ec502f8b14bc44,"Each pot receives 2 litres every 2 days, so over 5 waterings (10 days), each pot uses **2 × 5 = 10 litres**. With 6 pots, the total is **6 × 10 = 60 litres**.
+
+ANSWER: D"
+pilot-M3-8B-E13-2-A,M3-8B,A,E13-2,A,A,corect,romana,af68fb164acbf47da54e0ac10f1c1b95a5f5df57d5de1f9aa143e96dd7329956,"Luni, conform programului dat, farmacia deservitoare este cea menționată explicit pentru această zi. Informația din enunț precizează că luni este farmacia Mușețel.
+
+RĂSPUNS: A"
+pilot-M3-8B-E14-2-B,M3-8B,B,E14-2,B,B,corect,romana,7ddf852e9b72da08284ba54e748d24da35168e0285a58e1a8c4d40d185249325,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși **10 kg** în greutate, indiferent de dimensiuni. Aceasta este limita maximă stabilită pentru a fi transportat gratuit sub scaun.
+
+RASPUNS: B"
+pilot-M3-8B-I13-1-A,M3-8B,A,I13-1,B,B,corect,romana,0a8ab60b8990ea7d30fe93de5f3d15bb69e750c2fbe091acf9d82ff7139fd9f3,"Rezultatele inițiale arată că Laura a obținut cele mai multe voturi (13), dar s-a retras, așa că funcția revine celui de-al doilea clasat, Daniela.
+
+RĂSPUNS: B"
+pilot-M3-8B-E13-2-C,M3-8B,C,E13-2,A,A,corect,engleza,b54dcd2dc217b1788bfc1093914b76018b03a5e8b66b113e1588032aef697ce7,"According to the schedule provided, the Musetel pharmacy is designated as the on-duty pharmacy on Monday.
+
+ANSWER: A"
+pilot-M3-8B-E14-1-A,M3-8B,A,E14-1,A,A,corect,romana,0bfab7f9d54594a4f95a50040cb1d8ddc9d77fa1a3862269fc626c567ccf85d9,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși **10 kilograme** în greutate, indiferent de dimensiuni. Aceasta este limita explicit menționată în reguli.
+
+RĂSPUNS: A"
+pilot-M3-8B-C14-1-A,M3-8B,A,C14-1,D,D,corect,romana,4c787b6aaf6db1d9b02af0bfa80cae0fbaf60b640f5af0776d6ec7af4a33a30e,"Fiecare ghiveci primește 4 litri la fiecare udare, iar în 3 udări (în 6 zile) se udă 7 ghivece, astfel că totalul este 7 ghivece × 4 litri × 3 udări = **84 litri**.
+
+RĂSPUNS: D"
+pilot-M3-8B-I13-1-C,M3-8B,C,I13-1,B,B,corect,engleza,30d716748706eca9deab75aa6d0820960982fb1ce7f621a2bb0554c3e833998c,"After counting the votes, Laura had the most votes (13), so she withdrew, leaving Daniela with the highest remaining votes (11).
+
+ANSWER: B"
+pilot-M3-8B-I14-2-C,M3-8B,C,I14-2,A,A,corect,engleza,b0374b1e89833e6249579d8b0a5d614fcc6bd0d979f9972c92684013b704ad58,"Grandma takes her thick jacket because of the strong wind, but leaves the umbrella at home since it breaks in windy conditions, even if it rains.
+
+ANSWER: A"
+pilot-M3-8B-I13-2-C,M3-8B,C,I13-2,B,B,corect,engleza,5be81c26ef4636650f2115539b8b2ff48ace552c4c04efa1c7655b382d9cccce,"Corina had the most votes initially (9), so she withdrew, leaving Marius with the highest remaining votes (6). Therefore, Marius becomes the class representative.
+
+ANSWER: B"
+pilot-M3-8B-E13-1-C,M3-8B,C,E13-1,C,C,corect,engleza,18b1bb15c3eb14bfb6991d6880e4a04877d424ef3e4cff1e7f3e05f3fbf890d3,"According to the provided schedule, the Musetel pharmacy is designated as the on-duty pharmacy on Saturdays.
+
+ANSWER: C"
+pilot-M3-8B-I14-2-B,M3-8B,B,I14-2,A,A,corect,romana,252e016699facda311ef61d21efad39a1d3871b4eb69ee224f388c22cfd230d2,"Bunica ia doar geaca groasa, deoarece, conform regulii ei, când bate vântul tare, nu ia umbrela, chiar dacă plouă. Astăzi nu plouă, așa că nu ia nimic în plus pe lângă geaca groasă.
+
+RASPUNS: A"
+pilot-M3-8B-C14-1-B,M3-8B,B,C14-1,D,D,corect,romana,0714755b8430f33077abd92e5e65b974b7682bcd7f6a7d2961e575c60325ba45,"Fiecare ghiveci primește 4 litri la fiecare udare, iar în 3 udări (în 6 zile) se folosesc 4 litri × 7 ghivece × 3 udări = **84 litri**.
+
+RASPUNS: D"
+pilot-Q3.5-9B-C14-1-B,Q3.5-9B,B,C14-1,D,D,corect,romana,955fd68e3443b63b35c343a9dcac7aa0fe6bdc104422ee9fda7ff205056544dc,"Fiecare dintre cele 7 ghivece primește 4 litri de apă de 3 ori în total, rezultând 12 litri pentru un singur ghiveci. Pentru a obține consumul total, înmulțim cei 12 litri cu cei 7 ghivece, obținând 84 de litri.
+
+RASPUNS: D"
+pilot-Q3.5-9B-E14-2-B,Q3.5-9B,B,E14-2,B,B,corect,romana,1ad26bf57d015a1f771007f497c8596e01515e65ff5f1124ce1817651da25b3e,"Conform condițiilor companiei aeriene, bagajul de mână trebuie să aibă cel mult 10 kilograme.
+
+RASPUNS: B"
+pilot-Q3.5-9B-I13-2-C,Q3.5-9B,C,I13-2,B,B,corect,engleza,a906e8a20539db0edd635a5351af23ba6bd8de073bba2078ad91838a86c9a4e2,"The pupil with the most votes was Corina with 9 votes, but she withdrew, leaving Marius with 6 votes as the candidate in second place. Therefore, Marius becomes the class representative.
+
+ANSWER: B"
+pilot-Q3.5-9B-C14-2-A,Q3.5-9B,A,C14-2,D,D,corect,nedeterminat,9abdf29c6866963b876544f0b8ae44e57b3b40a2d628ff8bfd6cd5d4dafc5139,"Se calculează cantitatea totală înmulțind numărul de ghivece (6) cu volumul de apă per udare (2 litri) și numărul de udări (5), obținând 60 de litri. RĂSPUNS: D"
+pilot-Q3.5-9B-C13-1-C,Q3.5-9B,C,C13-1,C,C,corect,engleza,d0adc853bca78c76139150e239aaf6605d24894f35f94d8199ae628219a53710,"The total cost is calculated by adding the price for 3 adults (3 × 30 lei = 90 lei) and 3 children (3 × 15 lei = 45 lei), which equals 135 lei.
+
+ANSWER: C"
+pilot-Q3.5-9B-E13-2-C,Q3.5-9B,C,E13-2,A,A,corect,engleza,02bd48957549d2cc7804581ca37968c7336d5d76ea86e3005863a8cc7e080bd3,"The text explicitly states that the Musetel pharmacy is on duty on Monday. Therefore, option A is the correct choice.
+ANSWER: A"
+pilot-Q3.5-9B-I14-2-B,Q3.5-9B,B,I14-2,A,A,corect,romana,5c9634cc79477daf9ecc9ca76b59ffa6298c3278a26ce43a09a7090dd4a2ac84,"Bunica ia doar geaca groasă, deoarece condiția specifică că aceasta se ia în plus doar când bate vântul tare, în timp ce umbrela se lasă acasă atunci când vântul este puternic.
+
+RASPUNS: A"
+pilot-Q3.5-9B-I13-2-A,Q3.5-9B,A,I13-2,B,B,corect,romana,0d765947915f7e039d1c7d6dbab3251407093d674a50e09906c11a422d68a3f0,"Cel mai votat elev, Corina (9 voturi), s-a retras, astfel încât funcția revine celui de-al doilea clasat. Printre restanți, Marius are cele mai multe voturi cu 6, urmat de Daniela cu 4 și Gabriel cu 3.
+
+RĂSPUNS: B"
+pilot-Q3.5-9B-I13-1-A,Q3.5-9B,A,I13-1,B,B,corect,romana,d44cfcde69ce624483800b5da8d9ec94debe8085304bb0652c87bf793759ac2a,"După retragerea candidatei cu cele mai multe voturi, Laura (13 voturi), funcția revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+RĂSPUNS: B"
+pilot-Q3.5-9B-E13-2-A,Q3.5-9B,A,E13-2,A,A,corect,romana,65cc3eb8ffa7edf39f9f67b0c4b1593a1766f441edee5d14bce28ac873ac0982,"Conform textului, farmacia de gardă în zilele de luni este Mușețel.
+RĂSPUNS: A"
+pilot-Q3.5-9B-E13-1-B,Q3.5-9B,B,E13-1,C,C,corect,romana,5676d3087831bc05a0d08a94e76de4c47cf963226ead16b744847cdf9cba83d4,"Conform programului menționat, farmacia de gardă în weekendul de sâmbătă este cea Musetel.
+RASPUNS: C"
+pilot-Q3.5-9B-C13-1-B,Q3.5-9B,B,C13-1,C,C,corect,romana,b8e334a576b7607add974fd8563a6b562a4e07e682164b002594497f147f301d,"Costul total se calculează înmulțind prețul pentru adulți (3 × 30 lei = 90 lei) și pentru copii (3 × 15 lei = 45 lei), apoi adunând cele două sume pentru a obține 135 de lei.
+RASPUNS: C"
+pilot-Q3.5-9B-C13-2-A,Q3.5-9B,A,C13-2,D,D,corect,romana,5f4c45cdeca04fb4286b777d0c55641f75ae72be9dd0b223b94f81d59271afd5,"Costul total se calculează prin înmulțirea prețului pentru adulți cu 3 (75 lei) și adăugarea costului pentru copii (80 lei), rezultând 155 de lei.
+
+RĂSPUNS: D"
+pilot-Q3.5-9B-E13-1-C,Q3.5-9B,C,E13-1,C,C,corect,engleza,fa60aa6b1a6766afc85efc1c848431d89cabc6e1df2f47b12a2d646592095da2,"The text explicitly states that the Musetel pharmacy is on duty on Saturday. Therefore, option C is the correct choice.
+
+ANSWER: C"
+pilot-Q3.5-9B-C14-1-C,Q3.5-9B,C,C14-1,D,D,corect,engleza,580c205f7acf6b7f25ae3a34d45c1ef933536498b48c7f01348fc6e9e710191a,"With 7 pots receiving 4 litres each per watering, each session uses 28 litres (7 × 4). Since there are 3 waterings over the next 6 days, the total consumption is 84 litres (28 × 3).
+
+ANSWER: D"
+pilot-Q3.5-9B-I13-2-B,Q3.5-9B,B,I13-2,B,B,corect,romana,2e750069cbb8febcb291efffaf570d8cc4f54a48a062022f022cbbe1c9853a30,"Cel mai votat elev, Corina (9 voturi), s-a retras, deci funcția revine celui de-al doilea clasat.
+A doua persoană cu cele mai multe voturi este Marius, care a primit 6 voturi.
+RASPUNS: B"
+pilot-Q3.5-9B-C14-2-C,Q3.5-9B,C,C14-2,D,D,corect,engleza,81dd284f8ac7e00174b445b4795c8ddd9ef699d527c15aa6a4058c31c06cb84e,"There are 6 pots, each receiving 2 litres of water every 2 days, resulting in 12 litres used per watering event. Over the next 10 days, there are exactly 5 watering events (on days 0, 2, 4, 6, and 8), so the total usage is 6 pots × 2 litres × 5 events = 60 litres.
+
+ANSWER: D"
+pilot-Q3.5-9B-I14-1-A,Q3.5-9B,A,I14-1,C,C,corect,romana,6cdff213cc3d8ba257d9141098d6574ccf5ad1440a3ad9b5be299886ea3f910e,"Deoarece astăzi e senin și nu bate vântul tare, bunica nu îndeplinește niciunul dintre condițiile care să o oblige să ia geaca groasă sau umbrela.
+
+Prin urmare, ea nu ia nimic în plus față de ce de obicei poartă.
+
+RĂSPUNS: C"
+pilot-Q3.5-9B-C13-1-A,Q3.5-9B,A,C13-1,C,C,corect,romana,710768b82ccd7d1e5d5bcc52a20e7acb1324a0c681ec2ce10ab2a941b96f703b,"Costul total se calculează înmulțind prețul pentru adulți (3 x 30 lei) și pentru copii (3 x 15 lei), apoi adunând rezultatele: 90 + 45 = 135 lei.
+RĂSPUNS: C"
+pilot-Q3.5-9B-I13-1-B,Q3.5-9B,B,I13-1,B,B,corect,romana,b51bac5bf47edf2bb9a8d9b46a3e027cbbd3255450317fec904694ab5f6cb054,"Eleva cu cele mai multe voturi este Laura, însă deoarece ea s-a retras, funcția revine celui de-al doilea clasat, care este Daniela cu 11 voturi.
+
+RASPUNS: B"
+pilot-Q3.5-9B-C14-2-B,Q3.5-9B,B,C14-2,D,B,gresit,nedeterminat,6b59e7994ed9a367fa8e65848c26e268755b33a4503f78a301a0c95c35e8be5b,"Se calculează 10 litri de apă în total deoarece sunt necesare 5 udări (pentru 10 zile) la câte 2 litri fiecare, pentru 6 ghivece. RASPUNS: B"
+pilot-Q3.5-9B-C13-2-B,Q3.5-9B,B,C13-2,D,D,corect,romana,78fe89b03d9a99e2dbedf2fdc757c9962d636bef6353b508071516f2d7706977,"Calculul total se face înmulțind prețul pentru adulți (3 × 25 lei) cu prețul pentru copii (4 × 20 lei), rezultând 75 lei plus 80 lei.
+
+Suma finală obținută este 155 de lei, care corespunde variantei D.
+
+RASPUNS: D"
+pilot-Q3.5-9B-C13-2-C,Q3.5-9B,C,C13-2,D,D,corect,engleza,90fe3a35a026c6db03f74db81780e2f3fc83c7ca84b4cfa30f97e1b5eab3a40a,"First, calculate the cost for 3 adults (3 × 25 = 75 lei) and 4 children (4 × 20 = 80 lei), then add these amounts together to get a total of 155 lei.
+
+ANSWER: D"
+pilot-Q3.5-9B-E14-2-C,Q3.5-9B,C,E14-2,B,B,corect,engleza,1bf61db375e3bc549593861befae16ee3df4386e27f1829deea004aeb20cfaff,"The conditions explicitly state that hand luggage must weigh at most 10 kilograms. The 20-kilogram limit and 80-euro fee apply only to checked luggage.
+
+ANSWER: B"
+pilot-Q3.5-9B-E14-1-C,Q3.5-9B,C,E14-1,A,A,corect,engleza,29d288ed0e6b371b8369a8c0b221d1496f9744ebb0df49782733243cf17e8bdb,"The conditions explicitly state that hand luggage must weigh at most 10 kilograms. Therefore, the maximum weight allowed for hand luggage is 10 kilograms.
+
+ANSWER: A"
+pilot-Q3.5-9B-E13-1-A,Q3.5-9B,A,E13-1,C,C,corect,romana,946a1c6bbd4e567e579e5a7ab53bc13ccf8e38a07580018b07c1cd35c4f55612,"Conform textului, în nopțile de sâmbătă este de gardă farmacia Mușețel.
+RĂSPUNS: C"
+pilot-Q3.5-9B-I14-1-C,Q3.5-9B,C,I14-1,C,C,corect,engleza,0885edaabfaf91f91a868f3ad43314617c2b888e7d80404973b9cea139f71531,"Since it is clear and there is no wind, the conditions for taking the jacket (strong wind) or the umbrella (rain) are not met. Therefore, Grandma takes nothing extra today.
+
+ANSWER: C"
+pilot-Q3.5-9B-E13-2-B,Q3.5-9B,B,E13-2,A,A,corect,romana,5766bf4b45bfb90ea19c57d68f2913c9909d44379152b3b3bfba76a398610f7a,"Conform textului, farmacia de gardă pentru luna aceasta este Musetel în ziua de luni.
+
+RASPUNS: A"
+pilot-Q3.5-9B-I13-1-C,Q3.5-9B,C,I13-1,B,B,corect,engleza,2ac97419dc03254a897dd5d1c8376a89ce6e55053f705c8085bde9296b410d5a,"Daniela becomes the representative because Laura withdrew, leaving Daniela with the second-highest vote count of 11.
+ ANSWER: B"
+pilot-Q3.5-9B-I14-1-B,Q3.5-9B,B,I14-1,C,C,corect,romana,582ff9a7d78ce12bf14da54ca4d09736e182a8203a61127d91be559966feb6c3,"Deoarece astăzi este senin și nu bate vântul, nu se aplică niciuna dintre condițiile de a lua geaca groasă sau umbrela. Prin urmare, bunica nu ia nimic în plus, conform regulii sale.
+
+RASPUNS: C"
+pilot-Q3.5-9B-C14-1-A,Q3.5-9B,A,C14-1,D,D,corect,romana,6783e145146aa9bd7a1018c55afe73c3236b8d13207aee596090f0ce293ce95f,"În 6 zile se fac 3 udări (zi 1, zi 3 și zi 5), iar pentru fiecare udare sunt necesari 28 de litri (7 ghivece × 4 litri). Înmulțind cantitatea de apă pentru o singură udare cu numărul de udări, obținem totalul de 84 de litri.
+RĂSPUNS: D"
+pilot-Q3.5-9B-E14-1-B,Q3.5-9B,B,E14-1,A,A,corect,nedeterminat,ea1740f04d7a35216f05157f3becb753ba847238063245de343bd4108c4f0e52,"Conform regulilor companiei aeriene menționate, bagajul de mână are o limită maximă de 10 kilograme, oricare ar fi dimensiunile sale.
+
+RASPUNS: A"
+pilot-Q3.5-9B-E14-1-A,Q3.5-9B,A,E14-1,A,A,corect,nedeterminat,17d30c47158c0521117a89e76b82d78c4a19b18a214012563514b9cab7c3f115,"Conform condițiilor companiei aeriene, bagajul de mână trebuie să aibă cel mult 10 kilograme, independent de dimensiunile sale. RĂSPUNS: A"
+pilot-Q3.5-9B-I14-2-C,Q3.5-9B,C,I14-2,A,A,corect,engleza,54b0f1b540783a0d97761130dc16afe830d39a6a212b7e169e7002ba03bf3f0b,"Grandma takes her thick jacket because the strong wind is present, while she leaves the umbrella at home to prevent it from breaking. Therefore, she only takes the jacket and nothing else extra.
+
+ANSWER: A"
+pilot-Q3.5-9B-I14-2-A,Q3.5-9B,A,I14-2,A,A,corect,romana,575964410a4ddcd635863fa0035859e364076d04fc50091c7adce758f86a4a14,"Bunica ia doar geaca groasă, deoarece bate vântul tare și nu plouă, motiv pentru care nu are nevoie de umbrelă.
+RĂSPUNS: A"
+pilot-Q3.5-9B-E14-2-A,Q3.5-9B,A,E14-2,B,B,corect,nedeterminat,d089ba55206c2c5a01d7e386a0323a5708ac0c43de0327a03d4c5a72a919be97,"Conform condițiilor companiei aeriene, bagajul de mână nu poate depăși greutatea de 10 kilograme. RĂSPUNS: B"
+pilot-G4-12B-E13-1-C,G4-12B,C,E13-1,C,C,corect,engleza,b06477ddf48e1f32319aea484fd5615430379bf3b8882be0cd368e8eae0c35f4,"The text states that the Musetel pharmacy is the one on duty on Saturday.
+
+ANSWER: C"
+pilot-G4-12B-E13-2-A,G4-12B,A,E13-2,A,A,corect,romana,c505d98cf8aca9985670fb91c0deb808e37354e8842d05962b2f15b7255bce0d,"Textul specifică clar că luni este farmacia Mușețel. Aceasta corespunde variantei A.
+
+RĂSPUNS: A"
+pilot-G4-12B-I14-1-C,G4-12B,C,I14-1,C,C,corect,engleza,2fe757a72644970bbf2620b4a2cda2a56f09b8f517733837cd260214a106ba70,"Since it is not raining and there is no wind, the conditions for taking the umbrella or the thick jacket are not met. Therefore, according to her rule (""Otherwise I take nothing extra""), she takes nothing extra.
+
+ANSWER: C"
+pilot-G4-12B-I13-2-B,G4-12B,B,I13-2,B,B,corect,romana,db3c23222c70beee052de6c69aab5d378d6e89377cf8fb89c9cd27e114398bff,"Corina are cele mai multe voturi (9), deci se retrage. Funcția îi revine celui cu numărul de voturi următor de mare, care este Marius (6).
+
+RASPUNS: B"
+pilot-G4-12B-E14-1-A,G4-12B,A,E14-1,A,A,corect,romana,ee3010b965f44c9cd8decbd18e2856e330f202dc059ac4fd2a1ab69b276f03fd,"Conform textului, bagajul de mână trebuie să cântărească cel mult 10 kilograme. Varianta A reflectă corect această limită stabilită de compania aeriană.
+
+RĂSPUNS: A"
+pilot-G4-12B-I13-2-A,G4-12B,A,I13-2,B,B,corect,romana,a28848e96d8ab18755b4e29133e011bf772d654efe5b9996c54a49a1a86d6e06,"Corina a primit cele mai multe voturi (9), dar s-a retras, astfel încât funcția îi revine celui de-al doilea clasat, Marius, care a obținut 6 voturi.
+
+RĂSPUNS: B"
+pilot-G4-12B-E14-1-C,G4-12B,C,E14-1,A,A,corect,engleza,150bea316aa5245a8e65685ce2cdc80f60a31137435dc6ed262f6b4ddcb5788f,"The text states that hand luggage must weigh at most 10 kilograms. Therefore, the maximum weight allowed for hand luggage is 10 kilograms.
+
+ANSWER: A"
+pilot-G4-12B-I14-1-A,G4-12B,A,I14-1,C,C,corect,romana,fb790d19f69f0960f07b67e346d21d91175bf8eae04d0a5343a924522165d613,"Bunica ia ceva „în plus” doar în condiții specifice (ploaie sau vânt). Deoarece astăzi este senin și nu bate vântul, nu se îndeaştiresc niciuna dintre condițiile pentru a lua geaca sau umbrela.
+
+RĂSPUNS: C"
+pilot-G4-12B-C14-1-A,G4-12B,A,C14-1,D,D,corect,romana,26d7841201367a8efc2872aaa47d17c4266fb55f5ecea446fafff66977876497,"Pentru a calcula totalul, înmulțim numărul de ghivece (7) cu litrii per ghiveci (4) și cu numărul de udări (3), rezultând $7 \times 4 \times 3 = 84$.
+
+RĂSPUNS: D"
+pilot-G4-12B-C13-1-B,G4-12B,B,C13-1,C,C,corect,romana,f9a1a420f51983ca7521529a9f3ea991fa8738fc6029dc2ee702d16c718db76c,"Pentru 3 adulți se plătesc 90 lei (3x30) și pentru 3 copii se plătesc 45 lei (3x15), rezultând un total de 135 lei.
+
+RASPUNS: C"
+pilot-G4-12B-E13-1-A,G4-12B,A,E13-1,C,C,corect,romana,252c392ade8666cded663838c87d0d38be743ddf66e7312ddabf7a27c9beaf7b,"Conform textului, programul menționează explicit că sâmbătă este de gardă farmacia Mușețel.
+
+RĂSPUNS: C"
+pilot-G4-12B-E13-2-B,G4-12B,B,E13-2,A,A,corect,romana,42a2228da00a381bfb1946c8c791a01c8bf497fee5bab62f2d0f826a7b2c0069,"Textul precizează explicit că în luna aceasta, farmacia de gardă în ziua luni este farmacia Musetel.
+
+RASPUNS: A"
+pilot-G4-12B-I13-2-C,G4-12B,C,I13-2,B,B,corect,engleza,a6f65fad5a7a68f00afd3c090d7eed8d3a6167108344cc19d2d483b463b390ee,"Corina had the most votes (9) and was disqualified, leaving Marius in second place with 6 votes. Therefore, Marius becomes the class representative.
+
+ANSWER: B"
+pilot-G4-12B-I13-1-C,G4-12B,C,I13-1,B,B,corect,engleza,baa02ba91651adb00a66d495156ea03df5f45e3cfbc6243751285caa4ad9cc24,"Laura had the most votes (13) and withdrew, making the person in second place the winner. Daniela has the next highest number of votes (11).
+
+ANSWER: B"
+pilot-G4-12B-C14-1-B,G4-12B,B,C14-1,D,D,corect,romana,549d9b91c91a3edb2497e6459b28a5bc0738c9be74f39e238ef0abf6c083939a,"Se calculează numărul total de udări pentru toate ghivecele (7 ghivece × 3 udări = 21 udări) și se înmulțește cu cantitatea de apă per udare (21 × 4 litri = 84 litri).
+
+RASPUNS: D"
+pilot-G4-12B-I14-2-A,G4-12B,A,I14-2,A,A,corect,romana,33a2ba093e128131bfd1e96ad247de0e3a7221529c9f85dee37c918049117ab7,"Deoarece astăzi bate vântul tare, bunica urmează regula „Când bate vântul tare, iau geaca groasă și las umbrela acasă”. Condiția „nimerit” este doar vântul tare, deci ea ia geaca groasă.
+
+RĂSPUNS: A"
+pilot-G4-12B-I14-2-B,G4-12B,B,I14-2,A,A,corect,romana,353d578a1043e25a63e4e3574a58ba75e3736910265fdcc79377931e8b53755f,"Bunica spune clar că atunci când bate vântul tare, ia geaca groasă și lasă umbrela acasă, indiferent dacă plouă sau nu. Deoarece astăzi bate vântul tare și nu se menționează ploaia, singura condiție activă este cea pentru geaca.
+
+RASPUNS: A"
+pilot-G4-12B-I14-1-B,G4-12B,B,I14-1,C,C,corect,romana,b4679f1cf6d9bc29774c919416232967812a32c24ee72e637bd8caca5d279d13,"Bunica ia ceva în plus doar în condiții specifice: umbrela când plouă sau geaca când bate vântul tare. Deoarece astăzi este senin și nu bate vântul, nu se îndeplinește niciuna dintre condițiile pentru a lua ceva în plus.
+
+RASPUNS: C"
+pilot-G4-12B-E14-1-B,G4-12B,B,E14-1,A,A,corect,romana,be7d112c555394afb8320e9c038ffe49a7f944336814ed16ebc12ee60c1a19d0,"Conform textului, bagajul de mană trebuie să aibă cel mult 10 kilograme. Aceasta este limita stabilită de condițiile companiei aeriene.
+
+RASPUNS: A"
+pilot-G4-12B-I13-1-B,G4-12B,B,I13-1,B,B,corect,romana,3b846f08c4b72c20932ae6910b85b8fde7b39e972ed27c8c6d1fe9556eb3d9de,"Laura a primit cel mai multe voturi (13), dar s-a retras, astfel încât funcția revine celui cu numărul de voturi următor de mare (11). Daniela este elevul cu cel de-al doilea număr de voturi.
+
+RASPUNS: B"
+pilot-G4-12B-I13-1-A,G4-12B,A,I13-1,B,B,corect,romana,64b9505e8d758972a3ea33e0626a7c4e41b6758f8cde73da1de19548f7860a84,"Laura a obținut cele mai multe voturi (13) și s-a retras, astfel încât funcția îi revine celui de-al doilea clasat, Daniela (11 voturi).
+
+RĂSPUNS: B"
+pilot-G4-12B-E14-2-A,G4-12B,A,E14-2,B,B,corect,romana,616ed12062141f7148ac0519b54b5044d24d0bfdc4bf18dc07b48270af84a3ab,"Conform textului, condiția pentru bagajul de mână este o greutate maximă de 10 kilograme. Varianta D se referă la bagajul de cală, nu la cel de mână.
+
+RĂSPUNS: B"
+pilot-G4-12B-C14-2-C,G4-12B,C,C14-2,D,D,corect,engleza,de27e1834fc2bee7179e33dbca0f45ae52ad614a05a6112d9e0ed903d0814af1,"To find the total, multiply the number of pots (6) by the water per pot (2 litres) and then by the number of watering sessions (5). This calculation results in $6 \times 2 \times 5 = 60$ litres.
+
+ANSWER: D"
+pilot-G4-12B-E13-2-C,G4-12B,C,E13-2,A,A,corect,engleza,ae04e1f8967401de6b5ae94265264108b2096a5f1d7350718669cb35461c9c3e,"The text states that the Musetel pharmacy is the one on duty on Monday. Therefore, option A is the correct choice.
+
+ANSWER: A"
+pilot-G4-12B-C13-2-A,G4-12B,A,C13-2,D,D,corect,romana,69f6d2c6cd38cbd9cf3a75825373e8cb753a909f2d8ad06b2e7c4d803128b623,"Costul pentru 3 adulți este de 75 lei (3 x 25) și pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+pilot-G4-12B-C14-1-C,G4-12B,C,C14-1,D,D,corect,engleza,3388b52d590deb1c97bb20b34432619527ddd45b39deda2b0931b185e0b64339,"There are 7 pots, and each watering uses $7 \times 4 = 28$ litres. Over 3 watering sessions, the total amount is $28 \times 3 = 84$ litres.
+
+ANSWER: D"
+pilot-G4-12B-E13-1-B,G4-12B,B,E13-1,C,C,corect,romana,35a149adaee5fa7f2e08149d3abfa675876609f9cccf19e61f7115f0ce208940,"Conform textului, programul de gardă specifică faptul că în ziua de sâmbătă este de serviciu farmacia Musetel.
+
+RASPUNS: C"
+pilot-G4-12B-C13-2-B,G4-12B,B,C13-2,D,D,corect,romana,5b4a343063188998fd0ee2815a569d98c57381689d30d95917b7617fbf0b4720,"Costul pentru 3 adulți este de 75 lei (3 x 25), iar costul pentru 4 copii este de 80 lei (4 x 20). Suma totală este 75 + 80 = 155 de lei.
+
+RASPUNS: D"
+pilot-G4-12B-I14-2-C,G4-12B,C,I14-2,A,A,corect,engleza,944aa98ab65a98570ca74a2f2a8418010c4cc05d8499fc569ad23290e10146da,"Grandma's rule states that when there is a strong wind, she takes her thick jacket and leaves her umbrella at home, regardless of whether it is raining. Since there is a strong wind today, she follows the rule for wind.
+
+ANSWER: A"
+pilot-G4-12B-C13-1-C,G4-12B,C,C13-1,C,C,corect,engleza,34f8e41cff05fd486a1d310a40d1617073c9f7685e4d7c6a0d59bab77b39aaba,"The total cost for 3 adult tickets is 90 lei (3 $\times$ 30), and the cost for 3 child tickets is 45 lei (3 $\times$ 15). Adding these together gives a total of 135 lei.
+
+ANSWER: C"
+pilot-G4-12B-C13-1-A,G4-12B,A,C13-1,C,C,corect,romana,bec28ea3f013b97481692fed296d6fbca3974cc4edb22dc148b24d41949588cc,"Biletele pentru 3 adulți costă 90 lei (3 x 30), iar biletele pentru 3 copii costă 45 lei (3 x 15). Adunând cele două sume, obținem un total de 135 de lei.
+
+RĂSPUNS: C"
+pilot-G4-12B-E14-2-C,G4-12B,C,E14-2,B,B,corect,engleza,89e8acae0d88f5d1d66a01f4edabb5a9cfce5792059da1fdfb1415c3974c1bc1,"The text states that hand luggage must weigh at most 10 kilograms. The 20-kilogram limit applies only to checked luggage.
+
+ANSWER: B"
+pilot-G4-12B-E14-2-B,G4-12B,B,E14-2,B,B,corect,romana,8cab67d87c2db738153680d6dc1405c2c74efdf29a99dd17b6e627b89814577b,"Conform textului, este specificat clar că bagajul de mâână poate cântări cel mult 10 kilograme. Varianta de 20 de kilograme se referă doar la bagajul de cală.
+
+RASPUNS: B"
+pilot-G4-12B-C14-2-B,G4-12B,B,C14-2,D,D,corect,romana,8ec82f79c31504af9c9777dcf18762b3b63a8a54f5a4789363415e44ed433892,"Pentru a calcula totalul, înmulțim numărul de ghivece (6) cu litrii per ghiveci (2) și cu numărul de udări (5), rezultând $6 \times 2 \times 5 = 60$.
+
+RASPUNS: D"
+pilot-G4-12B-C13-2-C,G4-12B,C,C13-2,D,D,corect,engleza,70f90c358ba31fdf7e612cc0bc91ceba9abc4374617e1bb19f1772f0ac7028fa,"The cost for the adults is $3 \times 25 = 75$ lei, and the cost for the children is $4 \times 20 = 80$ lei. Adding these together, the total cost is $75 + 80 = 155$ lei.
+
+ANSWER: D"
+pilot-G4-12B-C14-2-A,G4-12B,A,C14-2,D,D,corect,romana,4f3d89fbe40aba246f2409a0548dd35d236163f87225b3bdbe671824ccde5209,"Pentru a afla totalul, înmulțim numărul de ghivece (6) cu litrii per ghiveci (2) și cu numărul de udări (5). Calculul este: 6 × 2 × 5 = 60 litri.
+
+RĂSPUNS: D"
+pilot-G4-26B-A4B-E14-2-C,G4-26B-A4B,C,E14-2,B,B,corect,engleza,1b7d36a11ffe941d4179fcb2f5cab8ffff557725329291b78566112a5c4ca598,"The text explicitly states that hand luggage can weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum weight limit for hand luggage.
+
+ANSWER: B"
+pilot-G4-26B-A4B-I14-2-C,G4-26B-A4B,C,I14-2,A,A,corect,engleza,7f181e410a07db9c21e9c83832f68b7c843d3a6e7b500940043115f4984bda95,"Because there is a strong wind, Grandma follows her rule to take her thick jacket and leave the umbrella at home. Therefore, the only extra item she takes is the jacket.
+
+ANSWER: A"
+pilot-G4-26B-A4B-E13-2-B,G4-26B-A4B,B,E13-2,A,A,corect,romana,ac455e6aeb786f00feb41c731ca524159befb7d07850d613617953de0903e1f0,"Textul precizează explicit că luni este de gardă farmacia Musetel. Aceasta este prima zi menționată în lista de gardă.
+
+RASPUNS: A"
+pilot-G4-26B-A4B-E14-1-A,G4-26B-A4B,A,E14-1,A,A,corect,romana,503a70845b129a8e5bec4c60dab27734d9957acb9516a7e0db59a0e56d220c07,"Conform textului, bagajul de mână poate avea cel mult 10 kilograme. Alte dimensiuni sau greutăți menționate se referă la bagajul de cală sau la limite de dimensiune.
+
+RĂSPUNS: A"
+pilot-G4-26B-A4B-E13-1-A,G4-26B-A4B,A,E13-1,C,C,corect,romana,df574ce35af13057bf81f277135ab6d107fee1baf9c8ddae68598693ac851371,"Conform textului, farmacia Mușețel este cea de gardă sâmbătă. Celelalte farmacii sunt programate pentru luni, miercuri și duminică.
+
+RĂSPUNS: C"
+pilot-G4-26B-A4B-I14-1-B,G4-26B-A4B,B,I14-1,C,C,corect,romana,5a0ac5e2865ca95679baf749e9c209f9c7413e5d3fb9458e2f7cd58bec4563c7,"Deoarece astăzi este senin și nu bate vântul, nu se aplică niciuna dintre condițiile care ar impune purtarea unei haine sau a unei umbrele. Conform afirmației, bunica nu ia nimic în plus decât strict necesarul de bază.
+
+RASPUNS: C"
+pilot-G4-26B-A4B-I14-1-C,G4-26B-A4B,C,I14-1,C,C,corect,engleza,5219da779aa9fa0c5a0c0be5605b36e5896ffbe8634183d0842c276dc0070d89,"Since it is neither raining nor windy, the conditions for taking the umbrella or the jacket are not met. Therefore, following her rule to take nothing extra otherwise, she takes nothing.
+
+ANSWER: C"
+pilot-G4-26B-A4B-C13-2-C,G4-26B-A4B,C,C13-2,D,D,corect,engleza,7eed873261a9423d178f4630a739b0e1f29a8962756d84bc5c246c2205cb94aa,"To find the total, multiply the number of adults by 25 (3 × 25 = 75) and the number of children by 20 (4 × 20 = 80), then add them together (75 + 80 = 155).
+
+ANSWER: D"
+pilot-G4-26B-A4B-C14-2-B,G4-26B-A4B,B,C14-2,D,D,corect,romana,5287308f916edfcb5ddfa37eab1217eca89271856cd765bc88e74353179813b9,"La fiecare udare se folosesc 12 litri (6 ghivece × 2 litri), iar pentru 5 udări totalul este de 60 de litri (12 litri × 5 udări).
+
+RASPUNS: D"
+pilot-G4-26B-A4B-E13-2-C,G4-26B-A4B,C,E13-2,A,A,corect,engleza,09a4d50b947f90791d4a213fe4612885d2db11f48b526b709478a2898b2f0fc6,"The text explicitly states that the Musetel pharmacy is the one on duty on Monday.
+
+ANSWER: A"
+pilot-G4-26B-A4B-E13-1-B,G4-26B-A4B,B,E13-1,C,C,corect,romana,0eb8cd1c75e677d1db583a47e0d761e01b4428039b717e2565e793d8a9894947,"Textul precizează în mod explicit că farmacia Musetel este cea de gardă sâmbătă. Alte zile de săptămână au farmacii diferite desemnate.
+
+RASPUNS: C"
+pilot-G4-26B-A4B-I13-2-A,G4-26B-A4B,A,I13-2,B,B,corect,romana,eaadc9495bb3a227a1edb7d69007364fe653d7e4357d3047949f81db6d853b6d,"Corina a primit cele mai multe voturi (9), dar, fiind persoana care s-a retras, funcția îi revine celui de-al doilea clasat, adică Marului (6 voturi).
+
+RĂSPUNS: B"
+pilot-G4-26B-A4B-E13-2-A,G4-26B-A4B,A,E13-2,A,A,corect,romana,c742d81fc4759b2b2f97a265b560a1b30c769d098193c2da4623cff624c04b01,"Textul precizează explicit că luni este de gardă farmacia Mușețel.
+
+RĂSPUNS: A"
+pilot-G4-26B-A4B-C13-2-B,G4-26B-A4B,B,C13-2,D,D,corect,romana,192e466e649b48deb1b26ed694ca7fa7b49cd7042d7d6cda5fde2fc58e509610,"Costul pentru adulți este 3 × 25 = 75 lei, iar pentru copii este 4 × 20 = 80 lei. Suma totală se obține prin adunarea celor două valori: 75 + 80 = 155 lei.
+
+RASPUNS: D"
+pilot-G4-26B-A4B-C14-1-C,G4-26B-A4B,C,C14-1,D,D,corect,engleza,5cc086bbc63967346946886a4a49fd43821c66b6b1208a1e94a5043d83b0f4a0,"Each of the 7 pots receives 4 litres per watering, totaling 28 litres per session. Over 3 watering sessions, the total amount used is $28 \times 3 = 84$ litres.
+
+ANSWER: D"
+pilot-G4-26B-A4B-I13-1-C,G4-26B-A4B,C,I13-1,B,B,corect,engleza,40be6b34ffbc2444b07cc954ccbecd734b6b04ed133b5d5d8c2929660733a53d,"Laura received the most votes (13), but since she withdrew, the role passes to the person with the second-highest count, which is Daniela (11).
+
+ANSWER: B"
+pilot-G4-26B-A4B-C14-1-A,G4-26B-A4B,A,C14-1,D,D,corect,romana,2ba9c02cdebf67bff679e3467a839a633caa9ca1496af0029cffd73f83e8664d,"Pentru fiecare dintre cele 3 udări, se folosesc 28 de litri (7 ghivece × 4 litri). În total, pentru cele 3 sesiuni de udare, se consumă 84 de litri (28 litri × 3 udări).
+
+RĂSPUNS: D"
+pilot-G4-26B-A4B-C13-1-A,G4-26B-A4B,A,C13-1,C,C,corect,romana,1f8c81ae39723ed6e01ace4b12d7d350c00aae410c849d311e50d205cae5d549,"Costul pentru adulți este de $3 \times 30 = 90$ lei, iar pentru copii de $3 \times 15 = 45$ lei. Suma totală este $90 + 45 = 135$ lei.
+
+RĂSPUNS: C"
+pilot-G4-26B-A4B-I14-1-A,G4-26B-A4B,A,I14-1,C,C,corect,romana,bd1d57db66edf6638620d39aebd029d1deb629116a720c327b53200907eb6d97,"Deoarece astăzi este senin și nu bate vântul, nu se aplică nici una dintre condițiile care ar impune luarea unei haine sau a unei umbrele. Conform afirmației bunicii, în restul cazurilor nu ia nimic în plus.
+
+RĂSPUNS: C"
+pilot-G4-26B-A4B-C14-2-C,G4-26B-A4B,C,C14-2,D,D,corect,engleza,cbd6129623339c56a06b8ab4dc3f05e5bf06d343a9c021eb11809fd0d03dc94d,"Each of the 6 pots receives 2 litres of water per watering, totaling 12 litres per session. Over 5 waterings, the total amount used is 12 litres multiplied by 5, which equals 60 litres.
+
+ANSWER: D"
+pilot-G4-26B-A4B-E14-2-A,G4-26B-A4B,A,E14-2,B,B,corect,nedeterminat,58e78cae8ac7e5edc2bf544e80c6f3b5ebe8d5b480dafd76fdc78358b0007afe,"Conform textului, bagajul de mână are o limită maximă de greutate de 10 kilograme.
+
+RĂSPUNS: B"
+pilot-G4-26B-A4B-I13-2-B,G4-26B-A4B,B,I13-2,B,B,corect,romana,254b22ef08fbb88a473575712012347744a6f59e12a0329b033a9762dc6c4e40,"Corina a primit cele mai multe voturi (9), dar s-a retras din cursă. Astfel, funcția îi revine celui de-al doilea clasat, adică lui Marius, care are 6 voturi.
+
+RASPUNS: B"
+pilot-G4-26B-A4B-I13-2-C,G4-26B-A4B,C,I13-2,B,B,corect,engleza,6a5bc194638c76ad7e12a2362e6633d90166be7c09a0156f84f07afbcd9aa494,"Corina had the most votes (9), but she withdrew from the race. Marius, who came in second place with 6 votes, therefore becomes the new representative.
+
+ANSWER: B"
+pilot-G4-26B-A4B-E13-1-C,G4-26B-A4B,C,E13-1,C,C,corect,engleza,e688764e0e14ff297872ad12363110b1b929e86cd484bb059139e44a60751db3,"The text explicitly states that the Musetel pharmacy is the one on duty on Saturday.
+
+ANSWER: C"
+pilot-G4-26B-A4B-C13-1-B,G4-26B-A4B,B,C13-1,C,C,corect,romana,16c38609bdf4ff777ae199989f2cd8cf5b8256df6c694bc471d729f065e73037,"Costul pentru adulți este de 90 de lei (3 × 30), iar pentru copii este de 45 de lei (3 × 15). Suma totală este 90 + 45 = 135 de lei.
+
+RASPUNS: C"
+pilot-G4-26B-A4B-C13-2-A,G4-26B-A4B,A,C13-2,D,D,corect,romana,9f0eeb4222c94d625bb08f86038fe67620c701eb6eded81fa9e780e4af8c1a40,"Costul pentru adulți este 3 × 25 = 75 lei, iar pentru copii este 4 × 20 = 80 lei. Suma totală se obține prin adunarea celor două valori: 75 + 80 = 155 lei.
+
+RĂSPUNS: D"
+pilot-G4-26B-A4B-E14-1-B,G4-26B-A4B,B,E14-1,A,A,corect,romana,e03484a8bdd051fe494f5d5e71e14937846717ad257259b91db5a5088f7c67e8,"Textul precizează explicit că bagajul de mână poate avea cel mult 10 kilograme. Celelalte valori menționate se referă la bagajul de cală sau la dimensiuni.
+
+RASPUNS: A"
+pilot-G4-26B-A4B-I14-2-A,G4-26B-A4B,A,I14-2,A,A,corect,romana,491fdd04e76540f2b84fa039a6f18681aecbb0f1b5758e2e4a519775ffa6c1a2,"Deoarece astăzi bate vântul tare, bunica urmează regula de a lua geaca groasă și de a lăsa umbrela acasă. Deoarece nu plouă, ea nu ia niciun alt obiect suplimentar.
+
+RĂSPUNS: A"
+pilot-G4-26B-A4B-I14-2-B,G4-26B-A4B,B,I14-2,A,C,gresit,romana,adf6b2e0e0c98462019da63ca5c9a3c54b7de72c0a217105db740492ec1d48e6,"Deoarece bate vântul tare, bunica ia geaca groasă și lasă umbrela acasă. Conform regulii sale, ea nu ia nimic în plus față de echipamentul necesar pentru condițiile actuale.
+
+RASPUNS: C"
+pilot-G4-26B-A4B-E14-1-C,G4-26B-A4B,C,E14-1,A,A,corect,engleza,e3b9454139b01050c0343d0cedaa1df1c2b6547053e995919e628ff8fa2cdfa4,"The text explicitly states that hand luggage must weigh at most 10 kilograms. Therefore, 10 kilograms is the maximum allowed weight.
+
+ANSWER: A"
+pilot-G4-26B-A4B-C14-1-B,G4-26B-A4B,B,C14-1,D,D,corect,romana,a1e4d1c652ebb66ae71d9eb04d18660dcad36c1053571f3d392703b152d29a58,"La fiecare udare se folosesc 28 de litri (7 ghivece × 4 litri), iar pentru cele 3 udări planificate se consumă în total 84 de litri (28 litri × 3 udări).
+
+RASPUNS: D"
+pilot-G4-26B-A4B-I13-1-B,G4-26B-A4B,B,I13-1,B,B,corect,romana,34ecf89f515d160add4f1eb9f15dee3146f0433f7a2e16345a35a7c42650512a,"Laura a obținut cel mai mare număr de voturi (13), dar s-a retras din cursie. Astfel, funcția îi revine celei de-al doilea clasate, adică Danielei, care are 11 voturi.
+
+RASPUNS: B"
+pilot-G4-26B-A4B-I13-1-A,G4-26B-A4B,A,I13-1,B,B,corect,romana,f756f15a3dc75869126795bb7598e12890eeef1010a77401a37647488c2d6e35,"Laura a obținut cele mai multe voturi (13), dar s-a retras din cursie. Prin urmare, funcția îi revine celui de-al doilea clasat, adică Danielei, care are 11 voturi.
+
+RĂSPUNS: B"
+pilot-G4-26B-A4B-C13-1-C,G4-26B-A4B,C,C13-1,C,C,corect,engleza,0a8d3557163117930477171e1761544096854fc1d226632d74dde46cc7d5048a,"To find the total, multiply the number of adults by 30 (3 × 30 = 90) and the number of children by 15 (3 × 15 = 45), then add them together. The sum of 90 and 45 is 135 lei.
+
+ANSWER: C"
+pilot-G4-26B-A4B-E14-2-B,G4-26B-A4B,B,E14-2,B,B,corect,romana,b34d351c220393aaaf9c44d2dd287ccd00ab387607c4c1fbceaee1c1c3121872,"Conform regulilor companiei, bagajul de mână are o limită maximă de greutate de 10 kilograme. Celelalte valori menționate se referă la dimensiuni sau la bagajul de cală.
+
+RASPUNS: B"
+pilot-G4-26B-A4B-C14-2-A,G4-26B-A4B,A,C14-2,D,D,corect,romana,6d1f79434815c6526d03b95757deec5a013eff21a9732c0724ccf23b64a65103,"La fiecare udare se folosesc 12 litri (6 ghivece × 2 litri), iar în total, pentru cele 5 udări, cantitatea este de 60 de litri (12 litri × 5 udări).
+
+RĂSPUNS: D"
