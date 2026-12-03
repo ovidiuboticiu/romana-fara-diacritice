@@ -241,7 +241,7 @@ Calculate pe materialul actual (`rezultate/repere_naive.md`), pe A, B și C sepa
 
 - calea fișierului încărcat (cu publisher-ul);
 - SHA-256 al fișierului GGUF;
-- șablonul de chat afișat de LM Studio (Prompt Template), cu o captură.
+- șablonul de chat implicit, citit din metadatele GGUF (`tokenizer.chat_template`) de `scripts/modele_gguf.py`, în locul unei capturi; scriptul nu vede o modificare făcută de mână în LM Studio (Prompt Template), iar autorul confirmă că setările modelelor au rămas implicite.
 
 **Setările LM Studio** sunt aceleași pentru toate modelele (L23), salvate ca setări per model:
 
@@ -550,7 +550,7 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 5. **Explicația cerută înaintea literei** e aceeași cerință în toate condițiile, dar efectul ei asupra performanței poate diferi între condiții (C04).
 6. **Fără prompt de sistem explicit,** dar cu șablonul de chat al fiecărui model, aplicat de LM Studio. La Ministral 3, șablonul adaugă singur un prompt de sistem implicit, în engleză, când cererea nu are unul (observat în pilot: ~700 de tokeni de prompt la Ministral, față de ~170 la celelalte modele). E același în toate condițiile, deci nu atinge A − B în interiorul modelului; e însă ceea ce primește oricine folosește Ministral în LM Studio fără prompt de sistem, iar la A − C cererea în română vine după un text de sistem în engleză.
 7. **Măsurile de limbă și de litere sunt aproximative** și nu intră în verdicte.
-8. **Un singur laptop, un singur runtime, o singură cuantizare.** Timpii sunt specifici laptopului autorului.
+8. **Un singur laptop, un singur runtime, o singură cuantizare.** Timpii sunt specifici laptopului autorului. După ieșirea lui Gemma 4 26B-A4B, cel mai mare model are 12B parametri: rezultatul privește modelele mici.
 9. **Șabloanele și verificarea lor** au fost scrise cu asistență AI și verificate de doi auditori. O eroare de conținut rămasă poate afecta condițiile diferit, dacă interacționează cu limba, cu oracolul sau cu variantele (C12).
 10. **Scurtăturile de poziție reziduale:** la 7 șabloane, o strategie de poziție atinge ~45–57% (secțiunea 3.6).
 11. **Media comună privește setul fix de modele** și poate ascunde efecte opuse între modele; de aceea, efectele pe model se raportează lângă medie.
@@ -613,13 +613,13 @@ Nu e planificată. O replicare s-ar face doar dacă e decisă dinainte, cu mater
 | Decizie | Valoare |
 |---|---|
 | ID-urile modelelor (din `/v1/models`) | Cele 7 din 4.1, confirmate în pilot la fiecare apel (model, runtime 2.84.0, Q4_K_M) |
-| Calea, publisher-ul și SHA-256 ale fiecărui fișier GGUF | |
-| Șablonul de chat al fiecărui model (captură) | |
+| Calea, publisher-ul și SHA-256 ale fiecărui fișier GGUF | În `rezultate/modele_gguf.json` (`python scripts/modele_gguf.py`) |
+| Șablonul de chat al fiecărui model | Citit din GGUF, în `rezultate/sabloane_chat/<model>.jinja`, cu SHA-256 în `modele_gguf.json` (decizia autorului: script în locul capturilor) |
 | Limita finală de tokeni | **600**: cel mai lung răspuns din pilot a avut 300 de tokeni (Q3.5-4B, C14-2-A, tăiat la limită), deci 2 × 300 |
 | Concluzia repetabilității și numărul de rulări pe sarcină | **„o rulare”**: 84/84 poziții valide și potrivite cu pilotul; textul diferă la 39 de poziții, litera la 1 (M3-3B, I13-1-A: B în P și r1, D în r2), sub pragul de 2. Qwen3.5 dă același text la toate cele 24 de poziții; la Gemma 4 textele diferă des, dar litera nu. Seed-ul fix nu garantează textul identic pe acest laptop |
 | Gemma 4 26B-A4B: memorie, disc (observat), viteză → rămâne / iese | Memorie 99% (> 92%); disc 0–1%, fără activitate intensă (capturile autorului din Task Manager); viteză 11,4 tokeni/s. **Iese** după regula din 7.4 (ajunge un criteriu): `EXCLUSE_PRINCIPAL = ("G4-26B-A4B",)`, planul principal are 6 blocuri și 3888 de rulări. Simularea din secțiunea 5 a presupus 7 modele; cu 6, la aceleași presupuneri, intervalul e cu aproximativ √(7/6) ≈ 8% mai lat |
-| Ministral 3 14B: intră / nu intră | |
-| Numărul de instanțe pe șablon (6, dacă nu se decide altfel) | |
+| Ministral 3 14B: intră / nu intră | **Nu intră** (decizia autorului, 3 decembrie 2026): ar cere faze de calificare proprii, deci o a doua corectură (L01), și ~4–5 h în plus; E1 rămâne o întrebare despre modele mici, fără model peste 12B, iar asta se declară ca limită |
+| Numărul de instanțe pe șablon (6, dacă nu se decide altfel) | 6 (planul principal: 216 sarcini) |
 | Materialul B citit de autor (secțiunea 3.1): observații | |
 | Corectura unică: ce s-a schimbat; mini-pilot da/nu | (1) `lms runtime ls`: potrivire pe elementul `nume@versiune` și bifa ✓ de pe același rând (formatul real din pilot; vechea potrivire ar fi oprit rularea principală); (2) măsurile de limbă și de litere (Q24, Q25): se taie doar marcajul, nu tot rândul, când „RĂSPUNS:” stă pe același rând cu explicația; scorarea nu se schimbă; (3) limita de tokeni 600; (4) Gemma 4 26B-A4B scos din planul principal. **Fără mini-pilot:** niciun text văzut de model nu s-a schimbat (7.5) |
 | Promptul de sistem implicit al Ministral 3 | Păstrat și declarat ca limită (11.6) |

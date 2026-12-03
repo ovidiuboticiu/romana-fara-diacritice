@@ -82,6 +82,12 @@ Rularea principală se face pe etape: fiecare comandă `--un-model` termină un 
 
 La fiecare sesiune, programul întreabă setările LM Studio (Enter = valoarea din protocol). Runtime-ul nu se declară: programul îl citește singur. Atenție la QuickEdit din PowerShell: un clic în fereastră pune rularea pe pauză până apeși o tastă.
 
+Înainte de înghețare, căile, SHA-256 și șabloanele de chat ale fișierelor GGUF (câteva minute; dacă modelele nu sunt în `~\.lmstudio\models`, dă calea din LM Studio, My Models, cu `--dosar`):
+
+```powershell
+python scripts\modele_gguf.py
+```
+
 Scripturile care pregătesc materialul (deja rulate; rezultatele lor sunt în repo):
 
 ```powershell
