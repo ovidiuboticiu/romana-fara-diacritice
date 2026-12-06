@@ -1,8 +1,8 @@
 """Perechile discordante A-B pentru citirea greselilor (analiza exploratorie, raport/plan_citire_greseli.md).
 
-python scripts/citire_greseli.py
+python exploratoriu/citire_greseli.py
 
-Scris dupa analiza; nu intra in verdict. Citeste doar rularile valide din rularea principala si scrie
+Scris dupa analiza, in afara manifestului inghetat (scripts/SHA256SUMS); nu intra in verdict. Citeste doar rularile valide din rularea principala si scrie
 rezultate/principal/citire_greseli.csv: cate un rand pe pereche discordanta (aceeasi sarcina, corecta intr-o
 conditie, gresita sau fara format in cealalta), cu ambele raspunsuri si mesajul din conditia gresita.
 Coloanele categorie_claude, motiv_claude si categorie_autor se completeaza la citire.
@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import comun as C  # noqa: E402
 
