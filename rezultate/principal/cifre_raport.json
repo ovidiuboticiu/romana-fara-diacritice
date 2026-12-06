@@ -1,0 +1,168 @@
+{
+ "rulari_planificate": 3888,
+ "linii_jurnal": 3889,
+ "stari": {
+  "VALIDA": 3888,
+  "INVALIDA": 1
+ },
+ "invalide": [
+  {
+   "id": "principal-G4-12B-E06-4-A",
+   "ora_utc": "2026-12-06T10:15:30+00:00",
+   "cauza": "{\"error\":\"Engine protocol predict stream timed out after 600000ms without receiving data.\"}"
+  }
+ ],
+ "cauze_invalide": {
+  "{\"error\":\"Engine protocol predict stream timed out after 600000ms without receiving data.\"}": 1
+ },
+ "valide_unice": 3888,
+ "sesiuni_principale": [
+  {
+   "sesiune": "S20261203_183713_896010",
+   "pornire_utc": "2026-12-03T18:37:35+00:00",
+   "inchidere_utc": "2026-12-03T19:46:18+00:00",
+   "oprire": "un model incheiat (--un-model): M3-3B; urmeaza: Q3.5-4B, G4-E4B, M3-8B, Q3.5-9B, G4-12B",
+   "integritate_ok": true
+  },
+  {
+   "sesiune": "S20261203_194939_011333",
+   "pornire_utc": "2026-12-03T19:50:04+00:00",
+   "inchidere_utc": "2026-12-03T21:17:43+00:00",
+   "oprire": "un model incheiat (--un-model): Q3.5-4B; urmeaza: G4-E4B, M3-8B, Q3.5-9B, G4-12B",
+   "integritate_ok": true
+  },
+  {
+   "sesiune": "S20261205_172259_237178",
+   "pornire_utc": "2026-12-05T17:25:15+00:00",
+   "inchidere_utc": "2026-12-05T18:48:19+00:00",
+   "oprire": "un model incheiat (--un-model): G4-E4B; urmeaza: M3-8B, Q3.5-9B, G4-12B",
+   "integritate_ok": true
+  },
+  {
+   "sesiune": "S20261205_194118_979492",
+   "pornire_utc": "2026-12-05T19:42:25+00:00",
+   "inchidere_utc": "2026-12-05T22:04:57+00:00",
+   "oprire": "un model incheiat (--un-model): M3-8B; urmeaza: Q3.5-9B, G4-12B",
+   "integritate_ok": true
+  },
+  {
+   "sesiune": "S20261206_031243_547250",
+   "pornire_utc": "2026-12-06T03:13:45+00:00",
+   "inchidere_utc": "2026-12-06T05:41:30+00:00",
+   "oprire": "un model incheiat (--un-model): Q3.5-9B; urmeaza: G4-12B",
+   "integritate_ok": true
+  },
+  {
+   "sesiune": "S20261206_083806_408060",
+   "pornire_utc": "2026-12-06T08:38:36+00:00",
+   "inchidere_utc": "2026-12-06T13:04:07+00:00",
+   "oprire": "un model incheiat (--un-model): G4-12B; urmeaza: niciunul",
+   "integritate_ok": true
+  }
+ ],
+ "pe_model": {
+  "M3-3B": {
+   "prima_utc": "2026-12-03T18:37:49+00:00",
+   "ultima_utc": "2026-12-03T19:46:12+00:00",
+   "ore_ceas": 1.14,
+   "ore_suma_apeluri": 1.14,
+   "durata_medie_s": 6.3,
+   "memorie_max_pct": 45,
+   "runtime": [
+    "2.84.0"
+   ],
+   "oprite_la_limita": 2,
+   "tokeni_max": 600
+  },
+  "Q3.5-4B": {
+   "prima_utc": "2026-12-03T19:50:11+00:00",
+   "ultima_utc": "2026-12-03T21:17:36+00:00",
+   "ore_ceas": 1.46,
+   "ore_suma_apeluri": 1.46,
+   "durata_medie_s": 8.1,
+   "memorie_max_pct": 59,
+   "runtime": [
+    "2.84.0"
+   ],
+   "oprite_la_limita": 0,
+   "tokeni_max": 481
+  },
+  "G4-E4B": {
+   "prima_utc": "2026-12-05T17:25:28+00:00",
+   "ultima_utc": "2026-12-05T18:48:08+00:00",
+   "ore_ceas": 1.38,
+   "ore_suma_apeluri": 1.38,
+   "durata_medie_s": 7.7,
+   "memorie_max_pct": 76,
+   "runtime": [
+    "2.84.0"
+   ],
+   "oprite_la_limita": 0,
+   "tokeni_max": 261
+  },
+  "M3-8B": {
+   "prima_utc": "2026-12-05T19:42:55+00:00",
+   "ultima_utc": "2026-12-05T22:04:45+00:00",
+   "ore_ceas": 2.36,
+   "ore_suma_apeluri": 2.37,
+   "durata_medie_s": 13.1,
+   "memorie_max_pct": 58,
+   "runtime": [
+    "2.84.0"
+   ],
+   "oprite_la_limita": 3,
+   "tokeni_max": 600
+  },
+  "Q3.5-9B": {
+   "prima_utc": "2026-12-06T03:14:02+00:00",
+   "ultima_utc": "2026-12-06T05:41:22+00:00",
+   "ore_ceas": 2.46,
+   "ore_suma_apeluri": 2.46,
+   "durata_medie_s": 13.6,
+   "memorie_max_pct": 87,
+   "runtime": [
+    "2.84.0"
+   ],
+   "oprite_la_limita": 2,
+   "tokeni_max": 600
+  },
+  "G4-12B": {
+   "prima_utc": "2026-12-06T08:38:56+00:00",
+   "ultima_utc": "2026-12-06T13:03:52+00:00",
+   "ore_ceas": 4.42,
+   "ore_suma_apeluri": 3.67,
+   "durata_medie_s": 20.4,
+   "memorie_max_pct": 90,
+   "runtime": [
+    "2.84.0"
+   ],
+   "oprite_la_limita": 0,
+   "tokeni_max": 515
+  }
+ },
+ "pe_conditie": {
+  "A": {
+   "n": 1296,
+   "acuratete_pct": 92.05,
+   "tokeni_prompt_medie": 350.1,
+   "tokeni_raspuns_medie": 65.3,
+   "durata_medie_s": 12.56
+  },
+  "B": {
+   "n": 1296,
+   "acuratete_pct": 91.28,
+   "tokeni_prompt_medie": 342.7,
+   "tokeni_raspuns_medie": 65.8,
+   "durata_medie_s": 12.34
+  },
+  "C": {
+   "n": 1296,
+   "acuratete_pct": 94.68,
+   "tokeni_prompt_medie": 310.1,
+   "tokeni_raspuns_medie": 50.2,
+   "durata_medie_s": 9.74
+  }
+ },
+ "ore_suma_apeluri_total": 12.48,
+ "ore_ceas_total": 13.22
+}

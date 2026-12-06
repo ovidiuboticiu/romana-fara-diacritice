@@ -1,6 +1,6 @@
 # Planul citirii greșelilor (analiză exploratorie)
 
-**Scris după înghețare (tag `v1.0-inghetat`) și înainte de prima rulare principală, 3 decembrie 2026.** Nu face parte din protocolul înghețat și nu schimbă verdictul. Rezultatele lui se raportează separat, ca analiză exploratorie. Data commitului arată că planul a fost fixat înainte de citire.
+**Scris după înghețare (tag `v1.0-inghetat`), 3 decembrie 2026.** *Corectură (6 decembrie 2026): planul a fost fixat la 20:48 (ora României), la aproximativ 11 minute după pornirea rulării principale (20:37), nu înainte de ea; în acel moment nu fusese citit niciun rezultat.* Nu face parte din protocolul înghețat și nu schimbă verdictul. Rezultatele lui se raportează separat, ca analiză exploratorie. Data commitului arată că planul a fost fixat înainte de citirea oricărui rezultat.
 
 ## Întrebarea
 
