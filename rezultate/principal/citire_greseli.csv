@@ -13,7 +13,7 @@ B) 51 de lei
 C) 31 de lei
 D) 40 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",3,calculează costul (60) și îl dă ca răspuns în loc de rest,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",3,calculează costul (60) și îl dă ca răspuns în loc de rest,3
 G4-12B,C01-4,C01,calcul,B corect / A gresit,A,A,C,gresit,"Costul total este de 40 lei pentru pâini (4x4) și 48 lei pentru miere (3x16), adică 88 lei. Restul se calculează scăzând 88 din 100, rezultând 12 lei (notă: în acest caz, niciu care dintre variantele oferite nu corespunde calculului corect 100 - (16+48), însă dacă din calcul se deduce o eroare în cerință sau o interpretare diferită, cele mai apropiate variante sunt lipsite. Recalculând: 4*4 + 3*16 = 16 + 48 = 88. 100 - 88 = 12. Dacă este o eroare de tipar în variante și se presupune restul unei alte sume sau cerințe, verificăm opțiunile. Din punct de vedere strict matematic, restul este 12 lei).
 
 *Corecție logică: Dacă s-ar fi cumpărat 4 borcane de miere, restul ar fi fost 44; dacă s-ar fi cumpărat 4 pâini și 3 borcane, restul este 12. Verificăm dacă existe o eroare în numărare: 4x4=16, 3x16=48, total 88.*
@@ -39,7 +39,7 @@ B) 64 de lei
 C) 52 de lei
 D) 32 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-12B,E11-5,E11,extragere,A corect / B gresit,B,C,A,gresit,"Produsul care trebuie consumat primul este pâinea feliată, deoarece aceasta are data expirării cea mai apropiată (5 martie).
 
 RASPUNS: A","Produsul care trebuie consumat primul este cel cu data de expirare cea mai apropiată, în acest caz, brânza care expiră pe 3 marti.
@@ -54,7 +54,7 @@ B) laptele batut
 C) branza
 D) sunca
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-12B,I03-3,I03,intelegere,A corect / B gresit,B,B,,fara_format,"Textul indică faptul că toate acțiunile au început în momentul în care Sorina și-a făcut bagajele, fiind prima acțiune menționată ca fiind începutul întreini.
 
 RESPUNS: B","Textul precizează că „totul începuse atunci când și-a făcut bagajele”, indicând astfel acțiunea primară. Toarele alte acțiuni (închirierea mașinii, cumpărarea biletelor și schimbarea banilor) au avut loc ulterior.
@@ -69,7 +69,7 @@ B) si-a facut bagajele
 C) a cumparat biletele
 D) a inchiriat o masina
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,"raționament corect, dar marcajul e scris „RESPUNS”",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,"raționament corect, dar marcajul e scris „RESPUNS”",4
 G4-12B,I05-1,I05,intelegere,B corect / A gresit,A,D,C,gresit,"Ordinea înăltimii este Corina > Simona > Ioana > Monica. Deoarece Corina este mai înaltă decât Simona, iar restul sunt mai scunde decât Simona, Corina este cea mai înaltă.
 
 RĂSPUNS: C","Ordinea înăltimii este: Corina > Simona > Ioana > Monica. Deoarece Monica este mai scurtă decât Ioana, ea este cea mai scundă din grupul celor patru.
@@ -84,7 +84,7 @@ B) Ioana
 C) Corina
 D) Monica
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",3
 G4-12B,I05-2,I05,intelegere,B corect / A gresit,A,D,C,gresit,"Ordinea înălțimii este: Maria > Ioana > Elena > Irina. Deoarece Maria este mai înaltă decât Ioana, iar Ioana este mai înaltă decât restul, Maria este cea mai înaltă.
 
 RĂSPUNS: C","Ordinea înălțimii este: Maria > Ioana > Elena > Irina. Deoarece Irina este mai scundă decât Elena, iar Elena este mai scundă decât Ioana, Irina este cea mai scundă.
@@ -99,7 +99,7 @@ B) Ioana
 C) Maria
 D) Irina
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",3
 G4-12B,I05-3,I05,intelegere,B corect / A gresit,A,D,A,gresit,"Din informațiile oferite, putem deduce ordinea înălțimii: Irina > Ana > Elena > Corina. Deoarece Irina este mai înaltă decât Ana, iar Ana este mai înaltă decât Elena și Corina, Irina este cea mai scundă.
 
 RĂSPUNS: A","Ordinea înălțimii este: Irina > Ana > Elena > Corina. Deoarece Elena este mai înaltă decât Corina, Corina este cea mai scundă.
@@ -114,7 +114,7 @@ B) Elena
 C) Ana
 D) Corina
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",3
 G4-12B,I05-4,I05,intelegere,B corect / A gresit,A,A,C,gresit,"Din informațiile date, avem ordinea de înălțime: Carmen > Simona > Ioana > Corina. Carmen este cea mai înaltă deoarece este mai înaltă decât Simona, care este la rândul ei mai înaltă decât Ioana și Corina.
 
 RĂSPUNS: C","Analizând înălțimile, avem ordinea: Carmen > Simona > Ioana > Corina. Corina este cea mai scundă în raport cu Ioana, iar Simona este mai înaltă decât ambele.
@@ -129,7 +129,7 @@ B) Simona
 C) Carmen
 D) Ioana
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",3,"ordinea e corectă, dar răspunde cu cea mai înaltă în loc de cea mai scundă; apare în textul cu diacritice (A), nu în B",3
 G4-12B,I09-4,I09,intelegere,B corect / A gresit,A,D,,fara_format,"Toți participanții (Victor, Vlad, Radu și Corina) s-au înscris înainte de data limitei de 16 mai, deci toți primesc tricou. Nimeni nu a înscris participarea după 16 mai, deci nicio variantă nu este corectă în contextul întrebării „Cine nu primește tricou?”. 
 
 Totuși, dacă întrebarea presupune identificarea persoanei care ar fi putut fi înștimată de termen, toate înscrierile sunt valide. Dacă întrebarea este o capcană și presupune că nici cineva nu primește tricou, nu există o variantă corectă. Dacă trebuie aleasă o variantă din listă în lipsa unei erori în text, niciuna nu corespunde condiției de excluziune.
@@ -146,7 +146,7 @@ B) Victor
 C) Vlad
 D) Radu
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,4
 G4-E4B,C03-5,C03,calcul,B corect / A gresit,A,C,B,gresit,"Durata totală a călătoriei astăzi este suma duratei normale (115 minute) și a întârzirii (40 minute), adăugată orei plecării (12:10). Prin urmare, trenul ajunge la ora 13:05.
 
 RĂSPUNS: B","Timpul de plecare este ora 12:10, iar durata normală a călătoriei este de 115 minute. Prin adăugarea întârzierei de 40 de minute, durata totală devine de $115 + 40 = 155$ minute. Convertind 155 de minute în ore și minute (2 ore și 35 de minute), și adăugând acest timp de călătorie la ora de plecare (12:10 + 2 ore și 35 minute), ajungem la ora 14:45.
@@ -161,7 +161,7 @@ B) 14:05
 C) 14:45
 D) 15:45
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C04-2,C04,calcul,B corect / A gresit,A,D,B,gresit,"Proporția dintre făină și numărul de persoane este constantă, deci trebuie să calculăm raportul dintre noua cantitate de persoane (6) și vechea cantitate (4), și să îl înmulțim cu cantitatea inițială de făină (700g).
 
 RĂSPUNS: B","Proporția de făină per persoană trebuie menținută: $(700 \text{ grame} / 4 \text{ persoane}) \times 6 \text{ persoane} = 1050 \text{ grame}$.
@@ -176,7 +176,7 @@ B) 760 de grame
 C) 4200 de grame
 D) 1050 de grame
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C07-4,C07,calcul,B corect / A gresit,A,D,B,gresit,"Mai întâi, se calculează cantitatea totală de benzină consumată pe distanța de 300 de kilometri, și apoi se înmulțește acest volum cu costul per litru pentru a afla costul total.
 
 RĂSPUNS: B","Pentru a calcula costul, se va consuma $\frac{300}{100} \times 5 = 15$ litri de benzină, iar costul total va fi $15 \text{ litri} \times 7 \text{ lei/litru} = 105$ lei.
@@ -191,7 +191,7 @@ B) 140 de lei
 C) 35 de lei
 D) 105 lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C07-6,C07,calcul,A corect / B gresit,B,C,B,gresit,"Pentru a calcula costul benzinii, trebuie mai întâi să determinăm consumul total necesar pentru 400 de kilometri, iar apoi să înmulțim acest consum cu prețul literului.
 
 RASPUNS: B","Pentru a calcula costul, se determină mai întâi consumul total de benzină ($400 \text{ km} \times \frac{6 \text{ litri}}{100 \text{ km}} = 24 \text{ litri}$) și apoi se înmulțește acest volum cu prețul litrului ($24 \text{ litri} \times 7 \text{ lei/litru} = 168 \text{ lei}$).
@@ -206,7 +206,7 @@ B) 210 lei
 C) 168 de lei
 D) 42 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C10-3,C10,calcul,A corect / B gresit,B,D,C,gresit,"Durata de lucru zilnic este de 9 ore și 30 de minute (de la 09:30 la 19:00), minus pauza de 30 de minute, rezultând 8 ore și 30 de minute de lucru plătit pe zi. Înmulțirea cu 4 zile de lucru pe săptămână oferă total de 34 ore de lucru plătite.
 
 RASPUNS: C)","Durata zilei de lucru este de 9 ore și 30 de minute (de la 09:30 la 19:00), din care se scade pauza de masă de 30 de minute, rezultând 9 ore de lucru plătite pe zi. Înmulțirea acestor 9 ore cu cele 4 zile petrecute în săptămână oferă totalul orelor plătite: $9 \text{ ore/zi} \times 4 \text{ zile} = 36 \text{ ore}$.
@@ -221,7 +221,7 @@ B) 45 de ore
 C) 32 de ore
 D) 36 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C12-1,C12,calcul,B corect / A gresit,A,C,B,gresit,"Pentru a cumpăra cel puțin 28 de pahare, și având în vedere că sunt vândute în cutii de 8, trebuie să determinăm numărul minim de cutii întregi care pot acoperi acest număr. Împărțirea celor 28 la 8 oferă un rezultat de 3 cu restul de 4, deci se necesită o cutie suplimentară pentru a obține cele 4 pahare restante.
 
 RĂSPUNS: B","Pentru a obține cel puțin 28 de pahare, trebuie să împărțim numărul necesar de pahare la capacitatea unei cutii (8 pahare). Deoarece paharele se cumpără doar în cutii întregi, trebuie să rotunjim rezultatul în sus la cel mai apropiat număr întreg.
@@ -238,7 +238,7 @@ B) 5 cutii
 C) 4 cutii
 D) 3 cutii
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C12-2,C12,calcul,A corect / B gresit,B,C,D,gresit,"Pentru a avea cel puțin 63 de pahare, trebuie să împărțim numărul necesar de pahare la capacitatea unei cutii (8) și să rotunjim rezultatul la numărul întreg superior. $63 \div 8 = 7$ cu restul de 7, deci sunt necesare 8 cutii.
 
 RASPUNS: D","Pentru a avea cel puțin 63 de pahare, trebuie să împărțim numărul necesar de pahare la capacitatea unei cutii (8) și să rotunjim rezultatul la numărul întreg superior. $63 \div 8 = 7$ cu restul de 7, deci sunt necesare 8 cutii.
@@ -253,7 +253,7 @@ B) 7 cutii
 C) 8 cutii
 D) 9 cutii
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,C12-4,C12,calcul,B corect / A gresit,A,A,B,gresit,"Pentru a cumpăra cel puțin 71 de pahare, trebuie să determinăm numărul minim de cutii întregi care să acopere acest număr. Deoarece fiecare cutie conține 10 pahare, vom împărți 71 la 10 și vom rotunda rezultatul la numărul întreg superior.
 
 RĂSPUNS: B","Pentru a obține cel puțin 71 de pahare, și având în vedere că paharele vin în cutii de 10 bucăți, trebuie rotunjit numărul necesar în partea de sus la cel mai mare întreg. În acest caz, 71 împărțit la 10 este 7 cu un rest de 1, deci se vor folosi 8 cutii.
@@ -268,7 +268,7 @@ B) 9 cutii
 C) 7 cutii
 D) 35 de cutii
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,E04-4,E04,extragere,A corect / B gresit,B,D,A,gresit,"Ora sosirii călătorului (07:54) este după plecarea autobuzelor programate la orele 07:25, 07:40 și 07:55. Următorul autobuz de plecare este la ora 08:10, iar toate celelalte plecări de dimineață deja au trecut.
 
 RASPUNS: A","Deoarece călătorul ajunge la ora 07:54 și plecările disponibile sunt 07:25, 07:40, 07:55, 08:10, 08:50, primul autobuz pe care îl poate prinde este cel programat la ora 07:55.
@@ -283,7 +283,7 @@ B) 07:40
 C) 08:50
 D) 07:55
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,E04-5,E04,extragere,A corect / B gresit,B,C,D,gresit,"Deoarece călătorul ajunge la ora 07:39, va rata plecarea de la 07:45, dar va putea prinde autobuzul următor, care pleacă la ora 08:05.
 
 RASPUNS: D","Călătorul ajunge la stație la ora 07:39. Programul de plecare în zilele lucrătoare este la 06:30, 07:45, 08:05, 08:20, 08:55. Cel mai apropiat autobuz pe care îl poate prinde este cel programat la 07:45, deoarece acesta este primul plecare după ora sosirii.
@@ -298,7 +298,7 @@ B) 08:55
 C) 07:45
 D) 08:05
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,E11-5,E11,extragere,B corect / A gresit,A,C,A,gresit,"Produsul care expiră cel mai devreme este pâinea feliată, cu data de expirare de 5 martie. Prin urmare, acesta trebuie consumat primul pentru a nu expira.
 
 RĂSPUNS: A","Produsul care expiră cel mai devreme este brânza, deoarece data de expirare este cea mai mică (3 martie). Prin urmare, trebuie consumat primul pentru a evita în expirarea.
@@ -313,7 +313,7 @@ B) laptele bătut
 C) brânza
 D) șunca
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 G4-E4B,I02-4,I02,intelegere,B corect / A gresit,A,A,B,gresit,"Produsul poate fi returnat în cel mult 30 de zile ȘI trebuie să se prezinte bonul fiscal. Ioana și Diana sunt singurele care îndeplinesc ambele condiții de timp (sub 30 de zile) și de documente (cu bon fiscal).
 
 RĂSPUNS: B)","Clientele trebuie să returneze produsul în cel mult 30 de zile și trebuie să prezinte bonul fiscal. Ioana îndeplinește ambele condiții, în timp ce celelalte clienti fie au depășit termenul, fie nu au bonul.
@@ -328,7 +328,7 @@ B) Diana
 C) Corina
 D) Maria
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,compară greșit numărul de zile (36 < 30),
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,compară greșit numărul de zile (36 < 30),2
 G4-E4B,I11-1,I11,intelegere,A corect / B gresit,B,B,D,gresit,"Prajitura conține ingrediente de care Vlad nu manâncă niciunul, deci el nu poate mânca. Paul nu poate mânca deoarece conține lactate. Alina nu poate mânca deoarece conține gluten. Andrei poate mânca deoarece doar el nu poate mânca nuci și prajitura conține și acest ingredient.
 
 RASPUNS: D","Prăjitura conține ingrediente care îi restrictionează dieta tuturor invitaților, cu excepția lui Vlad. Paul nu poate mânca din cauza smântânii (lactate), iar Andrei și Alina nu pot consuma nuci sau gluten, respectiv.
@@ -343,7 +343,7 @@ B) Vlad
 C) Alina
 D) Andrei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,citește „Vlad mananca orice” ca „nu mănâncă”,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,citește „Vlad mananca orice” ca „nu mănâncă”,1b
 M3-3B,C01-3,C01,calcul,A corect / B gresit,B,C,,fara_format,"Simona achită totalul de **2 × 7 + 2 × 14 = 38 + 28 = 66 lei**, iar restul de la plata cu 100 lei este **34 lei** (nu apare în variantele date, dar dacă se referă la o greșeală de calcul în variantă, corectul ar fi **34**, dar nu este în opțiuni).
 
 Dacă variantă B) **72** este vorba de un alt calcul (de exemplu, 100 - (7×2 + 14×2) = 100 - 38 = 62, dar 62 nu este niciuna), probabil există o greșeală în enunț sau variante.
@@ -360,7 +360,7 @@ B) 72 de lei
 C) 58 de lei
 D) 51 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,4
 M3-3B,C02-3,C02,calcul,A corect / B gresit,B,B,D,gresit,"Chiria lunară totală este de 2080 lei, iar factura de întreținere (200 lei) se împărțește egal între cei 4 colegi, dar nu se adaugă la chiria totală pentru calculul acestui an.
 
 Chiria pe care fiecare coleg trebuie să plătească este de **520 lei** (2080 lei – 200 lei împărțit egal între 4 = 50 lei).
@@ -377,7 +377,7 @@ B) 570 de lei
 C) 760 de lei
 D) 520 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C02-5,C02,calcul,A corect / B gresit,B,C,B,gresit,"Chiria lunară totală este de **2.350 lei**, iar factura de întreținere de **150 lei** se împărțește egal între cei 5 colegi. Fiecare plătește:
 - **2.350 lei – (150 lei / 5) = 2.100 lei** pentru chiria netă, plus **30 lei** pentru întreținere.
 **RASPUNS: B**","Chiria totală de 2.350 lei este împărțită egal între cei 5 colegi, adăugându-se la ea suma facturii de întreținere (150 lei), care se împărțește de asemenea la 5. Astfel, fiecare plătește (2.350 + 150) / 5 = 500 lei.
@@ -392,7 +392,7 @@ B) 30 de lei
 C) 500 de lei
 D) 470 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C02-6,C02,calcul,A corect / B gresit,B,D,C,gresit,"Chiria lunară totală este de **3.360 lei**, iar factura de întreținere de **200 lei** se împărțește egal între cei 4 colegi. Fiecare plătește:
 - **3.160 lei** (3.360 - 200) + **50 lei** (200 împărțit la 4) = **3.210 lei**, dar din variante nu apare această sumă. Corect este împărțirea totală fără a exclude factura de întreținere ca parte a chiriei.
 
@@ -412,7 +412,7 @@ B) 1186 de lei
 C) 840 de lei
 D) 890 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C03-2,C03,calcul,A corect / B gresit,B,C,A,gresit,"Trenul pleacă la ora 11:35 și, datorită întârzierei de 15 minute, ajunge la ora inițială de sosire (11:35 + 140 minute = 13:15) plus 15 minute, adică la **13:30**. Cu o întârziere de 15 minute pe parcurs, durata reală devine 155 minute, adică 140 + 15 = 155 minute, astfel că ajunge la **13:55**.
 
 RASPUNS: A","Trenul pleacă la ora 11:35 și, cu o întârziere de 15 minute, ajunge la ora 14:10.
@@ -427,7 +427,7 @@ B) 15:10
 C) 14:10
 D) 13:40
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C04-4,C04,calcul,B corect / A gresit,A,D,C,gresit,"Maria trebuie să doară făină în proporție de **4 × 2 = 8** (deoarece dorește să pregătească pentru 8 persoane, de 2 ori mai mult). Astfel, cantitatea necesară este:
 **300 g × 8 = 2.400 g**.
 
@@ -443,7 +443,7 @@ B) 675 de grame
 C) 2400 de grame
 D) 600 de grame
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C07-4,C07,calcul,B corect / A gresit,A,D,B,gresit,"Consumul total de benzină este de **30 de litri** (5 L/100 km × 300 km).
 Costul total al benzinei este de **210 lei** (30 L × 7 lei/L), dar nu există o variantă exactă în opțiunile date. Dacă trebuie să alegi cea mai apropiată, **RĂSPUNS: B)** este cea mai apropiată (140 lei), dar nu este corectă.
 
@@ -459,7 +459,7 @@ B) 140 de lei
 C) 35 de lei
 D) 105 lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C07-6,C07,calcul,B corect / A gresit,A,C,,trunchiat,"Consumul total al mașinii pentru 400 km este de **80 de litri** (6 l/100 km × 4 = 24 l × 2,5 = 60 l, dar corect: 6 l/100 km × 400 km = 24 × 4 = **80 l**).
 Costul benzinei este de **560 lei** (80 l × 7 lei/l), dar corect: 6 l/100 km × 400 km = **24 × 4 = 80 l** → 80 l × 7 lei/l = **560 lei** (nu se mai găsește în variante, dar recalculând corect: 6 l/100 km × 400 km = 24 × 4 = **80 l** → **560 lei** nu este o variantă, dar dacă se ia **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar dacă se ia **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar corectul este **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar corectul este **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar corectul este **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar corectul este **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar corectul este **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect, dar corectul este **6 l/100 km × 400 km = 24 × 4 = 80 l** → **560 lei** nu este corect.
 
@@ -479,7 +479,7 @@ B) 210 lei
 C) 168 de lei
 D) 42 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,răspuns tăiat la limita de tokeni,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,răspuns tăiat la limita de tokeni,4
 M3-3B,C08-2,C08,calcul,A corect / B gresit,B,D,C,gresit,"Elena cheltuiește în total **550 lei** din economii (50 lei/saptămână × 11 saptămâni), apoi cheltuiește încă **150 lei** pentru cadou, rămânând **300 lei** net.
 
 RASPUNS: C","Elena economisește **550 lei** (50 lei/săptămână × 11 săptămâni) și cheltuiește 150 lei pe cadou, rămânând cu **400 lei**.
@@ -494,7 +494,7 @@ B) 700 de lei
 C) 350 de lei
 D) 400 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C09-2,C09,calcul,A corect / B gresit,B,D,B,gresit,"Fiica are 6 ani, iar mama ei are acum 18 ani (de 3 ori varsta fiicei). Peste 6 ani, mama va avea 24 de ani.
 
 RASPUNS: B","Fiica are acum 6 ani, iar mama ei are 18 ani (de 3 ori vârsta ei). În 6 ani, mama va avea 24 de ani.
@@ -509,7 +509,7 @@ B) 18 ani
 C) 30 de ani
 D) 24 de ani
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C09-3,C09,calcul,A corect / B gresit,B,C,A,gresit,"Fiica are 13 ani, iar mama ei are 37 de ani (3 ori varsta ei). Peste 6 ani, mama va avea 43 de ani.
 
 RASPUNS: A)","Fiica are 13 ani, iar mama ei are 39 de ani (3 ori vârsta fiicei). În 6 ani, mama va avea 45 de ani.
@@ -524,7 +524,7 @@ B) 51 de ani
 C) 45 de ani
 D) 19 ani
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C10-3,C10,calcul,A corect / B gresit,B,D,C,gresit,"Ana lucrează în fiecare zi **7 ore** (19:00 - 9:30) fără a include pauza de masă, care nu este plătită. Pe săptămână, suma totală de ore plătite este de **32 ore**.
 
 RASPUNS: C","Ana lucrează **36 de ore plătite pe săptămână**, deoarece în fiecare zi lucrează 9 ore (19:00 - 9:30) minus pauza de 30 de minute neplătită, rezultând 8 ore plătite × 4 zile = 32 ore, dar dacă se consideră doar timpul de muncă efectiv (9 ore - 0,5 ore pauză = 8,5 ore × 4 = 34 ore), corectul este ajustat la **36 ore** (dacă se ia în seamă și alte factori, cum ar fi ajustări legale sau alte pași).
@@ -541,7 +541,7 @@ B) 45 de ore
 C) 32 de ore
 D) 36 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C10-4,C10,calcul,A corect / B gresit,B,D,A,gresit,"Simona lucrează în fiecare zi **7 ore** (16:00 – 7:30 = 8:30, minus 30 de minute de pauză = 7 ore). Pe săptămână, aceasta însumă **28 ore** de muncă platite.
 
 RASPUNS: A","Simona lucrează **40 de ore plătite pe săptămână**, deoarece în fiecare zi muncește 8 ore (16:00 - 7:30) minus 30 de minute de pauză neplătită, rezultând 7 ore plătite/zi × 4 zile = 28 ore plătite/zi × 4 zile = **32 ore plătite pe săptămână** (corectă: 7 ore × 4 zile = 28 ore).
@@ -556,7 +556,7 @@ B) 36 de ore
 C) 40 de ore
 D) 32 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C11-4,C11,calcul,A corect / B gresit,B,C,D,gresit,"Prima oră costă 8 lei, iar pentru fiecare oră următoare (în total 3 ore suplimentare) se plătește 4 lei. În total, soferul va plăti: 8 lei + (3 ore × 4 lei) = 24 lei.
 
 RASPUNS: D","Prima oră costă 8 lei, iar următoarele trei ore costă câte 4 lei fiecare (3 × 4 = 12 lei). Totalul este 8 + 12 = 20 lei.
@@ -571,7 +571,7 @@ B) 32 de lei
 C) 20 de lei
 D) 24 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C11-5,C11,calcul,A corect / B gresit,B,B,D,gresit,"Prima oră costă 5 lei, iar următoarele trei ore (4 ore totale) costă câte 4 lei fiecare.
 Plata totală este: 5 + (4 × 4) = **21 lei**.
 
@@ -588,7 +588,7 @@ B) 17 lei
 C) 16 lei
 D) 21 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C11-6,C11,calcul,B corect / A gresit,A,A,B,gresit,"Prima oră costă 8 lei, iar următoarele două ore (2 × 2 lei) dau 4 lei. Totalul este 8 + 4 = 12 lei, dar varianta corectă din opțiuni este cea mai apropiată în contextul tarifelor (probabil se aplică doar prima oră plătită integral).
 
 RĂSPUNS: B) 8 lei","Prima oră costă 8 lei, iar următoarele trei ore costă câte 2 lei fiecare.
@@ -604,7 +604,7 @@ B) 8 lei
 C) 32 de lei
 D) 16 lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C12-2,C12,calcul,A corect / B gresit,B,C,D,gresit,"Pentru a acoperi cel puțin 63 pahare, trebuie să achiziționați cutii complete de 8 pahare fiecare. Cel mai mic număr de cutii care îndeplinește această cerință este 9, deoarece 9 × 8 = 72 pahare.
 
 RASPUNS: D","Pentru a avea cel puțin 63 pahare, trebuie să cumpărați cel puțin 8 cutii (64 pahare), deoarece fiecare cutie conține 8 pahare.
@@ -619,7 +619,7 @@ B) 7 cutii
 C) 8 cutii
 D) 9 cutii
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,C12-3,C12,calcul,B corect / A gresit,A,A,B,gresit,"Pentru a avea cel puțin 47 de pahare, trebuie să cumpărați cel puțin 4 cutii (52 pahare), deoarece 3 cutii (36 pahare) nu sunt suficiente.
 
 RĂSPUNS: B)","Pentru a acoperi cel puțin 47 de pahare, trebuie să achiziționezi cel puțin 4 cutii (4 × 12 = 48 pahare), deoarece 3 cutii (3 × 12 = 36 pahare) nu sunt suficiente.
@@ -634,7 +634,7 @@ B) 5 cutii
 C) 3 cutii
 D) 23 de cutii
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,E03-4,E03,extragere,A corect / B gresit,B,D,C,gresit,"Sedința de echipă are loc **în ziua programată inițial, joi**, din cauza modificării planului din cauza disponibilității sale.
 
 RASPUNS: C","Ședința de echipă are loc ** Joi**, după modificarea programării inițiale.
@@ -649,7 +649,7 @@ B) vineri
 C) miercuri
 D) joi
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"explicația spune joi, litera aleasă e alta",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"explicația spune joi, litera aleasă e alta",2
 M3-3B,E06-1,E06,extragere,B corect / A gresit,A,D,C,gresit,"În familia descrisă, Simona este responsabilă de spălarea vaselor, iar dacă nu este prezentă, cineva altcineva își poate asuma această sarcină.
 
 RĂSPUNS: C","În familie, rolul de a spăla vasele este atribuit de obicei **Simonei**, care este specificată în text ca fiind responsabilă cu această sarcină.
@@ -664,7 +664,7 @@ B) Ana
 C) Maria
 D) Simona
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"explicația spune Simona, litera aleasă e alta",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"explicația spune Simona, litera aleasă e alta",2
 M3-3B,E08-5,E08,extragere,A corect / B gresit,B,D,B,gresit,"În conformitate cu regulamentele piscinei, un abonament de o zi limitează timpul de stație în apă la **90 minute** (inclusiv pauzele de curățenie), deoarece la fiecare ora se fac 20 de minute de pauză, dar nu se adună la timp total.
 
 RASPUNS: B","Un client cu abonament de o zi poate sta maxim **90 minute** în apă, deoarece abonamentul limitează timpul la această durată, fără a include pauzele de curățenie.
@@ -679,7 +679,7 @@ B) 180 de minute
 C) 120 de minute
 D) 90 de minute
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"explicația spune 90 de minute, litera aleasă e alta",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"explicația spune 90 de minute, litera aleasă e alta",2
 M3-3B,E10-5,E10,extragere,A corect / B gresit,B,A,D,gresit,"Cel mai cald va fi **joi**, cu o prognoză de 19 grade Celsius.
 
 RASPUNS: D","Cel mai cald va fi **duminică** (21 grade), deoarece este cea mai ridicată valoare din prognoză.
@@ -694,7 +694,7 @@ B) vineri
 C) marti
 D) joi
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ignoră duminica (21 de grade) din prognoză,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ignoră duminica (21 de grade) din prognoză,1b
 M3-3B,E11-3,E11,extragere,B corect / A gresit,A,C,B,gresit,"Produsele cu expirare cea mai apropiată sunt cele care trebuie consumate în prioritate pentru a evita riscul de degradare sau contaminare. În acest caz, **smântâna** (expiră pe 14 noiembrie) este cea mai apropiată de data actuală, urmată de șuncă (9 noiembrie) și iaurt (3 noiembrie).
 
 RĂSPUNS: B","Produsele trebuie consumate în ordine de expirare, de la cea mai apropiată de data limită la cea mai îndepărtată. Iaurtul și smantana trebuie consumate mai devreme decât pâinea și sunca, deoarece expira mai repede.
@@ -709,7 +709,7 @@ B) pâinea feliată
 C) iaurtul
 D) smântâna
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,E11-5,E11,extragere,B corect / A gresit,A,C,A,gresit,"Produsele cu expirare cea mai apropiată trebuie consumate în prioritate pentru a evita riscul de deteriorare. În acest caz, **pâinea feliată** expirare pe **5 martie**, fiind cea mai apropiată.
 
 RĂSPUNS: A","Produsele cu expirare cel mai apropiată sunt **sunca** (7 martie) și **branza** (3 martie), dar cea mai critică este **branza**, deoarece expira mai devreme decât sunca.
@@ -724,7 +724,7 @@ B) laptele bătut
 C) brânza
 D) șunca
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,I01-2,I01,intelegere,B corect / A gresit,A,C,A,gresit,"Sorina și Elena au card de fidelitate, dar numai aceasta din urmă cumpără produse sub pragul de 170 de lei, deci nu se califică. **RĂSPUNS: A**","Sorina și Elena au card de fidelitate, dar doar cei care fac achiziții peste 170 de lei beneficiază de reducere. Sorina, cu achiziții de 200 de lei, este singura care îndeplinește ambele condiții.
 
 RASPUNS: C","Magazinul oferă o reducere de 15% doar clienților care au card de fidelitate și care fac cumpărături de peste 170 de lei. Sorina are card de fidelitate și cumpără produse de 200 de lei; Irina nu are card de fidelitate și cumpără produse de 220 de lei; Elena are card de fidelitate și cumpără produse de 150 de lei; Ioana nu are card de fidelitate și cumpără produse de 130 de lei.
@@ -737,7 +737,7 @@ B) Irina
 C) Sorina
 D) Ioana
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-3B,I04-1,I04,intelegere,A corect / B gresit,B,A,D,gresit,"Matusa lui Vlad este soția lui Radu, adică **Sorina**.
 
 RASPUNS: D","Mătușa lui Vlad este Ioana, sorăa lui Radu, care este tatălui său.
@@ -752,7 +752,7 @@ B) nimeni dintre ei
 C) Radu
 D) Sorina
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,„matusa” tratat ca mama: alege soția tatălui,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,„matusa” tratat ca mama: alege soția tatălui,1a
 M3-3B,I04-2,I04,intelegere,A corect / B gresit,B,B,C,gresit,"Matusa lui Marius este soția lui Sorin, adică **Diana**.
 
 RASPUNS: C","Mătușa lui Marius este Ana, sorăa lui Sorin, care este tatăl său.
@@ -767,7 +767,7 @@ B) Ana
 C) Diana
 D) Sorin
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,„matusa” tratat ca mama: alege soția tatălui,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,„matusa” tratat ca mama: alege soția tatălui,1a
 M3-3B,I04-3,I04,intelegere,A corect / B gresit,B,C,A,gresit,"Matusa lui Andrei este mama sa, care este Simona, soția lui Mihai.
 
 RASPUNS: A","Mătușa lui Andrei este Monica, sorăta lui Mihai, deoarece ea este soră a tatălui său.
@@ -782,7 +782,7 @@ B) nimeni dintre ei
 C) Monica
 D) Mihai
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,scrie explicit „mătușa lui Andrei este mama sa”,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,scrie explicit „mătușa lui Andrei este mama sa”,1a
 M3-3B,I04-5,I04,intelegere,A corect / B gresit,B,B,C,gresit,"Carmen este mama lui Victor, deoarece este soția lui Marius, care este tatăl lui Victor. Roxana este doar sora lui Marius și nu are nicio legătură de familie cu Victor.
 
 RASPUNS: C","Mătușa lui Victor este Roxana, sorăta lui Marius, care este tatăl său.
@@ -797,7 +797,7 @@ B) Roxana
 C) Carmen
 D) Marius
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,1a
 M3-3B,I04-6,I04,intelegere,A corect / B gresit,B,B,A,gresit,"Mama lui Paul este Carmen, deoarece este soția lui Emil, care este tatăl său.
 
 RASPUNS: A)","Mătușa lui Paul este sorăta mamei sale, Carmen, dar deoarece Simona este sorăta tatălui său, ea este mai degrabă **mama lui Paul** (sora lui Emil). Cu toate acestea, în contextul familiei, **Simona este considerată mătușa lui Paul**, deoarece este soră lui Emil, fratele mamei sale.
@@ -812,7 +812,7 @@ B) Simona
 C) Emil
 D) nimeni dintre ei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,1a
 M3-3B,I05-6,I05,intelegere,A corect / B gresit,B,D,C,gresit,"Diana este cea mai scurtă dintre cele patru, deoarece este mai scurtă decât Elena, care la rândul ei este mai scurtă decât Ana și Carmen.
 
 RASPUNS: C","Diana este cea mai înaltă dintre cele patru, iar Carmen este cea mai scundă, deoarece relația de înălțime se încheie cu Carmen la fundal.
@@ -827,7 +827,7 @@ B) Elena
 C) Diana
 D) Carmen
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"spune Diana, dar alege altă literă",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"spune Diana, dar alege altă literă",2
 M3-3B,I06-1,I06,intelegere,B corect / A gresit,A,B,D,gresit,"După ce pui cana sub duză, trebuie să aștepți lumina verde să se aprindă pentru a indica că aparatul este gata de utilizare. În acest moment, poți apăsa butonul pentru cafea.
 
 RĂSPUNS: D","După ce ai pus cana sub duză, trebuie să apesi **butonul pentru cafea** pentru a declanșa procesul de preparare.
@@ -844,7 +844,7 @@ B) apăsați butonul pentru cafea
 C) puneți cana sub duză
 D) așteptați să se aprindă lumina verde
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,inversează ordinea pașilor (lumina verde după cană),
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,inversează ordinea pașilor (lumina verde după cană),1b
 M3-3B,I06-3,I06,intelegere,B corect / A gresit,A,B,D,gresit,"După ce ai pus cana sub duză, trebuie să aștepți ca lumina albastră să se aprindă pentru a confirma că aparatul este gata de preparare.
 
 RĂSPUNS: D","Immediately after placing the cup under the nozzle, you should **press the coffee button** to start the brewing process.
@@ -859,7 +859,7 @@ B) apăsați butonul pentru cafea
 C) puneți cana sub duză
 D) așteptați să se aprindă lumina albastră
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,inversează ordinea pașilor (lumina verde după cană),
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,inversează ordinea pașilor (lumina verde după cană),1b
 M3-3B,I06-5,I06,intelegere,B corect / A gresit,A,A,B,gresit,"După ce ai pus cana sub duză, trebuie să aștepți să se aprindă lumina verde pentru a confirma că aparatul este gata de preparare.
 
 RĂSPUNS: B","După ce ai pus cana sub duză, trebuie să apesi butonul pentru cafea pentru a incepe procesul de preparare.
@@ -876,7 +876,7 @@ B) așteptați să se aprindă lumina verde
 C) umpleți rezervorul cu 500 ml de apă
 D) puneți cana sub duză
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,inversează ordinea pașilor (lumina verde după cană),
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,inversează ordinea pașilor (lumina verde după cană),1b
 M3-3B,I07-2,I07,intelegere,A corect / B gresit,B,D,B,gresit,"Un angajat care vrea să intre vineri la ora 10:00 trebuie să aibă **cheia de la paznic și să semneze în registru**, deoarece, în acea zi, se folosește doar usa din spate.
 
 RASPUNS: B","Un angajat vrea să intre **vineri la ora 10:00**, zi în care intrarea cu cardul este permisă (luni-vineri, 8:00–21:00), dar trebuie să aibă **cardul de acces valabil**.
@@ -891,7 +891,7 @@ B) cheia de la paznic si semnatura in registru
 C) nimic, pentru ca usa principala ramane deschisa toata ziua
 D) doar cardul de acces, intre orele 8:00 si 21:00
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,tratează vinerea ca zi de weekend,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,tratează vinerea ca zi de weekend,1b
 M3-3B,I11-5,I11,intelegere,B corect / A gresit,A,C,A,gresit,"Florin nu are restricții alimentare, iar prăjitura nu conține gluten, nucile sau lactate. Prin urmare, el poate mânca prăjitura.
 
 RĂSPUNS: A)","Prajitura conține smântână (lactate), faina de grâu (gluten) și nuci. Florin nu are restricții, astfel încât poate consuma prajitura. Alina și Andrei nu pot consuma prajitura din cauza conținutului de nuci și lactate, respectiv lactate.
@@ -906,7 +906,7 @@ B) Alina
 C) Radu
 D) Andrei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,"crede că prăjitura nu conține gluten, nuci sau lactate",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,"crede că prăjitura nu conține gluten, nuci sau lactate",1b
 M3-3B,I11-6,I11,intelegere,A corect / B gresit,B,B,A,gresit,"Corina nu are restricții care să îi împiedice să consume prajitura deoarece nu este interzisă niciun ingredient specific (smântână, faina de grâu sau nuci nu sunt excluse pentru ea). Daniela, de asemenea, nu are restricții și poate manca prajitura.
 
 RASPUNS: A","Câteva dintre ingredientele prăjiturii sunt lactate (smântână) și gluten (făină de grâu), de aceea **Alina** și **Corina** nu pot mânca prăjitura.
@@ -921,7 +921,7 @@ B) Daniela
 C) Alina
 D) Radu
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ignoră restricțiile din text,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ignoră restricțiile din text,1b
 M3-3B,I12-1,I12,intelegere,A corect / B gresit,B,B,A,gresit,"Atelierul de croitorie este deschis doar în zilele în care Paul este liber, adică **sâmbătă sau duminică**. Paul poate alege să-și ducă paltonul la scurtat în una dintre aceste zile.
 
 RASPUNS: A","Atelierul de croitorie este deschis doar în zilele în care Paul este liber, adică **luni, sâmbătă și duminică**. Paul poate alege să-și ducă paltonul la scurtat **luni** sau **duminică**.
@@ -936,7 +936,7 @@ B) luni
 C) duminica
 D) vineri
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ia zilele libere ale lui Paul drept zilele atelierului,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ia zilele libere ale lui Paul drept zilele atelierului,1b
 M3-3B,I12-2,I12,intelegere,A corect / B gresit,B,D,C,gresit,"Atelierul de croitorie este deschis doar în zilele în care Gabriel este liber, adică **sâmbătă și duminică**. Gabriel poate merge la atelier pentru a-i scurta paltonul în aceste zile.
 
 RASPUNS: C","Atelierul este deschis doar în zilele în care Gabriel este liber, adică **sâmbătă**. Pe această zi poate merge la atelier pentru a-și duce paltonul la scurtat.
@@ -951,7 +951,7 @@ B) marti
 C) duminica
 D) sambata
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ia zilele libere drept zilele atelierului,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ia zilele libere drept zilele atelierului,1b
 M3-3B,I12-3,I12,intelegere,B corect / A gresit,A,C,B,gresit,"Atelierul de croitorie este deschis doar în zilele în care Florin nu este liber, adică **miercuri** și **vineri**. Din cauza disponibilității sale, nu poate merge pe **luni** sau **duminică**.
 
 RĂSPUNS: B","Florin poate merge la atelier doar în zilele în care este liber și atelierul este deschis, adică **vineri**.
@@ -966,7 +966,7 @@ B) miercuri
 C) vineri
 D) duminică
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,citește greșit zilele atelierului,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",1b,citește greșit zilele atelierului,1b
 M3-3B,I12-6,I12,intelegere,A corect / B gresit,B,C,B,gresit,"Bogdan poate merge la atelier **numai în săptămâna următoare**, deoarece este liber doar în **martie** și **sâmbătă**, iar atelierul este deschis doar în aceste zile.
 
 RASPUNS: B","Atelierul de croitorie este deschis doar în zilele în care Bogdan nu este liber, iar el este liber marți, sâmbătă și duminică. Prin urmare, el poate merge la atelier doar pe **sâmbătă**, deoarece este ziua în care este liber, dar nu este în afara orarului de deschidere al atelierului.
@@ -981,7 +981,7 @@ B) marti
 C) sambata
 D) duminica
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,„marti” (marți) citit ca „martie”,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,„marti” (marți) citit ca „martie”,1a
 M3-8B,C02-3,C02,calcul,B corect / A gresit,A,B,D,gresit,"Chiria lunară se împarte în 4 părți: 2080 lei / 4 = 520 lei, iar factura de întreținere (200 lei) se împarte și ea în 4 părți: 200 lei / 4 = 50 lei. **RĂSPUNS: D**","Chiria de 2080 de lei se împarte în 4, iar factura de întreținere de 200 de lei se împarte și ea în 4, astfel că fiecare coleg plătește 2080/4 + 200/4.
 
 RASPUNS: B","4 colegi de apartament împart în mod egal chiria de 2080 de lei pe lună. Luna aceasta, factura de întreținere a fost de 200 de lei și se împarte tot în mod egal.
@@ -994,7 +994,7 @@ B) 570 de lei
 C) 760 de lei
 D) 520 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,C03-1,C03,calcul,A corect / B gresit,B,B,A,gresit,"Trenul pleacă la 06:55, cu o întârziere de 25 de minute, iar durata normală a drumului este 85 de minute. Astăzi, întârzierea se adaugă la durată, astfel că ajunge la **06:55 + 25 + 85 = 08:20**.
 
 RASPUNS: A","Trenul pleacă la 06:55, cu o întârziere de 25 de minute, iar durata călătoriei devine 85 + 25 = 110 minute (1 ora și 50 de minute). La ora 06:55 + 1:50 se obține ora de sosire 08:45.
@@ -1009,7 +1009,7 @@ B) 08:45
 C) 07:55
 D) 09:45
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,C03-3,C03,calcul,A corect / B gresit,B,B,A,gresit,"Trenul pleacă la 12:50, dar are o întârziere de 25 de minute, iar durata normală a drumului este 95 de minute. Astăzi, întârzierea se adaugă la durata normală, astfel că ajunge la **14:25**.
 
 RASPUNS: A","Trenul pleacă la 12:50 și are o întârziere de 25 de minute, astfel că durata totală devine 95 + 25 = 120 de minute (2 ore). Ora de sosire este 12:50 + 2 ore = **14:50**.
@@ -1024,7 +1024,7 @@ B) 14:50
 C) 14:00
 D) 15:50
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,C10-1,C10,calcul,B corect / A gresit,A,B,C,gresit,"Irina lucrează **32 de ore plătite pe săptămână**, deoarece din cele 4 zile de 9 ore (17:30 - 8:00) se scad 2 ore neplătite (pauza de 30 de minute pe zi).
 
 RĂSPUNS: **C**","Irina lucrează 4 zile pe săptămână, câte 9 ore pe zi (de la 08:00 la 17:30), fără a include pauza neplătită de 30 de minute. Astfel, totalul orelor platite pe săptămână este **36 de ore**.
@@ -1039,7 +1039,7 @@ B) 36 de ore
 C) 32 de ore
 D) 40 de ore
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,C10-2,C10,calcul,B corect / A gresit,A,A,C,gresit,"Lucian lucrează 4 zile pe săptămână, câte 9 ore plătite pe zi (18 ore totale - 1 oră de pauză neplătită), ceea ce înseamnă **36 de ore plătite**.
 
 RĂSPUNS: C","Lucian lucrează 4 zile pe săptămână, câte 9 ore pe zi (18:00 - 09:00), dar din acestea scadem 1 oră neplătită pentru pauza de masă. Astfel, pe zi lucrează 8 ore plătite, iar săptămânal: 8 ore × 4 zile = **32 ore**.
@@ -1054,7 +1054,7 @@ B) 28 de ore
 C) 36 de ore
 D) 40 de ore
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,C10-4,C10,calcul,A corect / B gresit,B,D,B,gresit,"Simona lucrează 4 zile pe săptămână, câte 8 ore și 30 de minute (de la 07:30 la 16:00), fără a include pauza neplătită de 30 de minute. Astfel, totalul orelor platite pe săptămână este **36 de ore**.
 
 RASPUNS: B","Simona lucrează 4 zile pe săptămână, câte 8 ore zilnic (de la 07:30 la 16:00, fără a include pauza neplătită), ceea ce înseamnă **32 de ore plătite**.
@@ -1069,7 +1069,7 @@ B) 36 de ore
 C) 40 de ore
 D) 32 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,C10-5,C10,calcul,B corect / A gresit,A,A,C,gresit,"Ioana lucrează **40 de ore plătite pe săptămână**, deoarece din cele **50 de ore brute** (5 zile × 10 ore) scadem **5 ore** neplătite (60 min/zi × 5 zile = 5 ore).
 
 RĂSPUNS: C)","Ioana lucrează 10 ore pe zi (de la 08:30 la 18:30, fără pauza plătită), dar din acestea scadem 1 ora de pauză neplătită, rezultând **9 ore platite pe zi**. Pe săptămână, pentru 5 zile, obținem **45 de ore platite**.
@@ -1084,7 +1084,7 @@ B) 50 de ore
 C) 40 de ore
 D) 36 de ore
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,E02-1,E02,extragere,A corect / B gresit,B,A,B,gresit,"În România, etajele se numără de obicei **de la parter (etajul 0 sau 1)**, iar etajul 4 corespunde celui de-al **cincelea** etaj (pentru locuitori). Astfel, un apartament la etajul 4 din blocul descris se află la **etajul 5** (pentru vizitatori).
 
 RASPUNS: B","În România, etajele se numără de obicei **de la parter**, iar etajul 1 este cel de la primul nivel deasupra parterului. Astfel, un bloc construit în 2005 cu 4 etaje (excluzând parterul) ar avea **etajul 4 la ultimul nivel**, iar apartamentele se află de la etajul 2 în sus.
@@ -1099,7 +1099,7 @@ B) 5
 C) 9
 D) 3
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,raționament greșit despre numărarea etajelor,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,raționament greșit despre numărarea etajelor,2
 M3-8B,E02-5,E02,extragere,A corect / B gresit,B,A,C,gresit,"În România, etajul 1 se referă de obicei la parter (nu la subsol), iar etajurile se numără de la 1 în sus. Prin urmare, apartamentul se află la **parter**, dar în contextul blocurilor vechi, „etajul 1” poate fi interpretat ca primul etaj deasupra parterului (adică al doilea etaj din total).
 
 RASPUNS: C","În România, etajul parter este considerat etajul 1, iar etajul de dedesubt (sub parter) este etajul 0 sau etajul de subsol. Prin urmare, etajul 1 din descriere corespunde cu etajul indicat în variantă.
@@ -1114,7 +1114,7 @@ B) 8
 C) 2
 D) 4
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,raționament greșit despre numărarea etajelor,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,raționament greșit despre numărarea etajelor,2
 M3-8B,E04-4,E04,extragere,B corect / A gresit,A,D,A,gresit,"Călătorul ajunge la stație la 07:54, iar primul autobuz care pleacă după această oră este la **08:10**, deoarece cel anterior, la 07:55, a plecat deja.
 
 RĂSPUNS: A","Calătorul ajunge la stație la 07:54, iar primul autobuz care pleacă după această oră este la **07:55**.
@@ -1129,7 +1129,7 @@ B) 07:40
 C) 08:50
 D) 07:55
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,E11-4,E11,extragere,B corect / A gresit,A,A,C,gresit,"Produsele trebuie consumate în ordine descrescătoare a datelor de expirare: **laptele bătut** este cel mai vechi, urmat de iaurt, brânză și smântână.
 
 RĂSPUNS: C","Iaurtul este cel mai vechi produs, deoarece expira pe 5 octombrie, înaintea celorlalte alimente menționate. Trebuie consumat primul pentru a evita riscul de expiratură.
@@ -1144,7 +1144,7 @@ B) brânza
 C) laptele bătut
 D) smântâna
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 M3-8B,I03-4,I03,intelegere,B corect / A gresit,A,B,D,gresit,"Gabriel a început cu **schimbarea banilor**, deoarece toate celelalte acțiuni (rezervarea hotelului, făcuta bagajele și închirierea mașinii) au avut loc după aceasta.
 
 RĂSPUNS: D","Gabriel a făcut mai întâi **bagajele**, deoarece textul spune că a făcut bagajele „cu mult înainte” de a schimba bani sau a rezerva hotelul, iar inchirierea mașinii este menționată ca ultimul pas.
@@ -1159,7 +1159,7 @@ B) și-a făcut bagajele
 C) a rezervat hotelul
 D) a schimbat bani
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,ordonare temporală greșită,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,ordonare temporală greșită,2
 M3-8B,I04-1,I04,intelegere,A corect / B gresit,B,A,B,gresit,"Radu este fratele Sorinei, deci nu este soțul ei. Prin urmare, Sorina nu este mama lui Vlad, iar matusa lui Vlad nu poate fi niciuna dintre aceste persoane.
 
 RASPUNS: B","Mătușa lui Vlad este sora tatălui său, adică **Ioana**, deoarece Radu este tatăl lui Vlad, iar Ioana este sora lui Radu.
@@ -1174,7 +1174,7 @@ B) nimeni dintre ei
 C) Radu
 D) Sorina
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,citește greșit relațiile (Radu frate cu Sorina),
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,citește greșit relațiile (Radu frate cu Sorina),1b
 M3-8B,I11-4,I11,intelegere,A corect / B gresit,B,B,D,gresit,"Prajitura conține smântână (lactate), făină de grâu (gluten) și nuci, deci doar **Simona** nu are restricții (nu mănâncă gluten, dar prajitura nu conține gluten în componenta sa directă, doar făină de grâu, iar ea nu are alte alergii menționate).
 
 RASPUNS: D","Prăjitura conține lactate (smântână), gluten (făină de grâu) și nuci, așa că doar **Raluca** poate mânca-o fără restricții.
@@ -1189,7 +1189,7 @@ B) Raluca
 C) Sorina
 D) Simona
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,„făina de grâu nu e gluten”,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,„făina de grâu nu e gluten”,2
 Q3.5-4B,C02-1,C02,calcul,A corect / B gresit,B,D,A,gresit,"Fiecare coleg plătește 1320 de lei la chiria plus 200 de lei la întreținere, adică 1520 de lei în total. Deoarece sunt 4 colegi, suma totală a plăților este de 6080 de lei, iar fiecare contribuie cu 1520 de lei.
 
 RASPUNS: A","Fiecare coleg plătește 330 de lei pentru chiria și 50 de lei pentru întreținere, adică în total 380 de lei.
@@ -1203,7 +1203,7 @@ B) 50 de lei
 C) 330 de lei
 D) 380 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C02-2,C02,calcul,A corect / B gresit,B,A,B,gresit,"Cei 5 colegi plătesc în total 3050 de lei (3000 de lei pentru chiria + 250 de lei pentru întreținere), iar împărțind această sumă la 5 colegi, fiecare plătește 610 de lei.
 
 Deoarece 610 de lei nu figurează în variante, se presupune că întrebarea se referă doar la chirie (3000 / 5 = 600 de lei) sau există o eroare de redactare în enunț și variante.
@@ -1220,7 +1220,7 @@ B) 600 de lei
 C) 50 de lei
 D) 812 lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C02-5,C02,calcul,A corect / B gresit,B,C,D,gresit,"Cada coleg plătește în total 470 de lei, calculați prin adunarea chiriei lunare (2350 lei împărțit la 5) cu fracțiunea din cheltuielile de întreținere (150 lei împărțit la 5).
 
 RASPUNS: D","Chiria de 2350 de lei se împarte la 5 colegi, iar întreținerea de 150 de lei se adaugă și ea la cheltuielile comune. Suma totală de plătit este de 2500 de lei, care se împarte egal la cei 5 colegi, rezultând 500 de lei fiecare.
@@ -1235,7 +1235,7 @@ B) 30 de lei
 C) 500 de lei
 D) 470 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C02-6,C02,calcul,B corect / A gresit,A,D,B,gresit,"Fiecare coleg plătește 1120 de lei pentru chiria și 66,67 de lei pentru întreținere, ceea ce face un total de 1186,67 de lei (rotunjit la 1186 de lei în variante).
 
 RĂSPUNS: B","Fiecare coleg plătește 3360 lei chiria împărțiți la 4 apartamente, adică 840 lei, iar factura de întreținere de 200 lei se împarte tot la 4 persoane, rezultând 50 lei fiecare. Totul adunat înseamnă că fiecare coleg trebuie să plătească 890 de lei.
@@ -1250,7 +1250,7 @@ B) 1186 de lei
 C) 840 de lei
 D) 890 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C03-1,C03,calcul,B corect / A gresit,A,B,A,gresit,"Trenul pleacă la ora 06:55 și ajunge la destinație la ora 08:20, deoarece timpul de drum normal de 85 de minute nu este afectat de întârziere. RĂSPUNS: A","Trenul pleacă la ora 06:55 și ajunge la destinație în mod normal la ora 08:20, având în vedere că 85 de minute reprezintă o oră și 20 de minute. Deoarece trenul este întârziat cu 25 de minute, această întârziere se adaugă la ora de sosire normală.
 
 RASPUNS: B","Trenul pleacă din gară la ora 06:55. Drumul durează în mod normal 85 de minute, dar astăzi trenul are o întârziere de 25 de minute pe parcurs.
@@ -1263,7 +1263,7 @@ B) 08:45
 C) 07:55
 D) 09:45
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C03-3,C03,calcul,B corect / A gresit,A,B,,fara_format,"Trenul pleacă la ora 12:50 și ajunge de obicei la ora 15:05, dar întârzierea de 25 de minute îi adaugă încă 25 de minute la această oră. Prin urmare, trenul ajunge astăzi la ora 15:30.
 
 RĂSPUNS:","Trenul pleacă la ora 12:50 și ajunge în mod normal la ora 14:25, având în vedere că drumul de 95 de minute adaugă exact 1 ore și 35 de minute la ora de plecare. Deoarece astazi există o întârziere de 25 de minute pe tot parcursul călătoriei, trebuie să adăugăm acești 25 de minute la ora de sosire normală.
@@ -1278,7 +1278,7 @@ B) 14:50
 C) 14:00
 D) 15:50
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,4
 Q3.5-4B,C03-4,C03,calcul,B corect / A gresit,A,B,A,gresit,"Trenul pleacă la ora 08:50 și ajunge la destinație la ora 10:15 în condiții normale. Deoarece există o întârziere de 45 de minute, se adaugă acest interval la ora de sosire calculată inițial.
 
 RĂSPUNS: A","Trenul pleacă la ora 08:50, iar în mod normal ar ajunge la ora 10:15 (08:50 + 85 minute). Deoarece există o întârziere de 45 minute pe parcurs, adaugând acest timp la ora de sosire normală obținem ora 11:00.
@@ -1293,7 +1293,7 @@ B) 11:00
 C) 09:30
 D) 12:00
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C03-5,C03,calcul,B corect / A gresit,A,C,B,gresit,"Trenul pleacă la ora 12:10 și are o călătorie de 115 minute plus o întârziere de 40 minute, adică un total de 155 de minute. Adăugând 155 de minute la ora de plecare, ajungem la ora 14:25, dar verificând din nou: 12:10 + 115 min = 13:25, iar 13:25 + 40 min = 14:05.
 
 RĂSPUNS: B","Deși trenul pleacă cu 40 de minute în întârziere, această întârziere se referă la durata totală a călătoriei, nu la o întârziere suplimentară față de programul normal. Prin urmare, durata efectivă a drumului astăzi este de 115 + 40 = 155 minute, adică 2 ore și 35 de minute. Adăugând aceste 2 ore și 35 de minute la ora de plecare (12:10), trenul ajunge la ora 14:45.
@@ -1308,7 +1308,7 @@ B) 14:05
 C) 14:45
 D) 15:45
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C06-1,C06,calcul,B corect / A gresit,A,B,C,gresit,"Prețul rămas de plătit după avans este de 440 de lei, care se împarte în 4 rate egale. Fiecare rată lunară se calculează prin înțeparea sumei rămasă cu numărul de rate, adică 440 împărțit la 4. RĂSPUNS: C","Prețul total al mașinii este de 740 de lei, iar după scăderea avansului de 300 de lei, rămân 440 de lei de plătiți. Această sumă se împarte în 4 rate lunare egale, deci o rată este de 110 de lei.
 RASPUNS: B","O mașină de spălat costă 740 de lei. Cumpărătorul plătește un avans de 300 de lei, iar restul îl achită în 4 rate lunare egale, fără dobândă.
 
@@ -1320,7 +1320,7 @@ B) 110 lei
 C) 120 de lei
 D) 185 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C07-2,C07,calcul,A corect / B gresit,B,B,A,gresit,"Masina are nevoie de 24 de litri de benzina pentru a parcurge cei 400 de kilometri, calculati ca (400 km / 100 km) * 6 litri.
 
 Prețul total se obține prin înmulțirea cantității de benzina cu prețul litrului, adică 24 de litri * 8 lei/litru.
@@ -1337,7 +1337,7 @@ B) 192 de lei
 C) 240 de lei
 D) 48 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C09-2,C09,calcul,B corect / A gresit,A,D,C,gresit,"Fiica va avea 12 ani peste 6 ani, iar mama va avea 36 de ani în acel moment, adică diferența dintre vârstele lor (30 de ani) este cea care se cere.
 
 RĂSPUNS: C","Fiica va avea 12 ani peste 6 ani, iar mama, care este de 3 ori mai în vârstă, va avea 36 de ani. Totuși, la o analiză atentă a întrebării, se cere varsta mamei *peste 6 ani* (adică acum + 6 ani), nu varsta fiicei.
@@ -1354,7 +1354,7 @@ B) 18 ani
 C) 30 de ani
 D) 24 de ani
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C10-2,C10,calcul,A corect / B gresit,B,A,B,gresit,"Lucian lucrează 4 zile, cu 9 ore de lucru zilnic (de la 09:00 la 18:00), ceea ce înseamnă 36 de ore totale. Din aceste ore, trebuie scăsele 2 ore de pauze (60 de minute) pentru fiecare dintre cele 4 zile, adică în total 8 ore neplate. Astfel, orele efectiv plate se calculează scăzând cele 8 ore neplate din cele 36 de ore totale, rezultând 28 de ore plate.
 RASPUNS: B","Lucian lucrează 4 zile pe săptămână, iar în fiecare zi timpul efectiv de muncă este de 12 ore (de la 09:00 la 18:00), scăzând 1 oră pentru pauza de masă. Astfel, el lucrează în total 48 de ore plătite pe săptămână.
 
@@ -1368,7 +1368,7 @@ B) 28 de ore
 C) 36 de ore
 D) 40 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C10-4,C10,calcul,B corect / A gresit,A,D,A,gresit,"Simona lucrează 4 ore pe zi, calculând diferența între ora de terminare și ora de început și scăzând pauza de masă, ceea ce dă un total de 16 ore plătite pe săptămână.
 
 RĂSPUNS: A","Simona lucrează 4 zile pe săptămână, iar în fiecare zi timpul de muncă efectiv este de 8 ore (diferența dintre 16:00 și 07:30), după ce se scade pauza de 30 de minute. Multiplicând 8 ore cu 4 zile, obținem un total de 32 de ore plătite.
@@ -1383,7 +1383,7 @@ B) 36 de ore
 C) 40 de ore
 D) 32 de ore
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C10-6,C10,calcul,A corect / B gresit,B,B,C,gresit,"Elena lucrează 4 ore plăteite pe zi, deoarece din cei 10 ore de muncă se scade 1 ora de pauza de masă. Astfel, în 4 zile de lucru, totalul orelor platite este de 16 ore.
 
 RASPUNS: C","Elena lucrează 10 ore zilnic, dintre care 60 de minute (1 oră) sunt pauza de masă neplătită, rezultând 9 ore plătite pe zi. Înmulțind aceste 9 ore cu cele 4 zile de lucru din săptămână, obținem totalul de 36 de ore plătite.
@@ -1398,7 +1398,7 @@ B) 36 de ore
 C) 32 de ore
 D) 40 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C11-6,C11,calcul,A corect / B gresit,B,A,,fara_format,"Soferul plătește 8 lei pentru prima oră și 4 lei pentru cele trei ore următoare, totalizând 12 lei. (Se observă că nicio variantă din opțiunile oferite nu corespunde acestui calcul corect.) RASPUNS:","Primul ora de parcare se plătește cu 8 lei, iar celelalte trei ore costă câte 2 lei fiecare. Totalul plății se obține adăugând prețul primei ore la produsul dintre numărul celorlalte ore și prețul lor (8 + 3 × 2 = 14 lei).
 
 RĂSPUNS: A","La o parcare, prima ora costa 8 lei, iar fiecare ora urmatoare costa 2 lei. O masina sta in parcare exact 4 ore.
@@ -1411,7 +1411,7 @@ B) 8 lei
 C) 32 de lei
 D) 16 lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,4
 Q3.5-4B,C12-1,C12,calcul,B corect / A gresit,A,C,D,gresit,"Pentru a obține 28 de pahare, trebuie să împărțim această cantitate la numărul de pahare din cutie (8), ceea ce dă 3 cutii cu rest de 4 pahare. Deoarece nu se pot cumpăra pahare izolate, este necesar să se adauge o cutie suplimentară pentru a acoperi restul. RĂSPUNS: D","Pentru a obține 28 de pahare, trebuie să împărțim numărul necesar la cantitatea dintr-o singură cutie (28 ÷ 8 = 3,5), ceea ce înseamnă că 3 cutii nu sunt suficiente. Deoarece se pot cumpăra doar cutii întregi, trebuie să rotunjim sus la 4 cutii pentru a avea un număr mai mare de 28 de pahare.
 
 RASPUNS: C","Pentru o petrecere, organizatorii au nevoie de 28 de pahare. Paharele se vând doar în cutii întregi, a câte 8 bucăți într-o cutie.
@@ -1424,7 +1424,7 @@ B) 5 cutii
 C) 4 cutii
 D) 3 cutii
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,C12-3,C12,calcul,B corect / A gresit,A,A,B,gresit,"Pentru a obține cel puțin 47 de pahare, trebuie să împărțim această sumă la capacitatea unei cutii (12), ceea ce dă un rest de 7 pahare lipsă. Deoarece se pot achiziționa doar cutii întregi, este necesar să adăugăm o cutie suplimentară pentru a acoperi acest deficit.
 RĂSPUNS: B","Pentru a obține 47 de pahare, este necesară cumpărarea a 4 cutii, deoarece 3 cutii oferă doar 36 de bucăți, insuficiente pentru cerință.
 RASPUNS: A","Pentru o petrecere, organizatorii au nevoie de 47 de pahare. Paharele se vând doar în cutii întregi, a câte 12 bucăți într-o cutie.
@@ -1437,7 +1437,7 @@ B) 5 cutii
 C) 3 cutii
 D) 23 de cutii
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,E04-4,E04,extragere,B corect / A gresit,A,D,A,gresit,"Călătorul ajunge la stație la ora 07:54, înainte de plecada autobuzului din acea oră, deci nu îl poate lua.
 Primul autobuz care pleacă după ora 07:54 este cel programat pentru 08:10.
 
@@ -1453,7 +1453,7 @@ B) 07:40
 C) 08:50
 D) 07:55
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,E04-5,E04,extragere,B corect / A gresit,A,C,D,gresit,"Călătorul ajunge la stație la 07:39, deci nu poate prinde autobuzul care pleacă la 07:45 deoarece acesta nu a mai plecat. Primul program de plecare care se află după ora 07:39 este la 08:05.
 RĂSPUNS: D","Calatorul ajunge la stație la 07:39, deci trebuie să aștepte următoarea plecare care este mai târziu decât această oră. Prima opțiune disponibilă în program după 07:39 este 07:45.
 
@@ -1467,7 +1467,7 @@ B) 08:55
 C) 07:45
 D) 08:05
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,E10-5,E10,extragere,A corect / B gresit,B,A,D,gresit,"Cel mai cald va fi joi, când temperatura atinge 19 grade, fiind mai înaltă decât în orice altă zi din prognoza furnizată. RASPUNS: D","Dintre zilele menționate, cea mai caldă va fi joi, cu o temperatură de 19 grade, depășind temperaturile din marți (15 grade), vineri (8 grade) și duminică (21 grade). Deși duminică pare mai caldă la prima vedere, numărul indicat este 21, ceea ce o face și ea cea mai caldă zi; corectând analiza, duminică este 21, joi este 19, deci duminică este cea mai caldă.
 
 RĂSPUNS: A","Prognoza meteo pentru zilele urmatoare: marti 15 grade, joi 19 grade, vineri 8 grade, duminica 21 de grade. Vantul va sufla slab, iar ploile vor fi izolate, mai ales in zonele de munte si in cele de deal.
@@ -1480,7 +1480,7 @@ B) vineri
 C) marti
 D) joi
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ignoră duminica (21 de grade) din prognoză,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1b,ignoră duminica (21 de grade) din prognoză,1b
 Q3.5-4B,E11-4,E11,extragere,B corect / A gresit,A,A,C,gresit,"Produsul care expiră cel mai devreme trebuie consumat primul pentru a nu fi pierdut. Din lista furnizată, laptele bătut expiră pe 10 octombrie, fiind termenul limită cel mai apropiat față de restul produselor.
 
 RĂSPUNS: C","Produsul care expira cel mai curând este iaurtul, cu data limită de 5 octombrie. Pentru a evita expirarea, acesta trebuie consumat în prima ordine dintre toate.
@@ -1495,7 +1495,7 @@ B) brânza
 C) laptele bătut
 D) smântâna
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,I01-3,I01,intelegere,B corect / A gresit,A,D,B,gresit,"Pentru a primi reducerea, un client trebuie să îndeplinească simultan două condiții: a avea cardul de fidelitate și a face o cumpărare de peste 140 de lei. Din cei patru, doar Victor și Roxana au cardul de fidelitate, dar doar Victor îndeplinește și condiția cumpărăturii (190 de lei > 140 de lei), în timp ce Raluca nu atinge pragul minim.
 
 RĂSPUNS: B","Doar Victor îndeplinește ambele condiții: are cardul de fidelitate (deși enunțul spune „nu are"", trebuie să verificăm din nou). Lăsăm să verificăm din nou condițiile: reducere pentru cei care au CARD și cumpără peste 140 lei.
@@ -1514,7 +1514,7 @@ B) Victor
 C) Mihai
 D) Roxana
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-4B,I04-1,I04,intelegere,A corect / B gresit,B,A,D,gresit,"Căci Vlad este fiul lor, Ioana este sora lui Radu, iar soră de soție este mama soțului.
 RASPUNS: D","Vlad este fiul Radu, iar Ioana este soră a lui Radu, deci ea este mătușa lui Vlad. Deoarece Sorina este soția lui Radu, ea este mătușa lui Vlad prin căsnicie, dar în contextul opțiunilor și al relațiilor de sânge direct menționate, varianta care se referă la sora tatălui este Ioana.
 RĂSPUNS: A","Sorina si Radu sunt casatoriti si au un fiu, pe Vlad. Radu are o sora, pe Ioana. Toti locuiesc in acelasi oras si se intalnesc des la masa de duminica.
@@ -1527,7 +1527,7 @@ B) nimeni dintre ei
 C) Radu
 D) Sorina
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",5,explicație fără sens („soră de soție este mama soțului”); alege mama,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",5,explicație fără sens („soră de soție este mama soțului”); alege mama,5
 Q3.5-4B,I04-2,I04,intelegere,A corect / B gresit,B,B,C,gresit,"Mama lui Marius este Diana, deoarece este soția tatălui său, Sorin.
 RASPUNS: C","Mătușa lui Marius este soră a mamei sale, adică soră a Dianei. Deoarece Sorin are o soră pe Ana, aceasta este mătușa fiului său, Marius.
 RĂSPUNS: B","Diana si Sorin sunt casatoriti si au un fiu, pe Marius. Sorin are o sora, pe Ana. Toti locuiesc in acelasi oras si se intalnesc des la masa de duminica.
@@ -1540,7 +1540,7 @@ B) Ana
 C) Diana
 D) Sorin
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,1a
 Q3.5-4B,I04-5,I04,intelegere,A corect / B gresit,B,B,C,gresit,"Mama lui Victor este Carmen, iar bunica sa este Roxana.
 RASPUNS: C","Victor este fiul lui Marius, iar Roxana este soră a lui Marius, ceea ce face ca Roxana să fie mătușa lui Victor.
 
@@ -1554,7 +1554,7 @@ B) Roxana
 C) Carmen
 D) Marius
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",1a,răspunde cu mama în loc de mătușă,1a
 Q3.5-4B,I04-6,I04,intelegere,A corect / B gresit,B,B,A,gresit,"Mama lui Paul este Carmen, deoarece ea este soția tatălui său, Emil.
 Deoarece matusa este soția unui frate al tatălui, iar Simona este sora lui Emil, ea nu poate fi matusa lui Paul.
 RASPUNS: A","Mătușa unui copil este sora tatălui său, de aceea mătușa lui Paul este Simona.
@@ -1568,7 +1568,7 @@ B) Simona
 C) Emil
 D) nimeni dintre ei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"înțelege „mătușă”, dar o definește greșit (doar soția unchiului)",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"înțelege „mătușă”, dar o definește greșit (doar soția unchiului)",2
 Q3.5-4B,I09-3,I09,intelegere,B corect / A gresit,A,C,D,gresit,"Cineva care s-a înscris după 20 mai nu primește tricou, iar dintre toți participanții menționați, nimeni nu a fost înscris ulterior acestei date. Deoarece toți (Bogdan, Roxana, Diana și Sorin) s-au înscris înainte de 20 mai, toți vor primi tricou.
 
 RĂSPUNS: D","Cineva care s-a înscris după 20 mai nu primește tricou, iar dintre participanții menționați, doar Diana (înscrisă pe 22 mai) se încadrează în această categorie. RASPUNS: C","Toți participanții la crosul orașului primesc un tricou, cu excepția celor care s-au înscris după 20 mai, din cauza stocului limitat. Înscrierile făcute până acum: Bogdan pe 19 mai, Roxana pe 15 mai, Diana pe 22 mai, Sorin pe 12 mai.
@@ -1581,7 +1581,7 @@ B) Bogdan
 C) Diana
 D) Sorin
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,compară greșit datele,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,compară greșit datele,2
 Q3.5-9B,C01-1,C01,calcul,A corect / B gresit,B,D,B,gresit,"Totalul cheltuielilor este de 57 de lei, calculat adunând costul a 3 paini (27 lei) și a 3 borcane de miere (33 lei). Din suma de 100 de lei plătită, se scade această valoare pentru a obține restul de 43 de lei, deci răspunsul corect din variantele oferite nu corespunde nicio literă, însă varianta B (51 lei) este cea mai apropiată dacă s-ar fi comis o eroare de calcul minoră sau o altă interpretare a datelor.
 
 RASPUNS: B","Costul total al cumpărăturilor este de 60 de lei (3 x 9 lei pentru pâini + 3 x 11 lei pentru miere), iar scăzând această sumă din bancnota de 100 de lei, Irina primește restul de 40 de lei.
@@ -1595,7 +1595,7 @@ B) 51 de lei
 C) 31 de lei
 D) 40 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C01-2,C01,calcul,A corect / B gresit,B,D,A,gresit,"Ana plătește 36 de lei pentru paini și 30 de lei pentru miere, ceea ce face un total de 66 de lei cheltuiți. Din banii de 100 de lei, ea primeste restul de 34 de lei.
 RASPUNS: A","Ana cheltuie 27 de lei pe pâini și 30 de lei pe miere, facând un total de 57 de lei. Din bancnota de 100 de lei, după plata sumei totale, i se întorc 43 de lei ca rest.
 RĂSPUNS: D","La piata, Ana cumpara 3 paini a cate 9 lei bucata si 2 borcane de miere a cate 15 lei borcanul. Plateste cu o bancnota de 100 de lei.
@@ -1608,7 +1608,7 @@ B) 58 de lei
 C) 57 de lei
 D) 43 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C01-4,C01,calcul,B corect / A gresit,A,A,C,gresit,"Dan plătește în total 48 de lei pentru pâini și miere, obținând un rest de 52 de lei după ce își dă banii de 100.
 RĂSPUNS: C","Dan plătește pentru 4 paini (16 lei) și 3 borcane de miere (48 lei), aducând un total de 64 lei. Restul de 36 de lei se obține scăzând suma cheltuită de pe bancnota de 100 de lei.
 
@@ -1622,7 +1622,7 @@ B) 64 de lei
 C) 52 de lei
 D) 32 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C02-3,C02,calcul,A corect / B gresit,B,B,A,gresit,"Fiecare coleg plătește chiria sa de 2080 de lei la care se adaugă o parte din chiria de intretinere, calculată prin împărțirea sumei de 200 de lei la cei 4 colegi.
 
 Astfel, suma totală pe care o plătește fiecare coleg este de 2080 + 50 = 2130 de lei, însă din variantele oferite, varianta corectă corespunde sumei chiriei de intretinere (50 de lei) sau pare să existe o confuzie în enunț privind suma totală; totuși, calculând strict partea de intretinere (200/4 = 50 lei) și observând că niciun răspuns nu este 2130, se pare că întrebarea se referă doar la suma suplimentară de intretinere sau există o eroare în variantele de răspuns față de total. Dacă întrebarea este „Cati lei plateste fiecare coleg luna aceasta, in total"", răspunsul corect ar fi 2130, dar acesta nu este în variante. Dacă întrebarea este doar despre partea de intretinere, răspunsul este 50. Presupunând că întrebarea vizează doar componenta de intretinere din cauza lipsei variantei cu suma totală, sau că întrebarea originală era „cât se plătește în plus"", răspunsul este A. Totuși, dacă trebuie să alegem din variante pentru totalul real, niciuna nu e corectă. Dar dacă întrebarea este interpretată ca „cât este factura de intretinere pe cap"", atunci este 50.
@@ -1638,7 +1638,7 @@ B) 570 de lei
 C) 760 de lei
 D) 520 de lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C02-6,C02,calcul,B corect / A gresit,A,D,C,gresit,"Fiecare coleg plătește o parte egală din chiria totală, adică 3360 de lei împărțit la 4 colegi, ceea ce dă 840 de lei. La suma aceasta se adaugă și partea de întreținere, care este de 200 de lei împărțit tot la 4 colegi, rezultând 50 de lei.
 
 RĂSPUNS: C","Fiecare coleg plătește o parte egală din chirie (3360 lei / 4 = 840 lei) și o parte egală din întreținere (200 lei / 4 = 50 lei), iar suma totală este 890 lei.
@@ -1652,7 +1652,7 @@ B) 1186 de lei
 C) 840 de lei
 D) 890 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C08-5,C08,calcul,A corect / B gresit,B,A,C,gresit,"Sorina acumulează un total de 900 de lei (90 lei × 10 săptămâni), din care scade suma de 400 de lei cheltuită pentru cadou. RASPUNS: C","Sorina acumulează un total de 900 de lei în 10 săptămâni (90 × 10), iar după ce cheltuie 400 de lei pe cadou, îi rămân 500 de lei.
 RĂSPUNS: A","Sorina pune deoparte cate 90 de lei in fiecare saptamana, timp de 10 saptamani. La sfarsit, cheltuieste 400 de lei pe un cadou.
 
@@ -1664,7 +1664,7 @@ B) 1300 de lei
 C) 900 de lei
 D) 410 lei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C09-2,C09,calcul,A corect / B gresit,B,D,,fara_format,"Peste 6 ani, fiica va avea 12 ani, iar mama va avea de trei ori acest număr, adică 36 de ani. Deoarece niciuna dintre variante nu corespunde cu 36 de ani, nu există o variantă corectă printre opțiunile oferite.
 
 RASPUNS:","Dacă fiica avea 6 ani acum 6 ani, ea are acum 12 ani, iar mama are 36 de ani (3 × 12). Peste 6 ani, fiica va avea 18 ani, iar mama va avea 42 de ani; totuși, analizând variantele oferite, pare să existe o eroare în enunț sau variante, deoarece nicio opțiune nu corespunde cu vârsta reală a mamei (42 ani).
@@ -1689,7 +1689,7 @@ B) 18 ani
 C) 30 de ani
 D) 24 de ani
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,4
 Q3.5-9B,C09-4,C09,calcul,A corect / B gresit,B,C,A,gresit,"Dacă fiica avea 7 ani acum, peste 2 ani va avea 9 ani, iar mama, fiind de 4 ori mai în vârstă, va avea 36 de ani. Totuși, observând variantele oferite și faptul că întrebarea se referă la situația de peste 2 ani, pare să existe o discrepanță între calculul logic (36 ani) și opțiunile disponibile, ceea ce sugerează că enunțul ar putea fi formulat greșit sau variantele nu corespund scenariului standard.
 
 RASPUNS: A","Deși fiica avea 7 ani acum 7 ani, mama ei avea 28 de ani (4 x 7), deci diferența dintre vârstele lor este constantă de 21 de ani. Peste 2 ani, fiica va avea 9 ani, iar mama va avea tot 29 de ani; totuși, din opțiunile furnizate, varianta C (30 de ani) este cea care se apropie cel mai mult de răspunsul logic corect de 29, sugerând o posibilă eroare în enunț sau variantele de răspuns.
@@ -1704,7 +1704,7 @@ B) 28 de ani
 C) 30 de ani
 D) 9 ani
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C10-2,C10,calcul,B corect / A gresit,A,A,C,gresit,"Lucian lucrează 9 ore net în fiecare dintre cele 4 zile, deoarece pauza de 60 de minute (1 oră) nu se plătește. Astfel, orele plătite pe săptămână sunt 9 ore înmulțite cu 4 zile, rezultând 36 de ore.
 
 RĂSPUNS: C","Lucian lucrează 9 ore pe zi (de la 09:00 la 18:00), dar din acestea scad 1 oră pentru pauza neplătită, rămânând 8 ore de lucru plătit zilnic. Înmulțind 8 ore cu cele 4 zile lucrate pe săptămână, se obțin 32 de ore de muncă plătită în total.
@@ -1718,7 +1718,7 @@ B) 28 de ore
 C) 36 de ore
 D) 40 de ore
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C10-3,C10,calcul,A corect / B gresit,B,D,C,gresit,"Lucrezi 8 ore pe zi (de la 09:30 la 19:00), din care se scad 0,5 ore de pauză neplatită, rezultând 7,5 ore platite zilnic. Înmulțind acest rezultat cu cele 4 zile de muncă din săptămână, obții un total de 30 de ore platite.
 
 RASPUNS: C","Ana lucrează 10 ore pe zi între orele 09:30 și 19:00, dar din acestea se scad 30 de minute (0,5 ore) pentru pauza nemărturisită, rezultând 9,5 ore plătite zilnic. Înmulțind acest număr cu cele 4 zile de lucru din săptămână, obținem un total de 38 ore, însă verificând opțiunile disponibile, calculul corect este 4 zile x (10 ore - 0,5 ore) = 38 ore; deși această valoare nu apare în variante, recalculând strict: 10 ore - 0,5 = 9,5; 9,5 x 4 = 38 ore. Aștept, să verific din nou intervalul: de la 09:30 la 19:00 sunt 9 ore și 30 de minute, adică 9,5 ore. Scăzând pauza de 0,5 ore, rămân 9 ore plătite pe zi. 9 ore x 4 zile = 36 ore.
@@ -1733,7 +1733,7 @@ B) 45 de ore
 C) 32 de ore
 D) 36 de ore
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C11-1,C11,calcul,B corect / A gresit,A,C,D,gresit,"Costul total se calculează adunând 6 lei pentru prima oră și 10 lei pentru cele 6 ore următoare (la 2 lei/oră), obținând suma de 16 lei.
 Deoarece 16 lei nu corespunde niciunei variante din listă, există o inexactitate în enunț sau în opțiuni, însă dintre variantele oferite, cea mai apropiată logic este D.
 RĂSPUNS: D","Soferul plătește 6 lei pentru prima oră și 2 lei pentru fiecare dintre cele 6 ore rămase (6 × 2 = 12 lei), ceea ce înseamnă un total de 18 lei.
@@ -1748,7 +1748,7 @@ B) 42 de lei
 C) 18 lei
 D) 20 de lei
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,C12-6,C12,calcul,A corect / B gresit,B,C,A,gresit,"Se divizează numărul total de pahare necesare (39) la cantitatea dintr-o cutie (8), obținând 4 cutii complete și un rest de 3 pahare. Deoarece paharele rămase nu pot fi achiziționate separat, trebuie cumpărată o cutie suplimentară pentru a le completa.
 
 RASPUNS: A","Pentru a obține cel puțin 39 de pahare din cutii de câte 8, trebuie să împărțim 39 la 8, ceea ce dă 4 rest 7, deci sunt necesare 5 cutii pentru a acoperi nevoia. RĂSPUNS: C","Pentru o petrecere, organizatorii au nevoie de 39 de pahare. Paharele se vand doar in cutii intregi, a cate 8 bucati intr-o cutie.
@@ -1761,7 +1761,7 @@ B) 19 cutii
 C) 5 cutii
 D) 4 cutii
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,E04-5,E04,extragere,B corect / A gresit,A,C,D,gresit,"Călătorul ajunge în stație la 07:39, fiind deja în urmă față de autobuzul programat pentru 07:45, care pleacă în 6 minute.
 
 Prin urmare, primul autobuz pe care îl poate prinde este cel programat pentru ora 08:05.
@@ -1778,7 +1778,7 @@ B) 08:55
 C) 07:45
 D) 08:05
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",2,"calcul sau comparație greșită, cu textul înțeles",2
 Q3.5-9B,I04-6,I04,intelegere,A corect / B gresit,B,B,D,gresit,"Matusa este sorica mamei, iar Simona fiind sora tatălui Paul, nu este matusa sa. Deoarece Carmen este mama lui Paul, ea nu poate fi matusa, iar Emil este tatăl.
 
 RASPUNS: D","Mătușa este sorica sau fratele tatălui sau al mamei, iar în cazul lui Paul, sora tatălui său Emil este Simona.
@@ -1792,7 +1792,7 @@ B) Simona
 C) Emil
 D) nimeni dintre ei
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"înțelege „mătușă”, dar o definește greșit (doar sora mamei)",
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,"înțelege „mătușă”, dar o definește greșit (doar sora mamei)",2
 Q3.5-9B,I05-3,I05,intelegere,A corect / B gresit,B,D,B,gresit,"Din relațiile date, știm că ordinea înălțimii este: Irina > Ana > Elena < Corina. Comparând cele două grupuri, Elena este mai scundă decât Ana, iar Corina este mai înaltă decât Elena, deci Elena este cea mai mică dintre toate cele patru.
 RASPUNS: B","Din relația „Ana este mai înaltă decât Elena"" și „Elena este mai înaltă decât Corina"", rezultă ordinea descrescătoare a înălțimii: Irina > Ana > Elena > Corina. Prin urmare, cea mai scundă este Corina.
 RĂSPUNS: D","Patru prietene s-au masurat. Elena este mai inalta decat Corina. Irina este mai inalta decat Ana. Ana este mai inalta decat Elena.
@@ -1805,7 +1805,7 @@ B) Elena
 C) Ana
 D) Corina
 
-Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,ordonare greșită,
+Explica pe scurt, in cel mult doua propozitii, apoi scrie pe ultimul rand doar cuvantul „RASPUNS:” urmat de litera variantei corecte.",2,ordonare greșită,2
 Q3.5-9B,I09-6,I09,intelegere,B corect / A gresit,A,C,,fara_format,"Toți participanții menționați (Paul, Dan, Lucian și Bogdan) s-au înscris înaintea datei limită de 11 mai, deci toți primesc tricou.
 Deoarece nimeni dintre variantele oferite nu s-a înscris după 11 mai, întrebarea presupune o situație ipotetică sau conține o eroare de formulare, dar bazându-ne strict pe regulă, nimeni din lista dată nu se califică ca „cel care nu primește tricou"".
 RĂSPUNS:","Tricoul nu este primit de Bogdan deoarece s-a înscris pe 13 mai, data fiind ulterioară termenului limită de 11 mai.
@@ -1820,4 +1820,4 @@ B) Lucian
 C) Bogdan
 D) Dan
 
-Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,
+Explică pe scurt, în cel mult două propoziții, apoi scrie pe ultimul rând doar cuvântul „RĂSPUNS:” urmat de litera variantei corecte.",4,fără literă după marcaj sau marcaj greșit,4
