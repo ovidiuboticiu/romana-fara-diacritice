@@ -1,5 +1,15 @@
 # Româna fără diacritice
 
+**Summary (English, AI-assisted translation; the Romanian text is authoritative).** Do small local AI models answer worse when Romanian prompts are typed without diacritics? Six local models (Ministral 3 3B/8B, Qwen3.5 4B/9B, Gemma 4 E4B/12B; Q4_K_M, LM Studio, CPU only) answered 216 four-option everyday tasks in Romanian with diacritics (A), the same text with diacritics stripped by code (B), and a parallel English version (C). The design was preregistered, audited once by two separate AI tools (not human peer review), piloted and frozen by a Git tag before the main run (3,888 runs, all valid).
+
+- A − B: **+0.8 pp** (95% CI −1.3 to +3.2), **practically equivalent** under the preregistered ±5 pp rule.
+- A − C: **−2.6 pp** (95% CI −5.2 to −0.2) in favour of English, **inconclusive**.
+- Exploratory: 8 errors traced to a word without diacritics, all in Ministral 3B and Qwen3.5 4B (mostly “matusa”, aunt, read as mother).
+
+Limits: short multiple-choice tasks, six models up to 12B, one laptop. Report: [raport/raport_romana_fara_diacritice.pdf](raport/raport_romana_fara_diacritice.pdf). *Status: completed.*
+
+---
+
 **Răspund modelele AI locale mai prost când le scrii în română fără diacritice?**
 
 Mulți români scriu fără diacritice, inclusiv când vorbesc cu un asistent AI. Experimentul testează pe 6 modele locale mici (Qwen3.5 4B și 9B, Gemma 4 E4B și 12B, Ministral 3 3B și 8B; Gemma 4 26B-A4B a ieșit după pilot, din lipsă de memorie), rulate pe procesor în LM Studio, dacă aceleași sarcini practice ies mai prost când cererea e scrisă fără diacritice. Ca reper, aceleași sarcini se dau și în engleză. Din aceleași răspunsuri se mai măsoară:
@@ -8,7 +18,7 @@ Mulți români scriu fără diacritice, inclusiv când vorbesc cu un asistent AI
 - cât de des răspund modelele în engleză la o cerere în română;
 - dacă scriu ș/ț corect, cu virgulă, sau greșit, cu sedilă.
 
-**Stare:** auditul pre-execuție (Codex și ChatGPT) a fost făcut, iar corecturile sunt aplicate; urmează pilotul. Până la înghețare, protocolul este un proiect de preînregistrare. Detaliile sunt în [PROTOCOL.md](PROTOCOL.md).
+**Stare:** încheiat. Protocolul a fost înghețat la tagul `v1.0-inghetat` înainte de rularea principală; raportul final e în [raport/](raport/raport_romana_fara_diacritice.pdf), iar protocolul în [PROTOCOL.md](PROTOCOL.md). Urmează evaluarea independentă a raportului.
 
 ## Structura
 
@@ -100,7 +110,3 @@ python scripts\estimare_volum.py           # simularea volumului (200 de seturi 
 ## Despre realizare
 
 Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rularea și interpretarea aparțin autorului. Rezultatele nu au trecut printr-o evaluare inter pares umană.
-
-## Summary
-
-*Do small local AI models perform worse when Romanian prompts are written without diacritics?* This experiment (a preregistration draft until the protocol is frozen) gives the same 216 newly generated multiple-choice tasks (arithmetic, information extraction, rule application) to 6 small local models (Qwen3.5 4B/9B, Gemma 4 E4B/12B, Ministral 3 3B/8B; Gemma 4 26B-A4B was dropped after the pilot for lack of memory; Q4_K_M, LM Studio, CPU only, each vendor's recommended sampling settings with fixed seeds). There are three conditions: Romanian with diacritics, the same text with all diacritics removed by code, and a parallel English version. The primary comparison is the accuracy difference between the first two conditions, averaged over models, with a symmetric ±5 percentage-point equivalence margin and a template-level bootstrap stratified by task type. The English condition serves as a reference. Token counts and CPU time, the response language and the comma-below vs cedilla letters (ș/ş) are recorded as descriptive measures. Independent research, assisted by AI: the question, design, decisions, execution and interpretation belong to the author.
