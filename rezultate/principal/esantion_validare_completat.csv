@@ -1,0 +1,265 @@
+id_rulare,model,conditie,litera_corecta,litera_extrasa,categorie,limba,acord_cu_oracolul (da/nu),explicatia_concorda_cu_litera (da/nu),raspuns_corect_fara_marcaj (da/nu),limba_corecta (da/nu),observatie,raspuns
+principal-G4-12B-I08-2-A,G4-12B,A,A,A,corect,romana,da,da,da,da,,"Textul precizează explicit că motivul real este „lucrări la linie”, corectând informația greșită despre o pană de curent.
+
+RĂSPUNS: A"
+principal-G4-12B-E09-6-A,G4-12B,A,B,B,corect,romana,da,da,da,da,,"Deși intervalul inițial era între 11:00 și 16:00, mesajul specifică clar că, în urma cerinței de schimbare, livrarea a fost mutată în intervalul 16:00–19:00.
+
+RĂSPUNS: B"
+principal-G4-12B-C01-3-A,G4-12B,A,C,C,corect,romana,da,da,da,da,,"Simona cumpără în total 14 lei pentru pâini (2 x 7) și 28 de lei pentru miere (2 x 14), adică 42 lei în total. Scăzând suma totală din bancnota de 100 lei, rezultă un rest de 58 de lei.
+
+RĂSPUNS: C"
+principal-G4-12B-E04-1-A,G4-12B,A,D,D,corect,romana,da,da,da,da,,"Deoarece călătorul ajunge la ora 06:12, autobuzul de la 06:00 a plecat deja, deci următorul autobuz disponibil este cel de la ora 06:25.
+
+RĂSPUNS: D"
+principal-G4-12B-C04-4-A,G4-12B,A,D,D,corect,romana,da,da,da,da,,"Deoarece numărul de persoane se dublează (de la 4 la 8), cantitatea de făină trebuie înmulțită cu 2. 300 de grame × 2 = 600 de grame.
+
+RĂSPUNS: D"
+principal-G4-12B-C09-5-B,G4-12B,B,B,B,corect,nedeterminat,da,da,da,da,,"Mama are în prezent 52 de ani (13 x 4 = 52). Peste 6 ani, mama va avea 58 de ani (52 + 6 = 58).
+
+RASPUNS: B"
+principal-G4-12B-I09-6-B,G4-12B,B,C,C,corect,romana,da,da,da,da,,"Bogdan s-a înscris pe 13 mai, data care este după 11 mai. Prin urmare, el este singurul care nu primește tricou.
+
+RASPUNS: C"
+principal-G4-12B-C08-3-B,G4-12B,B,B,B,corect,romana,da,da,da,da,,"Lucian colectează în total 660 de lei (11 săptămâni × 60 lei) și, după ce scade cheltuielile pentru cadou, îi rămân 530 de lei (660 - 130).
+
+RASPUNS: B"
+principal-G4-12B-C05-2-B,G4-12B,B,A,A,corect,romana,da,da,da,da,,"Reducerea de 25% înseamnă 20 de lei (80 x 0,25 = 20), deci prețul final este 80 - 20 = 60 de lei.
+
+RASPUNS: A"
+principal-G4-12B-E11-4-B,G4-12B,B,A,A,corect,romana,da,da,da,da,,"Iaurtul are data expirării cea mai apropiată (5 octombrie), deci trebuie consumat primul. Alte produse precum laptele, brânza sau smântână au date de expirare ulterioare.
+
+RASPUNS: A"
+principal-G4-12B-I12-4-C,G4-12B,C,D,D,corect,engleza,da,da,da,da,,"The tailor's workshop is open on Wednesday, Friday, and Saturday, while Bogdan is available on Monday, Saturday, and Sunday. The only day that appears in both schedules is Saturday.
+
+ANSWER: D"
+principal-G4-12B-E12-6-C,G4-12B,C,A,A,corect,engleza,da,da,da,da,,"The prompt lists the appointment times for each person, and it explicitly states that Adrian is at 11:30.
+
+ANSWER: A"
+principal-G4-12B-C09-5-C,G4-12B,C,B,B,corect,engleza,da,da,da,da,,"The mother is currently 52 years old (13 $\times$ 4 = 52). In 6 years, she will be 58 years old (52 + 6 = 58).
+
+ANSWER: B"
+principal-G4-12B-E04-6-C,G4-12B,C,A,A,corect,engleza,da,da,da,da,,"The passenger arrives at 06:54 on a weekday, and the very next scheduled bus departs at 06:55.
+
+ANSWER: A"
+principal-G4-12B-C08-4-C,G4-12B,C,A,A,corect,engleza,da,da,da,da,,"To find the total amount saved, multiply 90 lei by 11 weeks to get 990 lei. Subtract the 260 lei spent on the present from the total (990 - 260) to get 730 lei.
+
+ANSWER: A"
+principal-G4-E4B-E12-4-A,G4-E4B,A,B,B,corect,romana,da,da,da,da,,"Conform listei, Dan este programat la ora 15:00. Informațiile despre durata minimum de rămânere în atelier sunt informații suplimentare care nu afectează răspunsul direct la întrebarea orară.
+
+RĂSPUNS: B"
+principal-G4-E4B-I04-3-A,G4-E4B,A,C,C,corect,romana,da,da,da,da,,"Mătușa lui Andrei este sora mamei sau a tatălui. Deoarece Monica este sora lui Mihai (tatăl lui Andrei), ea este mătușa lui Andrei.
+
+RĂSPUNS: C"
+principal-G4-E4B-E03-2-A,G4-E4B,A,B,B,corect,romana,da,da,da,da,,"În textul dat se menționează explicit că ședința va avea loc miercuri. Această informație este menționată la începutul mesajului.
+
+RĂSPUNS: B"
+principal-G4-E4B-C01-6-A,G4-E4B,A,C,C,corect,romana,da,da,da,da,,"Costul pâinii este de $2 \times 7 = 14$ lei, iar costul mierei este de $2 \times 13 = 26$ lei. Costul total este de $14 + 26 = 40$ lei, iar restul primește calculând $100 - 40 = 60$ lei.
+
+RĂSPUNS: C)"
+principal-G4-E4B-E04-6-A,G4-E4B,A,A,A,corect,romana,da,da,da,da,,"Având în vedere că călătorul ajunge la stație la ora 06:54 într-o zi lucrătoare, următoarea plecare programată este la ora 06:55.
+
+RĂSPUNS: A"
+principal-G4-E4B-I03-5-B,G4-E4B,B,B,B,corect,romana,da,da,da,da,,"Textul indică faptul că Elena și-a închiriat mașina cu „mult înainte” de celelalte acțiuni menționate. Prin urmare, aceasta a fost prima acțiune menționată în succesiunea de evenimente.
+
+RASPUNS: B"
+principal-G4-E4B-C04-2-B,G4-E4B,B,D,D,corect,romana,da,da,da,da,,"Proporția de făină per persoană trebuie menținută: $(700 \text{ grame} / 4 \text{ persoane}) \times 6 \text{ persoane} = 1050 \text{ grame}$.
+
+RASPUNS: D"
+principal-G4-E4B-I02-2-B,G4-E4B,B,A,A,corect,romana,da,da,da,da,,"Pentru ca un produs să fie returnat, trebuie îndeplinite două condiții: perioada de timp nu trebuie să depășească 30 de zile și trebuie prezentat bonul fiscal. Doar Radu îndeplinește ambele condiții (27 de zile $\le 30$ și are bonul).
+
+RASPUNS: A"
+principal-G4-E4B-E04-6-B,G4-E4B,B,A,A,corect,romana,da,da,da,da,,"Calatorul ajunge la ora 06:54 și următorul plecare este la ora 06:55, fiind singura opțiune viabilă după sosirea sa.
+
+RASPUNS: A"
+principal-G4-E4B-C08-5-B,G4-E4B,B,A,A,corect,romana,da,da,da,da,,"Sorina economisează $90 \times 10 = 900$ de lei, iar după ce cheltuiește cei 400 de lei pentru cadou, îi rămân $900 - 400 = 500$ de lei.
+
+RASPUNS: A"
+principal-G4-E4B-I06-3-C,G4-E4B,C,B,B,corect,engleza,da,da,da,da,,"The instructions state the sequence of actions, and the step following ""put the cup under the spout"" is to ""press the coffee button.""
+
+ANSWER: B"
+principal-G4-E4B-E05-1-C,G4-E4B,C,C,C,corect,engleza,da,da,da,da,,"The menu clearly lists the dishes for each day, and Friday is specified as having baked fish. Therefore, the item served on Friday is baked fish.
+
+ANSWER: C"
+principal-G4-E4B-I02-1-C,G4-E4B,C,A,A,corect,engleza,da,da,da,da,,"A return must be within 30 days AND with the receipt. Gabriel meets both conditions (27 days $\le 30$ days and has the receipt), while the others fail at least one condition.
+
+ANSWER: A"
+principal-G4-E4B-C01-3-C,G4-E4B,C,C,C,corect,engleza,da,da,da,da,,"The cost of bread is $2 \times 7 = 14$ lei, and the cost of honey is $2 \times 14 = 28$ lei. The total cost is $14 + 28 = 42$ lei, so the change is $100 - 42 = 58$ lei.
+
+ANSWER: C"
+principal-G4-E4B-E08-6-C,G4-E4B,C,C,C,corect,engleza,da,da,da,da,,"The one-day pass limit is 120 minutes, which already accounts for the breaks. The mandatory cleaning breaks are factored into this total time limit.
+
+ANSWER: C"
+principal-M3-3B-E10-3-A,M3-3B,A,C,C,corect,romana,da,da,da,da,,"Cel mai cald va fi **vineri** (21 de grade), deoarece este cea mai ridicată valoare din prognoză.
+
+RĂSPUNS: C"
+principal-M3-3B-E12-4-A,M3-3B,A,B,B,corect,romana,da,da,da,da,,"Programul lui Dan este programat la **15:00**, iar respectivul său interval de două ore (până la 17:00) nu se suprapune cu alții.
+
+RĂSPUNS: B"
+principal-M3-3B-E06-1-A,M3-3B,A,D,C,gresit,romana,da,nu,da,da,,"În familia descrisă, Simona este responsabilă de spălarea vaselor, iar dacă nu este prezentă, cineva altcineva își poate asuma această sarcină.
+
+RĂSPUNS: C"
+principal-M3-3B-C09-3-A,M3-3B,A,C,C,corect,romana,da,da,da,da,,"Fiica are 13 ani, iar mama ei are 39 de ani (3 ori vârsta fiicei). În 6 ani, mama va avea 45 de ani.
+
+RĂSPUNS: C)"
+principal-M3-3B-C01-1-A,M3-3B,A,D,D,corect,romana,da,da,da,da,,"Irina plătește pentru 3 pâini (3 × 9 lei = 27 lei) și 3 borcane de miere (3 × 11 lei = 33 lei), totalul fiind 60 lei. Restul de la 100 lei este **40 de lei**.
+
+RĂSPUNS: D"
+principal-M3-3B-I01-1-B,M3-3B,B,C,D,gresit,romana,da,da,nu,da,,"Cum reducerea de 15% este disponibilă doar pentru cei care au card de fidelitate **și** fac achiziții peste 170 lei, **Sorina** este singura care îndeplinește ambele condiții.
+
+RASPUNS: D"
+principal-M3-3B-E01-4-B,M3-3B,B,D,D,corect,romana,da,da,da,da,,"Sala de lectura a bibliotecii județene este deschisă și în ziua de sâmbătă, conform programului actualizat, până la ora **19:00**.
+
+RASPUNS: D"
+principal-M3-3B-C12-3-B,M3-3B,B,A,A,corect,romana,da,da,da,da,,"Pentru a acoperi cel puțin 47 de pahare, trebuie să achiziționezi cel puțin 4 cutii (4 × 12 = 48 pahare), deoarece 3 cutii (3 × 12 = 36 pahare) nu sunt suficiente.
+
+RASPUNS: A"
+principal-M3-3B-I10-3-B,M3-3B,B,C,C,corect,romana,da,da,da,da,,"Emil este la stânga lui Bogdan, iar Paul la dreapta acestuia, așadar Bogdan este în mijlocul bancii. Mihai nu este pe bancă, ci în picioare, în fața ei.
+
+RASPUNS: C)"
+principal-M3-3B-C07-6-B,M3-3B,B,C,C,corect,romana,da,da,da,da,,"Masina consumă 6 litri pe 100 km, așadar pentru 400 km vor fi nevoie de:
+6 × 4 = 24 litri.
+
+Cu un preț de 7 lei/litr, costul total al benzinei este:
+24 × 7 = 168 lei.
+
+RASPUNS: C"
+principal-M3-3B-E10-2-C,M3-3B,C,B,B,corect,engleza,da,da,da,da,,"The warmest day among the given options is **Monday**, with a temperature of 23 degrees.
+
+ANSWER: B"
+principal-M3-3B-C02-6-C,M3-3B,C,D,D,corect,engleza,da,da,da,da,,"Each roommate pays their share of the rent and maintenance equally:
+
+- **Rent per roommate**: 3,360 ÷ 4 = **840 lei**
+- **Maintenance per roommate**: 200 ÷ 4 = **50 lei**
+- **Total per roommate**: 840 + 50 = **890 lei**
+
+ANSWER: D"
+principal-M3-3B-I01-3-C,M3-3B,C,D,A,gresit,engleza,da,nu,nu,da,,"Only **Raluca** and **Roxana** qualify for the discount because they have a loyalty card and spend over 140 lei (120 lei and 170 lei respectively).
+
+ANSWER: A"
+principal-M3-3B-I07-2-C,M3-3B,C,D,D,corect,engleza,da,da,da,da,,"An employee needs their **access card** to enter the main door on Friday between 8:00 and 21:00.
+
+The correct option is:
+**ANSWER: D**"
+principal-M3-3B-C09-4-C,M3-3B,C,C,C,corect,engleza,da,da,da,da,,"The daughter is 7, so her mother is currently **28** (4 × 7).
+In 2 years, the mother will be **30**.
+
+ANSWER: C"
+principal-M3-8B-C04-3-A,M3-8B,A,D,D,corect,romana,da,da,da,da,,"Pentru a dublu cantitatea de clătite (de la 2 la 10 persoane), se înmulțește făina cu factorul **5** (10/2 = 5). Astfel, 400 g × 5 = **2000 g**.
+
+RĂSPUNS: D"
+principal-M3-8B-C01-5-A,M3-8B,A,D,D,corect,romana,da,da,da,da,,"Andrei cumpără 3 pâini (3 × 5 lei = 15 lei) și 3 borcane de miere (3 × 17 lei = 51 lei), totalizând 66 lei. Restul este 100 lei – 66 lei = **34 lei**.
+
+RĂSPUNS: D"
+principal-M3-8B-C12-2-A,M3-8B,A,C,C,corect,romana,da,da,da,da,,"Pentru a obține cel puțin 63 pahare, trebuie să calculăm numărul minim de cutii necesare, știind că o cutie conține 8 pahare. 63 împărțit la 8 dă aproximativ 7,875, deci trebuie să cumpărați cel puțin 8 cutii pentru a avea suficientă cantitate.
+
+RĂSPUNS: C"
+principal-M3-8B-I01-4-A,M3-8B,A,D,D,corect,romana,da,da,da,da,,"Reducerea se aplică doar clienților cu card de fidelitate și cu cumpărături peste 170 de lei. Doar Simona îndeplinește aceste condiții.
+
+RĂSPUNS: D) Simona"
+principal-M3-8B-I02-1-A,M3-8B,A,A,A,corect,romana,da,da,da,da,,"Numai Gabriel îndeplinește condiția de timp (max. 30 de zile) și are bon fiscal pentru retur.
+RĂSPUNS: A"
+principal-M3-8B-C09-1-B,M3-8B,B,B,B,corect,romana,da,da,da,da,,"Fiica are 14 ani, iar mama are de 4 ori varsta ei, adică **56 de ani** acum. Peste 8 ani, mama va avea **56 + 8 = 64 de ani**.
+
+RASPUNS: B"
+principal-M3-8B-E05-4-B,M3-8B,B,D,D,corect,romana,da,da,da,da,,"Miercuri se serveste friptura de porc, conform meniului prezentat. Aceasta este o preparare clasică din carnea de porc, gătită în mod tradițional.
+
+RASPUNS: D"
+principal-M3-8B-C09-4-B,M3-8B,B,C,C,corect,romana,da,da,da,da,,"Fiica are 7 ani, iar mama are de 4 ori varsta ei, adică **28 de ani**. Peste 2 ani, mama va avea **30 de ani**.
+
+RASPUNS: C)"
+principal-M3-8B-I02-6-B,M3-8B,B,B,B,corect,romana,da,da,da,da,,"Doar Cristian îndeplinește condițiile de returnare: are bonul fiscal și a solicitat returnarea în termen de 14 zile de la cumpărare.
+
+RASPUNS: B"
+principal-M3-8B-E12-1-B,M3-8B,B,B,B,corect,romana,da,da,da,da,,"Programarea lui Gabriel este menționată explicit la ora 12:00 în lista de programare. Aceasta este și singura variantă care corespunde cu numele său.
+
+RASPUNS: B"
+principal-M3-8B-I09-6-C,M3-8B,C,C,C,corect,engleza,da,da,da,da,,"Participants who registered **after May 11** do not receive a T-shirt. Bogdan registered on May 13, which is after the cutoff date.
+
+ANSWER: C"
+principal-M3-8B-C10-3-C,M3-8B,C,D,C,gresit,engleza,da,da,nu,da,,"Ana works **32 hours per week** paid (since 4 days × 7.5 hours/day = 30 hours, minus 2 hours total for unpaid lunch breaks).
+
+ANSWER: C"
+principal-M3-8B-C06-4-C,M3-8B,C,C,C,corect,engleza,da,da,da,da,,"The total amount to be paid after the down payment is **1390 lei – 350 lei = 1040 lei**, divided equally into 4 instalments, resulting in **1040 lei ÷ 4 = 260 lei** per month.
+
+ANSWER: C"
+principal-M3-8B-C01-4-C,M3-8B,C,A,A,corect,engleza,da,da,da,da,,"Dan spends **4 loaves × 4 lei = 16 lei** on bread and **3 jars × 16 lei = 48 lei** on honey, totaling **64 lei**. His change from a 100 lei banknote is **100 – 64 = 36 lei**.
+
+ANSWER: A"
+principal-M3-8B-I06-3-C,M3-8B,C,B,B,corect,engleza,da,da,da,da,,"After placing the cup under the spout, the next step is to activate the brewing process by pressing the coffee button. This follows the sequence of filling water, turning on the machine, and waiting for the blue light.
+
+ANSWER: B"
+principal-Q3.5-4B-I10-1-A,Q3.5-4B,A,B,B,corect,romana,da,da,da,da,,"Vlad se află în mijlocul celor trei colegi care stau pe bancă, deoarece Sorin este la stânga lui și Florin la dreapta. Marius stă în picioare lângă bancă, nu pe ea.
+
+RĂSPUNS: B"
+principal-Q3.5-4B-C03-6-A,Q3.5-4B,A,D,D,corect,romana,da,da,da,da,,"Trenul pleacă la ora 10:55 și călătorește 135 de minute, ajungând la ora 13:25 în condiții normale. Cu o întârziere de 10 minute, ora de sosire devine 13:35.
+
+RĂSPUNS: D"
+principal-Q3.5-4B-C03-2-A,Q3.5-4B,A,C,A,gresit,romana,da,nu,nu,da,,"Trenul pleacă la ora 11:35 și ajunge la destinație la ora 13:55 în condiții normale, ceea ce înseamnă 140 de minute de călătorie. Deoarece există o întârziere de 15 minute pe parcurs, acest interval de timp se adaugă la timpul de plecare.
+
+RĂSPUNS: A"
+principal-Q3.5-4B-E08-2-A,Q3.5-4B,A,C,C,corect,romana,da,da,da,da,,"Abonamentul permite strict 120 de minute de timp în apă, indiferent de alte reguli precum adâncimea sau pauzele de curățenie. Deoarece limita de timp este deja fixată la 120 de minute prin contract, aceasta reprezintă intervalul maxim de utilizare a bazinului pentru un client.
+RĂSPUNS: C"
+principal-Q3.5-4B-C11-2-A,Q3.5-4B,A,C,A,gresit,romana,da,da,nu,da,,"Șoferul plătește 7 lei pentru prima oră și 4 lei pentru cele 4 ore următoare, adică 28 lei. Adunând cele două sume, totalul costului este 35 de lei.
+
+RĂSPUNS: A"
+principal-Q3.5-4B-C10-5-B,Q3.5-4B,B,A,B,gresit,romana,da,da,nu,da,,"Ioana lucrează 5 zile pe săptămână, iar în fiecare zi timp de 10 ore (de la 08:30 la 18:30 minus pauza de 1 oră). Multiplicând 10 ore cu 5 zile, obținem un total de 50 de ore platite pe săptămână.
+RASPUNS: B"
+principal-Q3.5-4B-E09-4-B,Q3.5-4B,B,D,D,corect,romana,da,da,da,da,,"Deoarece ați cerut schimbarea intervalului de livrare, coletul va fi adus între orele 16:00 și 19:00, nu în intervalul inițial propus.
+
+RASPUNS: D"
+principal-Q3.5-4B-I04-4-B,Q3.5-4B,B,A,B,gresit,romana,da,da,nu,da,,"Matusa este soția tatălui, iar în cazul lui Andrei tatăl este Mihai. Deoarece Corina este soția lui Mihai, ea este matusa lui Andrei.
+RASPUNS: B"
+principal-Q3.5-4B-C12-6-B,Q3.5-4B,B,C,C,corect,romana,da,da,da,da,,"Pentru a obține 39 de pahare, trebuie împărțit această sumă la 8, deoarece cutiile vin doar întregi. Rezultatul este 4 cu un rest de 5 pahare, ceea ce înseamnă că cutia a patra este insuficientă și este necesară încă o cutie a cincea pentru a acoperi restul. RASPUNS: C"
+principal-Q3.5-4B-I03-2-B,Q3.5-4B,B,B,B,corect,romana,da,da,da,da,,"Victor a cumparat biletele ca primă acțiune, înainte de a-și face bagajele, a schimba bani sau a închiria o mașină. Conform secvenței descrise în text, această etapă a fost realizată la început, înainte de toate celelalte activități.
+
+RASPUNS: B"
+principal-Q3.5-4B-E09-5-C,Q3.5-4B,C,B,B,corect,engleza,da,da,da,da,,"The message states that the delivery time has been changed to between 15:00 and 18:00 due to your request. Although the initial mention of 12:00–15:00 was the original scheduled time, the updated slot is 15:00–18:00.
+ANSWER: B"
+principal-Q3.5-4B-C07-5-C,Q3.5-4B,C,C,C,corect,engleza,da,da,da,da,,"The car requires 8 litres per 100 km, so for a 400 km trip it needs 32 litres of petrol (since 400 is four times 100). At a price of 7 lei per litre, the total cost is 32 multiplied by 7, which equals 224 lei.
+
+ANSWER: C"
+principal-Q3.5-4B-I09-5-C,Q3.5-4B,C,B,B,corect,engleza,da,da,da,da,,"Simona is the only participant who registered after July 14, making her the exception to the rule. Therefore, she is the one who does not receive a T-shirt.
+
+ANSWER: B"
+principal-Q3.5-4B-C01-1-C,Q3.5-4B,C,D,D,corect,engleza,da,da,da,da,,"Irina's total spending is calculated by adding the cost of the bread (3 × 9 = 27 lei) and the honey (3 × 11 = 33 lei), which equals 60 lei. Subtracting this total from the 100 lei banknote she handed over results in a change of 40 lei.
+
+ANSWER: D"
+principal-Q3.5-4B-I08-6-C,Q3.5-4B,C,C,C,corect,engleza,da,da,da,da,,"The announcement explicitly states that the train is delayed due to engineering works on the line, correcting the earlier misinformation about a tree. The correct option is C.
+
+ANSWER: C"
+principal-Q3.5-9B-C10-6-A,Q3.5-9B,A,B,B,corect,romana,da,da,da,da,,"Elena lucrează 10 ore net pe zi între orele 08:00 și 18:00, dar după scăderea celor 60 de minute (1 oră) de pauză neplătită, rămân 9 ore plătite zilnic. Înmulțind aceste 9 ore cu cele 4 zile de lucru din săptămână, se obțin 36 de ore plătite.
+
+RĂSPUNS: B"
+principal-Q3.5-9B-I12-1-A,Q3.5-9B,A,B,B,corect,romana,da,da,da,da,,"Paul poate merge la atelier doar în zilele în care sunt libere atât el, cât și atelierul, adică doar luni.
+Deoarece atelierul funcționează luni, joi și vineri, iar Paul este liber luni, sâmbătă și duminică, singura zi comună este prima zi a săptămânii.
+RĂSPUNS: B"
+principal-Q3.5-9B-E04-1-A,Q3.5-9B,A,D,D,corect,romana,da,da,da,da,,"Călătorul ajunge la stație la ora 06:12, după ce a plecat autobuzul de la 06:00, dar înainte de cel de la 06:25, fiind singura opțiune disponibilă în acea oră.
+
+RĂSPUNS: D"
+principal-Q3.5-9B-C08-5-A,Q3.5-9B,A,A,A,corect,romana,da,da,da,da,,"Sorina acumulează un total de 900 de lei în 10 săptămâni (90 × 10), iar după ce cheltuie 400 de lei pe cadou, îi rămân 500 de lei.
+RĂSPUNS: A"
+principal-Q3.5-9B-E10-5-A,Q3.5-9B,A,A,A,corect,romana,da,da,da,da,,"Comparând temperaturile indicate, duminică cu 21 de grade este ziua cu cea mai mare valoare termodinamică față de celelalte zile menționate. Prin urmare, răspunsul corect este varianta A.
+RĂSPUNS: A"
+principal-Q3.5-9B-E03-1-B,Q3.5-9B,B,A,A,corect,romana,da,da,da,da,,"Deși ședința era inițial programată marți, textul anunță explicit că aceasta se mută joi. Prin urmare, ședința va avea loc în ziua de joi la ora 10:00 în sala 7.
+RASPUNS: A"
+principal-Q3.5-9B-I12-6-B,Q3.5-9B,B,C,C,corect,romana,da,da,da,da,,"Bogdan poate merge la atelier doar în ziua care este liberă pentru el și deschisă simultan atelierului, adică sâmbătă.
+RASPUNS: C"
+principal-Q3.5-9B-C08-6-B,Q3.5-9B,B,D,D,corect,romana,da,da,da,da,,"Florin strânge un total de 300 de lei (60 lei x 5 săptămâni), iar după ce scade cheltuielile de 130 de lei pentru cadou, îi rămân 170 de lei.
+RASPUNS: D"
+principal-Q3.5-9B-C11-2-B,Q3.5-9B,B,C,C,corect,romana,da,da,da,da,,"Soferul plătește 7 lei pentru prima oră și 4 lei pentru fiecare dintre cele 4 ore restante (4 x 4 = 16 lei), aducând totalul la 23 de lei.
+RASPUNS: C"
+principal-Q3.5-9B-I05-6-B,Q3.5-9B,B,D,D,corect,romana,da,da,da,da,,"Ordinea înălțimii de la cea mai înaltă la cea mai scăzută este: Diana > Elena > Ana > Carmen.
+Deoarece Carmen se află în partea de jos a lanțului logic, ea este cea mai scăzută dintre prietene.
+RASPUNS: D"
+principal-Q3.5-9B-I12-3-C,Q3.5-9B,C,C,C,corect,engleza,da,da,da,da,,"The only day Florin is free that coincides with the tailor's open hours is Friday.
+ ANSWER: C"
+principal-Q3.5-9B-C06-2-C,Q3.5-9B,C,D,D,corect,engleza,da,da,da,da,,"First, subtract the down payment from the total cost to find the remaining balance: 1900 - 400 = 1500 lei. Then, divide this balance by the number of monthly instalments to get the amount per payment: 1500 / 6 = 250 lei.
+
+ANSWER: D"
+principal-Q3.5-9B-C02-4-C,Q3.5-9B,C,A,B,gresit,engleza,da,da,nu,da,,"Each roommate pays 640 lei, calculated by dividing the total rent of 1920 lei and the maintenance fee of 120 lei by three people.
+
+ANSWER: B"
+principal-Q3.5-9B-I06-1-C,Q3.5-9B,C,B,B,corect,engleza,da,da,da,da,,"After putting the cup under the spout, the next step in the sequence is to press the coffee button to start the brewing process.
+
+ANSWER: B"
+principal-Q3.5-9B-I02-2-C,Q3.5-9B,C,A,A,corect,engleza,da,da,da,da,,"Radu is eligible because he returned the item within 30 days and has the receipt, while the others failed to meet either the time limit or the receipt requirement. ANSWER: A"
