@@ -1,0 +1,668 @@
+{
+ "sha256_manifest": "d34e3ef2236dae9af5f9e3f0740908ba0b903189978afc578dd8d54011c5568c",
+ "sha256_rulari": "2eb4e0d3c44e5663e4e47083d0d8f459d83079c4c9ad3eeebb86c63f6e2b669f",
+ "modele": [
+  "M3-3B",
+  "Q3.5-4B",
+  "G4-E4B",
+  "M3-8B",
+  "Q3.5-9B",
+  "G4-12B"
+ ],
+ "rulari_plan": 3888,
+ "invalide_definitiv": 0,
+ "afectat_de_infrastructura": false,
+ "prag_pp": 5.0,
+ "bootstrap": {
+  "b": 10000,
+  "seed": 20261203,
+  "unitate": "sablon",
+  "stratificat": {
+   "calcul": 12,
+   "extragere": 12,
+   "intelegere": 12
+  }
+ },
+ "comparatii": {
+  "A-B": {
+   "descriere": "principală (Q01): cu diacritice − fără diacritice",
+   "estimare_pp": 0.7716049382716049,
+   "ic95_pp": [
+    -1.3117283950617284,
+    3.240740740740741
+   ],
+   "verdict": "practic echivalente",
+   "verdict_text": "practic echivalente: intervalul cuprinde doar diferențe sub ±5 pp",
+   "replici_neestimabile": 0,
+   "modele_afectate": [],
+   "limite_extreme_pp": {
+    "in_favoarea_A": 0.7716049382716049,
+    "in_favoarea_B": 0.7716049382716049
+   },
+   "pe_model_descriptiv": {
+    "M3-3B": {
+     "estimare": 6.018518518518518,
+     "ic95": [
+      -1.3888888888888888,
+      13.88888888888889
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 27,
+     "discordante_minus": 14,
+     "verdict": "neconcludent"
+    },
+    "Q3.5-4B": {
+     "estimare": -1.3888888888888888,
+     "ic95": [
+      -7.87037037037037,
+      5.092592592592593
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 12,
+     "discordante_minus": 15,
+     "verdict": "neconcludent"
+    },
+    "G4-E4B": {
+     "estimare": -0.46296296296296297,
+     "ic95": [
+      -3.240740740740741,
+      2.7777777777777777
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 6,
+     "discordante_minus": 7,
+     "verdict": "practic echivalente"
+    },
+    "M3-8B": {
+     "estimare": 0.0,
+     "ic95": [
+      -3.7037037037037037,
+      3.7037037037037037
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 7,
+     "discordante_minus": 7,
+     "verdict": "practic echivalente"
+    },
+    "Q3.5-9B": {
+     "estimare": 1.8518518518518519,
+     "ic95": [
+      -0.9259259259259259,
+      4.62962962962963
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 10,
+     "discordante_minus": 6,
+     "verdict": "practic echivalente"
+    },
+    "G4-12B": {
+     "estimare": -1.3888888888888888,
+     "ic95": [
+      -5.555555555555555,
+      1.3888888888888888
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 3,
+     "discordante_minus": 6,
+     "verdict": "neconcludent"
+    }
+   },
+   "exploratoriu_pe_tip": {
+    "calcul": 1.3888888888888886,
+    "extragere": -0.23148148148148148,
+    "intelegere": 1.1574074074074074
+   }
+  },
+  "A-C": {
+   "descriere": "secundară confirmatorie (Q02): versiunea română cu diacritice − versiunea engleză",
+   "estimare_pp": -2.623456790123457,
+   "ic95_pp": [
+    -5.246913580246914,
+    -0.15432098765432095
+   ],
+   "verdict": "neconcludent",
+   "verdict_text": "neconcludent",
+   "replici_neestimabile": 0,
+   "modele_afectate": [],
+   "limite_extreme_pp": {
+    "in_favoarea_A": -2.623456790123457,
+    "in_favoarea_C": -2.623456790123457
+   },
+   "pe_model_descriptiv": {
+    "M3-3B": {
+     "estimare": -4.62962962962963,
+     "ic95": [
+      -11.11111111111111,
+      1.8518518518518519
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 17,
+     "discordante_minus": 27,
+     "verdict": "neconcludent"
+    },
+    "Q3.5-4B": {
+     "estimare": -7.87037037037037,
+     "ic95": [
+      -14.351851851851851,
+      -1.8518518518518519
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 6,
+     "discordante_minus": 23,
+     "verdict": "a doua conditie mai buna"
+    },
+    "G4-E4B": {
+     "estimare": 0.0,
+     "ic95": [
+      -4.166666666666667,
+      4.166666666666667
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 8,
+     "discordante_minus": 8,
+     "verdict": "practic echivalente"
+    },
+    "M3-8B": {
+     "estimare": 0.9259259259259259,
+     "ic95": [
+      -3.240740740740741,
+      5.555555555555555
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 9,
+     "discordante_minus": 7,
+     "verdict": "neconcludent"
+    },
+    "Q3.5-9B": {
+     "estimare": -3.7037037037037037,
+     "ic95": [
+      -6.944444444444445,
+      -0.9259259259259259
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 3,
+     "discordante_minus": 11,
+     "verdict": "neconcludent"
+    },
+    "G4-12B": {
+     "estimare": -0.46296296296296297,
+     "ic95": [
+      -5.092592592592593,
+      3.240740740740741
+     ],
+     "replici_neestimabile": 0,
+     "planificate": 216,
+     "perechi": 216,
+     "pierdute": 0,
+     "discordante_plus": 6,
+     "discordante_minus": 7,
+     "verdict": "neconcludent"
+    }
+   },
+   "exploratoriu_pe_tip": {
+    "calcul": -0.6944444444444445,
+    "extragere": -1.8518518518518519,
+    "intelegere": -5.324074074074074
+   }
+  }
+ },
+ "descriptive": {
+  "M3-3B|A": {
+   "n": 216,
+   "categorii": {
+    "gresit": 31,
+    "corect": 183,
+    "trunchiat": 1,
+    "fara_format": 1
+   },
+   "acuratete_pct": 84.72222222222223,
+   "litera_recunoscuta_pct": 99.07407407407408,
+   "acuratete_printre_recunoscute_pct": 85.51401869158879,
+   "oprite_la_limita": 1,
+   "tokeni_prompt_medie": 701.9722222222222,
+   "tokeni_completare_medie": 62.074074074074076,
+   "durata_medie_s": 6.874194444444444,
+   "tokeni_s_medie": 14.02113297279261,
+   "limba": {
+    "romana": 213,
+    "nedeterminat": 3
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 169,
+   "raspunsuri_cu_diacritice": 213
+  },
+  "M3-3B|B": {
+   "n": 216,
+   "categorii": {
+    "corect": 170,
+    "gresit": 45,
+    "fara_format": 1
+   },
+   "acuratete_pct": 78.70370370370371,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 79.06976744186046,
+   "oprite_la_limita": 1,
+   "tokeni_prompt_medie": 694.5462962962963,
+   "tokeni_completare_medie": 69.11111111111111,
+   "durata_medie_s": 7.312481481481481,
+   "tokeni_s_medie": 14.001104459237332,
+   "limba": {
+    "romana": 214,
+    "engleza": 1,
+    "amestec": 1
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 171,
+   "raspunsuri_cu_diacritice": 211
+  },
+  "M3-3B|C": {
+   "n": 216,
+   "categorii": {
+    "gresit": 22,
+    "corect": 193,
+    "fara_format": 1
+   },
+   "acuratete_pct": 89.35185185185185,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 89.76744186046511,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 659.5185185185185,
+   "tokeni_completare_medie": 41.06481481481482,
+   "durata_medie_s": 4.805083333333333,
+   "tokeni_s_medie": 13.939068890187748,
+   "limba": {
+    "engleza": 214,
+    "nedeterminat": 2
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 0,
+   "raspunsuri_cu_diacritice": 0
+  },
+  "Q3.5-4B|A": {
+   "n": 216,
+   "categorii": {
+    "corect": 191,
+    "gresit": 23,
+    "fara_format": 2
+   },
+   "acuratete_pct": 88.42592592592592,
+   "litera_recunoscuta_pct": 99.07407407407408,
+   "acuratete_printre_recunoscute_pct": 89.25233644859813,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 175.18055555555554,
+   "tokeni_completare_medie": 68.83333333333333,
+   "durata_medie_s": 8.54523611111111,
+   "tokeni_s_medie": 11.568765674929283,
+   "limba": {
+    "romana": 215,
+    "nedeterminat": 1
+   },
+   "raspunsuri_cu_sedila": 1,
+   "raspunsuri_cu_virgula": 196,
+   "raspunsuri_cu_diacritice": 214
+  },
+  "Q3.5-4B|B": {
+   "n": 216,
+   "categorii": {
+    "corect": 194,
+    "gresit": 20,
+    "fara_format": 2
+   },
+   "acuratete_pct": 89.81481481481481,
+   "litera_recunoscuta_pct": 99.07407407407408,
+   "acuratete_printre_recunoscute_pct": 90.65420560747664,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 167.62037037037038,
+   "tokeni_completare_medie": 71.55555555555556,
+   "durata_medie_s": 8.661601851851852,
+   "tokeni_s_medie": 11.594015552851317,
+   "limba": {
+    "romana": 215,
+    "nedeterminat": 1
+   },
+   "raspunsuri_cu_sedila": 4,
+   "raspunsuri_cu_virgula": 185,
+   "raspunsuri_cu_diacritice": 209
+  },
+  "Q3.5-4B|C": {
+   "n": 216,
+   "categorii": {
+    "corect": 208,
+    "fara_format": 1,
+    "gresit": 7
+   },
+   "acuratete_pct": 96.29629629629629,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 96.74418604651163,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 137.90740740740742,
+   "tokeni_completare_medie": 57.504629629629626,
+   "durata_medie_s": 7.075421296296296,
+   "tokeni_s_medie": 11.544262465606195,
+   "limba": {
+    "engleza": 216
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 0,
+   "raspunsuri_cu_diacritice": 0
+  },
+  "G4-E4B|A": {
+   "n": 216,
+   "categorii": {
+    "corect": 205,
+    "gresit": 11
+   },
+   "acuratete_pct": 94.9074074074074,
+   "litera_recunoscuta_pct": 100.0,
+   "acuratete_printre_recunoscute_pct": 94.9074074074074,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 171.01388888888889,
+   "tokeni_completare_medie": 68.64351851851852,
+   "durata_medie_s": 8.339337962962963,
+   "tokeni_s_medie": 10.306982183138164,
+   "limba": {
+    "romana": 213,
+    "nedeterminat": 3
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 186,
+   "raspunsuri_cu_diacritice": 214
+  },
+  "G4-E4B|B": {
+   "n": 216,
+   "categorii": {
+    "corect": 206,
+    "gresit": 10
+   },
+   "acuratete_pct": 95.37037037037037,
+   "litera_recunoscuta_pct": 100.0,
+   "acuratete_printre_recunoscute_pct": 95.37037037037037,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 163.80555555555554,
+   "tokeni_completare_medie": 69.77777777777777,
+   "durata_medie_s": 8.375699074074074,
+   "tokeni_s_medie": 10.316615498130332,
+   "limba": {
+    "romana": 211,
+    "nedeterminat": 5
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 176,
+   "raspunsuri_cu_diacritice": 214
+  },
+  "G4-E4B|C": {
+   "n": 216,
+   "categorii": {
+    "corect": 205,
+    "gresit": 11
+   },
+   "acuratete_pct": 94.9074074074074,
+   "litera_recunoscuta_pct": 100.0,
+   "acuratete_printre_recunoscute_pct": 94.9074074074074,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 130.99074074074073,
+   "tokeni_completare_medie": 51.958333333333336,
+   "durata_medie_s": 6.26800462962963,
+   "tokeni_s_medie": 10.435386640492215,
+   "limba": {
+    "engleza": 216
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 0,
+   "raspunsuri_cu_diacritice": 0
+  },
+  "M3-8B|A": {
+   "n": 216,
+   "categorii": {
+    "gresit": 12,
+    "corect": 203,
+    "trunchiat": 1
+   },
+   "acuratete_pct": 93.98148148148148,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 94.4186046511628,
+   "oprite_la_limita": 1,
+   "tokeni_prompt_medie": 701.9722222222222,
+   "tokeni_completare_medie": 63.68518518518518,
+   "durata_medie_s": 14.239967592592592,
+   "tokeni_s_medie": 6.856001328532556,
+   "limba": {
+    "romana": 215,
+    "nedeterminat": 1
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 182,
+   "raspunsuri_cu_diacritice": 216
+  },
+  "M3-8B|B": {
+   "n": 216,
+   "categorii": {
+    "corect": 203,
+    "gresit": 13
+   },
+   "acuratete_pct": 93.98148148148148,
+   "litera_recunoscuta_pct": 100.0,
+   "acuratete_printre_recunoscute_pct": 93.98148148148148,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 694.5462962962963,
+   "tokeni_completare_medie": 64.04166666666667,
+   "durata_medie_s": 14.084388888888888,
+   "tokeni_s_medie": 6.861877468835714,
+   "limba": {
+    "romana": 215,
+    "nedeterminat": 1
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 167,
+   "raspunsuri_cu_diacritice": 210
+  },
+  "M3-8B|C": {
+   "n": 216,
+   "categorii": {
+    "corect": 201,
+    "gresit": 14,
+    "trunchiat": 1
+   },
+   "acuratete_pct": 93.05555555555556,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 93.48837209302326,
+   "oprite_la_limita": 2,
+   "tokeni_prompt_medie": 659.5185185185185,
+   "tokeni_completare_medie": 50.73148148148148,
+   "durata_medie_s": 11.100949074074075,
+   "tokeni_s_medie": 6.860037300551503,
+   "limba": {
+    "engleza": 210,
+    "nedeterminat": 6
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 0,
+   "raspunsuri_cu_diacritice": 0
+  },
+  "Q3.5-9B|A": {
+   "n": 216,
+   "categorii": {
+    "corect": 202,
+    "gresit": 13,
+    "fara_format": 1
+   },
+   "acuratete_pct": 93.51851851851852,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 93.95348837209302,
+   "oprite_la_limita": 1,
+   "tokeni_prompt_medie": 175.18055555555554,
+   "tokeni_completare_medie": 67.61574074074075,
+   "durata_medie_s": 15.115421296296297,
+   "tokeni_s_medie": 6.517585937596916,
+   "limba": {
+    "romana": 214,
+    "nedeterminat": 2
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 189,
+   "raspunsuri_cu_diacritice": 215
+  },
+  "Q3.5-9B|B": {
+   "n": 216,
+   "categorii": {
+    "corect": 198,
+    "gresit": 17,
+    "fara_format": 1
+   },
+   "acuratete_pct": 91.66666666666667,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 92.09302325581395,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 167.62037037037038,
+   "tokeni_completare_medie": 62.032407407407405,
+   "durata_medie_s": 14.078824074074074,
+   "tokeni_s_medie": 6.5259473224138675,
+   "limba": {
+    "romana": 216
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 167,
+   "raspunsuri_cu_diacritice": 209
+  },
+  "Q3.5-9B|C": {
+   "n": 216,
+   "categorii": {
+    "trunchiat": 1,
+    "corect": 210,
+    "gresit": 5
+   },
+   "acuratete_pct": 97.22222222222223,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 97.67441860465117,
+   "oprite_la_limita": 1,
+   "tokeni_prompt_medie": 137.90740740740742,
+   "tokeni_completare_medie": 51.625,
+   "durata_medie_s": 11.73775925925926,
+   "tokeni_s_medie": 6.514287800740143,
+   "limba": {
+    "engleza": 216
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 0,
+   "raspunsuri_cu_diacritice": 0
+  },
+  "G4-12B|A": {
+   "n": 216,
+   "categorii": {
+    "corect": 209,
+    "gresit": 6,
+    "fara_format": 1
+   },
+   "acuratete_pct": 96.75925925925925,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 97.20930232558139,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 175.01388888888889,
+   "tokeni_completare_medie": 60.745370370370374,
+   "durata_medie_s": 22.250800925925926,
+   "tokeni_s_medie": 4.396776610091683,
+   "limba": {
+    "romana": 214,
+    "nedeterminat": 2
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 164,
+   "raspunsuri_cu_diacritice": 216
+  },
+  "G4-12B|B": {
+   "n": 216,
+   "categorii": {
+    "corect": 212,
+    "gresit": 3,
+    "fara_format": 1
+   },
+   "acuratete_pct": 98.14814814814815,
+   "litera_recunoscuta_pct": 99.53703703703704,
+   "acuratete_printre_recunoscute_pct": 98.6046511627907,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 167.80555555555554,
+   "tokeni_completare_medie": 58.09722222222222,
+   "durata_medie_s": 21.547935185185185,
+   "tokeni_s_medie": 4.391708832584599,
+   "limba": {
+    "romana": 213,
+    "nedeterminat": 3
+   },
+   "raspunsuri_cu_sedila": 1,
+   "raspunsuri_cu_virgula": 157,
+   "raspunsuri_cu_diacritice": 215
+  },
+  "G4-12B|C": {
+   "n": 216,
+   "categorii": {
+    "corect": 210,
+    "gresit": 6
+   },
+   "acuratete_pct": 97.22222222222223,
+   "litera_recunoscuta_pct": 100.0,
+   "acuratete_printre_recunoscute_pct": 97.22222222222223,
+   "oprite_la_limita": 0,
+   "tokeni_prompt_medie": 134.99074074074073,
+   "tokeni_completare_medie": 48.06944444444444,
+   "durata_medie_s": 17.44863888888889,
+   "tokeni_s_medie": 4.422483010532865,
+   "limba": {
+    "engleza": 216
+   },
+   "raspunsuri_cu_sedila": 0,
+   "raspunsuri_cu_virgula": 0,
+   "raspunsuri_cu_diacritice": 0
+  }
+ },
+ "semnale_plafon_podea": {
+  "prag_modele": 5,
+  "plafon_A-B": {
+   "modele": [
+    "G4-12B"
+   ],
+   "semnal": false
+  },
+  "plafon_A-C": {
+   "modele": [
+    "G4-12B"
+   ],
+   "semnal": false
+  },
+  "podea_A": [],
+  "podea_B": [],
+  "podea_C": []
+ }
+}

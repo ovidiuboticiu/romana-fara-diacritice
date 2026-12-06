@@ -1,0 +1,9 @@
+{
+ "ora_utc": "2026-12-06T13:52:02+00:00",
+ "sha256_manifest": "d34e3ef2236dae9af5f9e3f0740908ba0b903189978afc578dd8d54011c5568c",
+ "iesiri": {
+  "rezultate.json": "744540d476ef79d29871e593e6bf5c25d7f8e8175415eb2128b0b690e67fb4a1",
+  "rezumat.md": "1c64c856de8fbd4af5687472a66d89414abde96bb209c178b4df12fb92d48faf",
+  "esantion_validare.csv": "7db083c285bcd5bcf6ce6ccb89a39bc941140bb778afe34b45bdbdb438647c5c"
+ }
+}
