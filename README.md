@@ -1,5 +1,7 @@
 # Româna fără diacritice
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25502730.svg)](https://doi.org/10.5281/zenodo.25502730)
+
 **Summary (English, AI-assisted translation; the Romanian text is authoritative).** Does a small AI model running on an ordinary laptop make more mistakes when a Romanian request is typed without diacritics, and does the same request in English do better? Six small local models (two each from Ministral 3, Qwen3.5 and Gemma 4; 3–12 billion parameters, CPU only) answered 216 short four-option tasks in three forms: Romanian with diacritics, the same text without diacritics, and English. The decision rules were fixed in advance (a difference below 5 percentage points counts as practically irrelevant); the protocol was checked once by two separate AI tools (not human peer review), piloted and frozen with a Git tag before the main run.
 
 - Without diacritics, the models were correct practically as often: on average **0.8 points less often** (95% CI from 1.3 more often to 3.2 less often), verdict **practically equivalent**.
@@ -113,7 +115,9 @@ python scripts\estimare_volum.py           # simularea volumului (200 de seturi 
 
 ## Licențe
 
-Conținutul (raportul, protocolul, datele, rezultatele) e publicat sub CC BY 4.0, iar codul sub MIT; detalii în [LICENSES.md](LICENSES.md). Citare: [CITATION.cff](CITATION.cff).
+Conținutul (raportul, protocolul, datele, rezultatele) e publicat sub CC BY 4.0, iar codul sub MIT; detalii în [LICENSES.md](LICENSES.md). 
+
+**Citare:** Boticiu, O. (2026). *Contează diacriticele când îi scrii unui model AI local în română?* (v1.0). Zenodo. https://doi.org/10.5281/zenodo.25502730 (vezi și `CITATION.cff`).
 
 ## Despre realizare
 
