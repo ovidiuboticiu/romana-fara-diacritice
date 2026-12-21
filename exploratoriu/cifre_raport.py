@@ -1,4 +1,4 @@
-"""Cifrele raportului care nu sunt in rezultatele analizei (L30): fluxul rularilor, sesiunile, duratele,
+"""Cifrele raportului care nu sunt in rezultatele analizei (calculate din jurnalele finale): fluxul rularilor, sesiunile, duratele,
 rezultatele pe sablon si conditie (Anexa B), tokenii si vitezele pe conditie.
 
 python exploratoriu/cifre_raport.py
@@ -23,6 +23,10 @@ import comun as C  # noqa: E402
 
 def _t(s: str) -> datetime:
     return datetime.fromisoformat(s)
+
+
+def plan_modele(plan) -> list[str]:
+    return [b["model"] for b in plan["blocuri"]]
 
 
 def main() -> int:
@@ -90,6 +94,19 @@ def main() -> int:
         f"Acuratețea pe șablon și condiție, cumulată pe cele 6 modele ({n} răspunsuri pe celulă).\n\n"
         + "\n".join(randuri) + "\n", encoding="utf-8")
 
+    # rezultatul fiecarei sarcini, pe model si conditie (1 = litera corecta)
+    import csv
+    with open(C.REZULTATE / "principal" / "rezultate_pe_sarcina.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["sarcina", "sablon", "tip", "model", "A", "B", "C"])
+        for sid in sorted(sarcini):
+            s_ = sarcini[sid]
+            for m in plan_modele(plan):
+                w.writerow([sid, s_["sablon"], s_["tip"], m] +
+                           [int(valide[f"principal-{m}-{sid}-{c}"]["evaluare"]["corect"]) for c in C.CONDITII])
+    ttft = {c: round(statistics.mean(x["rezultat"]["stats"]["time_to_first_token"] for x in valide.values()
+                                     if x["conditie"] == c), 3) for c in C.CONDITII}
+
     iesire = {
         "rulari_planificate": planificate, "linii_jurnal": len(linii), "stari": dict(stari),
         "invalide": [{"id": x["id_rulare"], "ora_utc": x["ora_utc"], "cauza": (x["detalii_eroare"] or {}).get("corp_http")}
@@ -100,7 +117,7 @@ def main() -> int:
                                 "inchidere_utc": inc.get(k, {}).get("ora_utc"),
                                 "oprire": inc.get(k, {}).get("oprire"),
                                 "integritate_ok": inc.get(k, {}).get("integritate_ok")} for k in por],
-        "pe_model": durate, "pe_conditie": pe_cond,
+        "pe_model": durate, "pe_conditie": pe_cond, "timp_primul_token_s": ttft,
         "ore_suma_apeluri_total": round(sum(d["ore_suma_apeluri"] for d in durate.values()), 2),
         "ore_ceas_total": round(sum(d["ore_ceas"] for d in durate.values()), 2),
     }

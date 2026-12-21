@@ -163,6 +163,11 @@
    "durata_medie_s": 9.74
   }
  },
+ "timp_primul_token_s": {
+  "A": 4.224,
+  "B": 4.097,
+  "C": 3.302
+ },
  "ore_suma_apeluri_total": 12.48,
  "ore_ceas_total": 13.22
 }

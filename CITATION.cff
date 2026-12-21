@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Dacă folosești acest raport, datele sau ideile lui, te rog să-l citezi astfel. / If you use this report, its data or its ideas, please cite it as below."
+type: dataset
+title: "Contează diacriticele când îi scrii unui model AI local în română? Un experiment preînregistrat cu șase modele mici (Ministral 3, Qwen3.5, Gemma 4), pe un laptop fără placă video"
+authors:
+  - family-names: Boticiu
+    given-names: Ovidiu
+    affiliation: "Cercetător independent, România"
+version: "1.0"
+date-released: 2026-12-06
+license:
+  - CC-BY-4.0
+  - MIT
+url: "https://github.com/ovidiuboticiu/romana-fara-diacritice"
+repository-code: "https://github.com/ovidiuboticiu/romana-fara-diacritice"
+keywords:
+  - diacritics
+  - Romanian
+  - local language models
+  - small language models
+  - prompts without diacritics
+  - Romanian or English
+  - preregistration
+abstract: "Preregistered experiment with six small local models (Ministral 3 3B/8B, Qwen3.5 4B/9B, Gemma 4 E4B/12B) running on a laptop CPU, on 216 short four-option tasks given in Romanian with diacritics, the same text without diacritics, and English. Without diacritics the models were correct practically as often (0.8 percentage points less often, 95% CI from 1.3 more often to 3.2 less often; practically equivalent). The two smallest models misread a few words without diacritics (exploratory). In English the models were correct 2.6 points more often (95% CI 0.2 to 5.2), an inconclusive verdict. AI-assisted independent research; not human peer-reviewed."
+preferred-citation:
+  type: report
+  title: "Contează diacriticele când îi scrii unui model AI local în română? Un experiment preînregistrat cu șase modele mici (Ministral 3, Qwen3.5, Gemma 4), pe un laptop fără placă video"
+  authors:
+    - family-names: Boticiu
+      given-names: Ovidiu
+      affiliation: "Cercetător independent, România"
+  year: 2026
+  month: 12
+  url: "https://github.com/ovidiuboticiu/romana-fara-diacritice/blob/main/raport/raport_romana_fara_diacritice.pdf"

@@ -1,12 +1,12 @@
 # Româna fără diacritice
 
-**Summary (English, AI-assisted translation; the Romanian text is authoritative).** Do small local AI models answer worse when Romanian prompts are typed without diacritics? Six local models (Ministral 3 3B/8B, Qwen3.5 4B/9B, Gemma 4 E4B/12B; Q4_K_M, LM Studio, CPU only) answered 216 four-option everyday tasks in Romanian with diacritics (A), the same text with diacritics stripped by code (B), and a parallel English version (C). The design was preregistered, audited once by two separate AI tools (not human peer review), piloted and frozen by a Git tag before the main run (3,888 runs, all valid).
+**Summary (English, AI-assisted translation; the Romanian text is authoritative).** Does a small AI model running on an ordinary laptop make more mistakes when a Romanian request is typed without diacritics, and does the same request in English do better? Six small local models (two each from Ministral 3, Qwen3.5 and Gemma 4; 3–12 billion parameters, CPU only) answered 216 short four-option tasks in three forms: Romanian with diacritics, the same text without diacritics, and English. The decision rules were fixed in advance (a difference below 5 percentage points counts as practically irrelevant); the protocol was checked once by two separate AI tools (not human peer review), piloted and frozen with a Git tag before the main run.
 
-- A − B: **+0.8 pp** (95% CI −1.3 to +3.2), **practically equivalent** under the preregistered ±5 pp rule.
-- A − C: **−2.6 pp** (95% CI −5.2 to −0.2) in favour of English, **inconclusive**.
-- Exploratory: 8 errors traced to a word without diacritics, all in Ministral 3B and Qwen3.5 4B (mostly “matusa”, aunt, read as mother).
+- Without diacritics, the models were correct practically as often: on average **0.8 points less often** (95% CI from 1.3 more often to 3.2 less often), verdict **practically equivalent**.
+- The two smallest models (3–4B) misread a few words without diacritics, mostly “matusa” (aunt), answered as mother (exploratory).
+- In English, the models were correct **2.6 points more often** on average (95% CI 0.2 to 5.2) and about 22% faster, but the verdict is **inconclusive**.
 
-Limits: short multiple-choice tasks, six models up to 12B, one laptop. Report: [raport/raport_romana_fara_diacritice.pdf](raport/raport_romana_fara_diacritice.pdf). *Status: completed.*
+In a similar setup you can type Romanian without diacritics; with 3–4B models, keep diacritics on the words the request depends on, or check the answer (inferred, untested). Limits: short multiple-choice tasks, six models up to 12B, one laptop. Report: [raport/raport_romana_fara_diacritice.pdf](raport/raport_romana_fara_diacritice.pdf). *Status: completed.*
 
 ---
 
@@ -18,7 +18,7 @@ Mulți români scriu fără diacritice, inclusiv când vorbesc cu un asistent AI
 - cât de des răspund modelele în engleză la o cerere în română;
 - dacă scriu ș/ț corect, cu virgulă, sau greșit, cu sedilă.
 
-**Stare:** încheiat. Protocolul a fost înghețat la tagul `v1.0-inghetat` înainte de rularea principală; raportul final e în [raport/](raport/raport_romana_fara_diacritice.pdf), iar protocolul în [PROTOCOL.md](PROTOCOL.md). Urmează evaluarea independentă a raportului.
+**Stare:** încheiat. Protocolul a fost înghețat la tagul `v1.0-inghetat` înainte de rularea principală; raportul final e în [raport/](raport/raport_romana_fara_diacritice.pdf), iar protocolul în [PROTOCOL.md](PROTOCOL.md). Raportul a trecut printr-o evaluare independentă (ChatGPT) și o singură revizie.
 
 ## Structura
 
@@ -106,6 +106,14 @@ python scripts\plan.py                     # planurile
 python scripts\repere_naive.py             # reperele strategiilor naive și materialul de citit în condiția B
 python scripts\estimare_volum.py           # simularea volumului (200 de seturi pe combinație, ~5 minute)
 ```
+
+## Notă despre etichetele interne
+
+În protocol, în cod și în unele fișiere de proces (auditurile, evaluarea independentă, rapoartele pilotului și ale analizei) apar etichete de lucru ale autorului: coduri formate din litera „Q” și două cifre (întrebările din lista lui de cercetare), din litera „L” și două cifre (lecții de proces din experimentele anterioare) și codurile constatărilor din audit (numele auditorului urmat de un număr). Codurile de forma „I04” sunt identificatorii șabloanelor de sarcini, explicați în raport. Protocolul și scripturile sunt înghețate cu amprente SHA-256, așa că etichetele au rămas în text. Ele nu sunt necesare pentru înțelegerea sau reproducerea experimentului: raportul final le explică în cuvinte acolo unde contează.
+
+## Licențe
+
+Conținutul (raportul, protocolul, datele, rezultatele) e publicat sub CC BY 4.0, iar codul sub MIT; detalii în [LICENSES.md](LICENSES.md). Citare: [CITATION.cff](CITATION.cff).
 
 ## Despre realizare
 
